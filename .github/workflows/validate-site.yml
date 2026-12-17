@@ -1,0 +1,18 @@
+name: Validate public site
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check generated pages
+        run: node _kiddymind/build.mjs --check
+      - name: Check search metadata and public links
+        run: python3 _kiddymind/check_site.py

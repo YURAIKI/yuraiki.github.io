@@ -1,0 +1,170 @@
+"""Validate indexable pages against localized copy and their visible public content."""
+import json
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = "https://" + (ROOT / "CNAME").read_text(encoding="utf-8").strip()
+COPY = json.loads((ROOT / "_kiddymind/copy.json").read_text(encoding="utf-8"))
+ROUTES = {tag: "apps/kiddymind/" + ("" if tag == "ko" else tag.lower() + "/") for tag in COPY}
+ANCHORS = ["modes", "pages", "free", "photos", "games", "audio"]
+
+
+class Page(HTMLParser):
+    """Collect metadata, visible FAQ text, and links without requiring a browser."""
+
+    def __init__(self, path):
+        """Parse one UTF-8 page and retain its source path for local link resolution."""
+        super().__init__(convert_charrefs=True)
+        self.path = path
+        self.lang = None
+        self.title = ""
+        self.h1 = 0
+        self.meta = {}
+        self.canonical = []
+        self.alternates = {}
+        self.ids = set()
+        self.links = []
+        self.graphs = []
+        self.faq = {}
+        self.text = []
+        self._title = False
+        self._json = False
+        self._buffer = ""
+        self._detail = None
+        self._faq_part = None
+        self.feed(path.read_text(encoding="utf-8"))
+
+    def handle_starttag(self, tag, attrs):
+        """Track only the elements needed for content and discovery invariants."""
+        attrs = dict(attrs)
+        if attrs.get("id"):
+            assert attrs["id"] not in self.ids, f"Duplicate HTML ID: {self.path}: {attrs['id']}"
+            self.ids.add(attrs["id"])
+        if tag == "html":
+            self.lang = attrs.get("lang")
+        if tag == "title":
+            self._title = True
+        if tag == "h1":
+            self.h1 += 1
+        if tag == "meta":
+            key = attrs.get("name", attrs.get("property"))
+            self.meta.setdefault(key, []).append(attrs.get("content", ""))
+        if tag == "link" and attrs.get("rel") == "canonical":
+            self.canonical.append(attrs["href"])
+        if tag == "link" and attrs.get("rel") == "alternate":
+            self.alternates[attrs["hreflang"]] = attrs["href"]
+        if tag in ("a", "link") and attrs.get("href"):
+            self.links.append(attrs["href"])
+        if tag in ("img", "script") and attrs.get("src"):
+            self.links.append(attrs["src"])
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self._json = True
+            self._buffer = ""
+        if tag == "details" and attrs.get("id") in ANCHORS:
+            self._detail = attrs["id"]
+            self.faq[self._detail] = {"question": "", "answer": ""}
+        if self._detail and tag in ("summary", "p"):
+            self._faq_part = "question" if tag == "summary" else "answer"
+
+    def handle_data(self, data):
+        """Keep JSON separate from user-visible text and collect complete FAQ answers."""
+        if self._title:
+            self.title += data
+        if self._json:
+            self._buffer += data
+            return
+        self.text.append(data)
+        if self._detail and self._faq_part:
+            self.faq[self._detail][self._faq_part] += data
+
+    def handle_endtag(self, tag):
+        """Finish structured-data blocks and reset FAQ capture at element boundaries."""
+        if tag == "title":
+            self._title = False
+        if tag == "script" and self._json:
+            self.graphs.append(json.loads(self._buffer))
+            self._json = False
+        if tag in ("summary", "p"):
+            self._faq_part = None
+        if tag == "details":
+            self._detail = None
+
+    def nodes(self):
+        """Return linked entities keyed by their stable public identifier."""
+        return {node["@id"]: node for graph in self.graphs for node in graph.get("@graph", [])}
+
+
+def validate_local_links(page):
+    """Reject missing local assets, pages, and same-page fragment destinations."""
+    page_url = SITE + "/" + page.path.relative_to(ROOT).as_posix()
+    for link in page.links:
+        absolute = urlsplit(urljoin(page_url, link))
+        if absolute.scheme not in ("http", "https") or absolute.netloc != urlsplit(SITE).netloc:
+            continue
+        target = (ROOT / unquote(absolute.path).lstrip("/")).resolve()
+        assert target.is_relative_to(ROOT.resolve()), (page.path, link)
+        if target.is_dir():
+            target /= "index.html"
+        assert target.is_file(), f"Missing local target: {page.path}: {link}"
+        if target == page.path.resolve() and absolute.fragment:
+            assert unquote(absolute.fragment) in page.ids, f"Missing fragment: {page.path}: {link}"
+
+
+def validate_product(tag, path):
+    """Verify localized discovery signals and exact agreement between FAQ HTML and JSON-LD."""
+    page = Page(ROOT / path / "index.html")
+    url = SITE + "/" + path
+    text = COPY[tag]
+    assert page.lang == tag and page.title == text["title"], tag
+    assert page.h1 == 1 and page.canonical == [url], tag
+    assert page.meta.get("description") == [text["lead"]], tag
+    assert text["lead"] in page.text, f"Description not present in visible content: {tag}"
+    assert page.meta.get("og:url") == [url] and page.meta.get("og:title") == [text["title"]], tag
+    assert not any("noindex" in value for value in page.meta.get("robots", [])), tag
+    expected = {key: SITE + "/" + route for key, route in ROUTES.items()}
+    expected["x-default"] = SITE + "/" + ROUTES["en"]
+    assert page.alternates == expected, f"Missing reciprocal language alternatives: {tag}"
+    nodes = page.nodes()
+    app_id = SITE + "/apps/kiddymind/#app"
+    assert nodes[app_id]["url"] == SITE + "/apps/kiddymind/", tag
+    assert nodes[app_id]["installUrl"] == "https://play.google.com/store/apps/details?id=com.yuraiki.drawing", tag
+    web_page = nodes[url + "#page"]
+    assert web_page["mainEntity"] == {"@id": app_id}, tag
+    assert web_page["hasPart"] == {"@id": url + "#faq"}, tag
+    assert web_page["isPartOf"] == {"@id": SITE + "/#website"}, tag
+    questions = nodes[url + "#faq"]["mainEntity"]
+    assert len(questions) == len(ANCHORS) == len(text["faq"]) == len(page.faq), tag
+    for anchor, question, (expected_question, expected_answer) in zip(ANCHORS, questions, text["faq"]):
+        assert page.faq[anchor] == {"question": expected_question, "answer": expected_answer}, (tag, anchor)
+        assert question["name"] == expected_question, (tag, anchor)
+        assert question["acceptedAnswer"]["text"] == expected_answer, (tag, anchor)
+        assert question["url"] == url + "#" + anchor, (tag, anchor)
+    for asset in [nodes[app_id]["image"], *nodes[app_id]["screenshot"]]:
+        assert (ROOT / urlsplit(asset).path.lstrip("/")).is_file(), asset
+    validate_local_links(page)
+    return len(questions)
+
+
+def main():
+    """Fail the publication check if content, links, or discovery metadata are inconsistent."""
+    count = sum(validate_product(tag, route) for tag, route in ROUTES.items())
+    home = Page(ROOT / "index.html")
+    assert home.canonical == [SITE + "/"] and home.h1 == 1
+    assert home.meta["og:title"] == [home.title]
+    assert home.meta["og:description"] == home.meta["description"]
+    assert home.meta["og:url"] == home.canonical
+    assert home.nodes()[SITE + "/#company"]["url"] == SITE + "/"
+    validate_local_links(home)
+    sitemap = ET.parse(ROOT / "sitemap.xml")
+    urls = [node.text for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    expected = {SITE + "/", SITE + "/parent-guide.html", *[SITE + "/" + value for value in ROUTES.values()]}
+    assert set(urls) == expected and len(urls) == len(expected)
+    assert f"Sitemap: {SITE}/sitemap.xml" in (ROOT / "robots.txt").read_text(encoding="utf-8")
+    print(f"PASS: homepage, {len(ROUTES)} localized pages, {count} visible FAQ answers, language links, local assets and sitemap.")
+
+
+if __name__ == "__main__":
+    main()

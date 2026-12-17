@@ -46,7 +46,7 @@ Static HTML website for GitHub Pages.
 9. Confirm Korean e-commerce/consumer-law refund wording with the final Google Play billing flow.
 
 ## GitHub Pages
-Upload the files to a repository, then enable GitHub Pages from the repository's Pages settings. A custom domain such as `yuriki.kr` can be configured after DNS setup.
+Upload the files to a repository, then enable GitHub Pages from the repository's Pages settings. A custom domain such as `yuraiki.kr` can be configured after DNS setup.
 
 ## Important
 This website is a product/policy template, not legal advice. The final policies should be reviewed against the actual app build, backend, SDK list and Korean/EU/US legal requirements before launch.
@@ -57,3 +57,29 @@ This website is a product/policy template, not legal advice. The final policies 
 - Policies: apps/smart-glasses-scanner/privacy.html and terms.html (Korean).
 - Policy source: C:/AndroidProject/scanbluetooth/privacy-site/dist/, copied on 2026-11-18.
 - Keep disclosures aligned with Bluetooth scanning, in-memory results, AdMob/UMP and the fixed ad-free period.
+
+## Search metadata and publication checks
+
+The public website source is maintained in `yuraiki/yuraiki.github.io`. GitHub Pages
+serves the site at `https://yuraiki.kr/`; keep the existing `CNAME`.
+
+- Edit localized KiddyMind copy in `_kiddymind/copy.json`, not the generated HTML.
+- `_kiddymind/metadata.mjs` links the company, website, app, localized pages, and
+  visible questions with stable identifiers. All locales use one app URL.
+- FAQ structured data mirrors the visible questions and answers exactly. It does
+  not promise Google FAQ rich results, search rankings, or AI citations.
+- Preserve the company homepage metadata alongside its visible app descriptions.
+
+Before committing a content or metadata change, run:
+
+```sh
+node _kiddymind/build.mjs
+node _kiddymind/build.mjs --check
+python3 _kiddymind/check_site.py
+```
+
+The checks validate all 11 localized pages, 66 visible FAQ answers, canonical and
+language links, local targets, app identity, homepage metadata, and sitemap.
+The same read-only checks run on pushes to `main` and on pull requests.
+GitHub Pages retains its existing deployment configuration; after a push, confirm
+the published page content matches the commit before reporting deployment complete.

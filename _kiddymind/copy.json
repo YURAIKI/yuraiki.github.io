@@ -213,7 +213,7 @@
       ],
       [
         "どんなミニゲームがありますか？",
-        "カードの絵合わせ、迷路なぞり、水路つなぎなどがあります。物語と年齢設定によって遊べる内容が変わります。"
+        "物語を一度開くと、関連するミニゲームがホーム画面の「ミニゲーム」一覧で遊べるようになります。カードの絵合わせ、迷路なぞり、水路つなぎなどがあります。物語と年齢設定によって遊べる内容が変わります。"
       ],
       [
         "読み聞かせはどの言語に対応していますか？",
@@ -297,7 +297,7 @@
       ],
       [
         "有哪些小游戏？",
-        "可以试试卡片配对、描画迷宫或连接水道。活动会随故事和年龄设置而变化。"
+        "打开过一次故事后，相关的小游戏就会出现在主屏幕的“小游戏”列表中。可以试试卡片配对、描画迷宫或连接水道。活动会随故事和年龄设置而变化。"
       ],
       [
         "故事有哪些朗读语言？",
@@ -381,7 +381,7 @@
       ],
       [
         "有哪些小遊戲？",
-        "可以試試卡片配對、描畫迷宮或連接水道。活動會依故事和年齡設定而有所不同。"
+        "開啟過一次故事後，相關的小遊戲就會出現在主畫面的「小遊戲」清單中。可以試試卡片配對、描畫迷宮或連接水道。活動會依故事和年齡設定而有所不同。"
       ],
       [
         "故事支援哪些朗讀語言？",
@@ -465,7 +465,7 @@
       ],
       [
         "Welche Minispiele gibt es?",
-        "Findet passende Kartenpaare, zeichnet den Weg durchs Labyrinth nach oder verbindet einen Wasserlauf. Welches Spiel angeboten wird, hängt von der Geschichte und der Alterseinstellung ab."
+        "Sobald ihr eine Geschichte einmal geöffnet habt, stehen die zugehörigen Spiele in der Minispiele-Liste auf dem Startbildschirm zur Verfügung. Findet passende Kartenpaare, zeichnet den Weg durchs Labyrinth nach oder verbindet einen Wasserlauf. Welches Spiel angeboten wird, hängt von der Geschichte und der Alterseinstellung ab."
       ],
       [
         "In welchen Sprachen gibt es eine Vorlesefunktion?",
@@ -549,7 +549,7 @@
       ],
       [
         "¿Qué minijuegos hay?",
-        "Prueben a encontrar parejas de cartas, trazar un camino en un laberinto o conectar tramos de un canal. La actividad depende del cuento y de la edad seleccionada."
+        "Cuando abran un cuento por primera vez, sus juegos asociados estarán disponibles en la lista de Minijuegos de la pantalla de inicio. Prueben a encontrar parejas de cartas, trazar un camino en un laberinto o conectar tramos de un canal. La actividad depende del cuento y de la edad seleccionada."
       ],
       [
         "¿En qué idiomas se pueden escuchar los cuentos?",
@@ -633,7 +633,7 @@
       ],
       [
         "Quels mini-jeux sont proposés ?",
-        "Retrouvez les paires de cartes, tracez un chemin dans un labyrinthe ou reliez les parties d’un cours d’eau. L’activité dépend de l’histoire et de la tranche d’âge sélectionnée."
+        "Dès que vous avez ouvert une histoire une première fois, ses jeux associés deviennent accessibles dans la liste des mini-jeux de l’écran d’accueil. Retrouvez les paires de cartes, tracez un chemin dans un labyrinthe ou reliez les parties d’un cours d’eau. L’activité dépend de l’histoire et de la tranche d’âge sélectionnée."
       ],
       [
         "Dans quelles langues peut-on écouter les histoires ?",
@@ -717,7 +717,7 @@
       ],
       [
         "Quali minigiochi ci sono?",
-        "Provate a trovare le coppie di carte, tracciare un percorso in un labirinto o collegare i tratti di un canale. L’attività dipende dalla storia e dall’età selezionata."
+        "Dopo aver aperto una storia una prima volta, i giochi collegati diventano disponibili nell’elenco Minigiochi della schermata iniziale. Provate a trovare le coppie di carte, tracciare un percorso in un labirinto o collegare i tratti di un canale. L’attività dipende dalla storia e dall’età selezionata."
       ],
       [
         "In quali lingue si possono ascoltare le storie?",
@@ -801,7 +801,7 @@
       ],
       [
         "Quais minijogos estão incluídos?",
-        "Experimentem encontrar pares de cartas, traçar um caminho pelo labirinto ou conectar os trechos de um canal. A atividade depende da história e da idade selecionada."
+        "Depois de abrir uma história pela primeira vez, os jogos ligados a ela ficam disponíveis na lista de Minijogos da tela inicial. Experimentem encontrar pares de cartas, traçar um caminho pelo labirinto ou conectar os trechos de um canal. A atividade depende da história e da idade selecionada."
       ],
       [
         "Em quais idiomas podemos ouvir as histórias?",
@@ -885,7 +885,7 @@
       ],
       [
         "Какие мини-игры есть в приложении?",
-        "Попробуйте найти пары карточек, провести линию по лабиринту или соединить участки водного канала. Задание зависит от истории и выбранного возраста."
+        "После первого открытия истории связанные с ней игры становятся доступны в списке «Мини-игры» на главном экране. Попробуйте найти пары карточек, провести линию по лабиринту или соединить участки водного канала. Задание зависит от истории и выбранного возраста."
       ],
       [
         "На каких языках можно слушать сказки?",

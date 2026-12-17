@@ -1,3 +1,5 @@
+import {graph, faqAnchors} from './metadata.mjs';
+
 const play = 'https://play.google.com/store/apps/details?id=com.yuraiki.drawing';
 const playLang = {'zh-Hans':'zh_CN', 'zh-Hant':'zh_TW', pt:'pt_BR'};
 const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>';
@@ -6,26 +8,6 @@ const globe = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="1
 /** Escape localized text for HTML attributes and text nodes. */
 function esc(value) {
   return value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-}
-
-/** Keep one app identity across localized pages, independent of the Play store title. */
-function graph(site, tag, text, url, art) {
-  const appId = site + '/apps/kiddymind/#app';
-  const company = {'@type':'Organization','@id':site+'/#company',name:'YURAIKI Co., Ltd.',url:site+'/'};
-  return JSON.stringify({
-    '@context':'https://schema.org',
-    '@graph':[
-      company,
-      {'@type':'WebPage','@id':url+'#page',url,name:text.title,description:text.lead,
-        inLanguage:tag,publisher:{'@id':company['@id']},mainEntity:{'@id':appId}},
-      {'@type':'MobileApplication','@id':appId,name:'KiddyMind',alternateName:['키디마인드','Kiddy Mind'],
-        applicationCategory:'GameApplication',operatingSystem:'Android',description:text.lead,
-        url,installUrl:play,sameAs:play,publisher:{'@id':company['@id']},image:art+'cover.jpg',
-        screenshot:['page','paint','story'].map(name=>art+name+'.webp'),
-        offers:{'@type':'Offer',price:0,priceCurrency:'KRW',url:play},
-        audience:{'@type':'PeopleAudience',suggestedMinAge:3,suggestedMaxAge:8}}
-    ]
-  }).replaceAll('<','\\u003c');
 }
 
 /** Use native radio controls to recolor the sample without storing any visitor data. */
@@ -75,7 +57,7 @@ export function render({site, routes, copy, tag}) {
   destination.searchParams.set('utm_campaign', 'kiddymind_' + tag.toLowerCase());
   const action = `<a class="play" href="${esc(destination.href)}">${esc(t.play)} ${arrow}</a>`;
   const faq = t.faq.map(([q,a],i)=>
-    `<details id="${['modes','pages','free','photos','games','audio'][i]}"${i===0?' open':''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`);
+    `<details id="${faqAnchors[i]}"${i===0?' open':''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`);
   return `<!doctype html>
 <html lang="${tag}">
 <head>
