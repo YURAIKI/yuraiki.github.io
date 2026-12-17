@@ -2,7 +2,7 @@
 import json
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,6 +10,9 @@ SITE = "https://" + (ROOT / "CNAME").read_text(encoding="utf-8").strip()
 COPY = json.loads((ROOT / "_kiddymind/copy.json").read_text(encoding="utf-8"))
 ROUTES = {tag: "apps/kiddymind/" + ("" if tag == "ko" else tag.lower() + "/") for tag in COPY}
 ANCHORS = ["modes", "pages", "free", "photos", "games", "audio"]
+HAMMER = json.loads((ROOT / "_hammer/copy.json").read_text(encoding="utf-8"))
+HAMMER_ROUTES = {tag: "games/smash-your-way-up/" + ("" if tag == "ko" else tag.lower() + "/") for tag in HAMMER}
+HAMMER_ANCHORS = [f"answer-{i}" for i in range(1, 6)]
 
 
 class Page(HTMLParser):
@@ -58,12 +61,14 @@ class Page(HTMLParser):
             self.alternates[attrs["hreflang"]] = attrs["href"]
         if tag in ("a", "link") and attrs.get("href"):
             self.links.append(attrs["href"])
-        if tag in ("img", "script") and attrs.get("src"):
+        if tag in ("img", "script", "source") and attrs.get("src"):
             self.links.append(attrs["src"])
+        if tag == "video" and attrs.get("poster"):
+            self.links.append(attrs["poster"])
         if tag == "script" and attrs.get("type") == "application/ld+json":
             self._json = True
             self._buffer = ""
-        if tag == "details" and attrs.get("id") in ANCHORS:
+        if tag == "details" and attrs.get("id") in ANCHORS + HAMMER_ANCHORS:
             self._detail = attrs["id"]
             self.faq[self._detail] = {"question": "", "answer": ""}
         if self._detail and tag in ("summary", "p"):
@@ -148,9 +153,44 @@ def validate_product(tag, path):
     return len(questions)
 
 
+def validate_hammer(tag, path):
+    """Require matching localized answers, an accessible game preview and the correct store destination."""
+    page = Page(ROOT / path / "index.html")
+    url = SITE + "/" + path
+    text = HAMMER[tag]
+    assert page.lang == tag and page.title == text["title"] and page.h1 == 1, tag
+    assert page.canonical == [url] and page.meta["og:url"] == [url], tag
+    assert page.meta["description"] == page.meta["og:description"] == [text["desc"]], tag
+    assert page.meta["og:title"] == [page.title] and text["lead"] in page.text, tag
+    assert not any("noindex" in value for value in page.meta.get("robots", [])), tag
+    expected = {key: SITE + "/" + route for key, route in HAMMER_ROUTES.items()}
+    expected["x-default"] = expected["en"]
+    assert page.alternates == expected, tag
+    nodes = page.nodes()
+    app_id = SITE + "/games/smash-your-way-up/#app"
+    app = nodes[app_id]
+    assert app["installUrl"] == app["sameAs"] == "https://play.google.com/store/apps/details?id=com.yuraiki.hammer", tag
+    assert nodes[url + "#page"]["mainEntity"] == {"@id": app_id}, tag
+    assert nodes[url + "#page"]["isPartOf"] == {"@id": SITE + "/#website"}, tag
+    assert page.meta["og:image"] == [nodes[url + "#cover"]["url"]], tag
+    page.links.extend([app["image"], app["screenshot"], *page.meta["og:image"]])
+    store = [parse_qs(urlsplit(link).query) for link in page.links if link.startswith("https://play.google.com/")]
+    assert len(store) == 3 and all(q["id"] == ["com.yuraiki.hammer"] for q in store), tag
+    assert all(q["utm_campaign"] == ["hammer_" + tag.lower()] for q in store), tag
+    questions = nodes[url + "#faq"]["hasPart"]
+    assert len(questions) == len(HAMMER_ANCHORS) == len(page.faq) == len(text["qa"]), tag
+    for anchor, question, (name, answer) in zip(HAMMER_ANCHORS, questions, text["qa"]):
+        assert page.faq[anchor] == {"question": name, "answer": answer}, (tag, anchor)
+        assert question["name"] == name and question["acceptedAnswer"]["text"] == answer, (tag, anchor)
+        assert question["url"] == url + "#" + anchor, (tag, anchor)
+    validate_local_links(page)
+    return len(questions)
+
+
 def main():
     """Fail the publication check if content, links, or discovery metadata are inconsistent."""
     count = sum(validate_product(tag, route) for tag, route in ROUTES.items())
+    count += sum(validate_hammer(tag, route) for tag, route in HAMMER_ROUTES.items())
     home = Page(ROOT / "index.html")
     assert home.canonical == [SITE + "/"] and home.h1 == 1
     assert home.meta["og:title"] == [home.title]
@@ -160,10 +200,11 @@ def main():
     validate_local_links(home)
     sitemap = ET.parse(ROOT / "sitemap.xml")
     urls = [node.text for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-    expected = {SITE + "/", SITE + "/parent-guide.html", *[SITE + "/" + value for value in ROUTES.values()]}
+    routes = [*ROUTES.values(), *HAMMER_ROUTES.values()]
+    expected = {SITE + "/", SITE + "/parent-guide.html", *[SITE + "/" + value for value in routes]}
     assert set(urls) == expected and len(urls) == len(expected)
     assert f"Sitemap: {SITE}/sitemap.xml" in (ROOT / "robots.txt").read_text(encoding="utf-8")
-    print(f"PASS: homepage, {len(ROUTES)} localized pages, {count} visible FAQ answers, language links, local assets and sitemap.")
+    print(f"PASS: homepage, {len(routes)} localized pages, {count} visible FAQ answers, language links, local assets and sitemap.")
 
 
 if __name__ == "__main__":

@@ -3,6 +3,7 @@ import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 import { render } from './render.mjs';
+import { sitemap } from '../_shared/sitemap.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const site = 'https://' + readFileSync(resolve(root, 'CNAME'), 'utf8').trim();
@@ -29,8 +30,4 @@ for (const [tag, dir] of Object.entries(routes)) {
   emit(dir + 'index.html', render({site, routes, copy, tag}));
 }
 
-// Keep the sitemap limited to the company entry point, parent guide and product pages.
-const paths = ['', 'parent-guide.html', ...Object.values(routes)];
-const urls = paths.map(path => '  <url><loc>' + site + '/' + path + '</loc></url>').join('\n');
-emit('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '\n</urlset>\n');
+emit('sitemap.xml', sitemap(site));

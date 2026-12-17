@@ -1,0 +1,821 @@
+{
+  "ko": {
+    "native": "한국어",
+    "name": "망치 GO!",
+    "title": "망치 GO! | 블록을 깨고 오르는 안드로이드 등반 게임",
+    "desc": "망치 GO!는 랜덤 발판을 뛰어넘고 막힌 길을 망치로 뚫는 안드로이드 액션 게임입니다. 첫 등반 팁과 캐릭터 이야기를 보고 Google Play에서 시작하세요.",
+    "lang": "언어 선택",
+    "nav": [
+      "플레이 방법",
+      "캐릭터",
+      "자주 묻는 질문"
+    ],
+    "tag": "공사장 등반 액션",
+    "hero": [
+      "막히면 부수고,",
+      "길이 보이면 점프!"
+    ],
+    "intro": "매번 달라지는 공사장. 눈앞의 벽을 깨고 지름길을 낼까요, 옆 발판으로 뛰어오를까요?",
+    "cta": "Google Play에서 설치",
+    "secondary": "플레이 보기",
+    "info": "Android · 만 14세 이상 대상 · 광고 포함",
+    "alt": "안전모를 쓴 망치가 공사장 벽돌을 내리치는 장면",
+    "how": "첫 등반에서 기억할 세 가지",
+    "lead": "망치 GO!는 유라이키가 만든 안드로이드 등반 게임이에요. 발판을 뛰어넘고 벽돌을 깨며 최고 층수와 점수를 갱신해 보세요.",
+    "steps": [
+      [
+        "먼저 착지할 곳을 보세요",
+        "뛰기 전에 위쪽 발판의 끝을 확인하세요. 얼음 위에서는 미끄러질 거리까지 생각하고 착지하세요."
+      ],
+      [
+        "길을 막는 블록만 깨세요",
+        "벽돌이 길을 막으면 가까이 붙어 망치를 휘두르세요. 위가 열려 있다면 바로 점프하세요."
+      ],
+      [
+        "황금 망치는 아껴 두세요",
+        "게이지가 차도 원하는 순간까지 기다릴 수 있어요. 블록이 빽빽한 구간에서 황금 망치를 켜 보세요."
+      ]
+    ],
+    "screen": "공사장에서 벽돌을 깨고 위쪽 발판으로 점프하는 실제 게임 화면",
+    "caption": "실제 게임 화면 · 한국어",
+    "cast": "다들 왜 올라갈까?",
+    "stories": [
+      [
+        "망치",
+        "첫 출근 날, 신입의 눈앞에 거대한 공사장이 펼쳐졌어요. 믿는 건 힘찬 한 방!"
+      ],
+      [
+        "빙수",
+        "크레인 위에 물고기 보물 상자가 보여요. 펭귄 빙수는 미끄러져도 다시 뛰어올라요."
+      ],
+      [
+        "냥치",
+        "반짝이는 나비를 따라 철골 위까지 올라간 고양이. 이번 점프로 잡을 수 있을까요?"
+      ]
+    ],
+    "custom": "등반 중 모은 코인으로 캐릭터와 장비를 열고, 의상과 망치, 액세서리를 조합해 보세요.",
+    "faq": "자주 묻는 질문",
+    "qa": [
+      [
+        "망치 GO!는 어디서 받을 수 있나요?",
+        "Google Play에서 개발자 이름이 Yuraiki인지 확인하세요. 아래 제목으로 등록된 게임을 설치하면 휴대폰에 망치 GO! 아이콘이 생겨요."
+      ],
+      [
+        "인터넷 없이도 플레이할 수 있나요?",
+        "기본 등반은 오프라인에서도 즐길 수 있어요. 광고를 불러오거나 광고 보상을 받으려면 인터넷 연결이 필요해요."
+      ],
+      [
+        "기기를 바꾸면 기록도 옮겨지나요?",
+        "기록과 아이템, 설정은 기기에 저장돼요. 기기를 바꾸거나 앱 데이터를 지우면 기록이 사라질 수 있어요."
+      ],
+      [
+        "조작과 소리를 바꿀 수 있나요?",
+        "게임 설정에서 조작 방식을 조정할 수 있어요. 배경 음악과 효과음은 각각 켜고 끌 수 있어요."
+      ],
+      [
+        "어떤 광고가 나오나요?",
+        "배너, 전면 광고와 보상형 광고가 포함돼요. 보상형 광고를 볼지는 직접 선택할 수 있어요."
+      ]
+    ],
+    "support": "게임 문의와 정책",
+    "policies": [
+      "개인정보처리방침",
+      "게임 이용약관",
+      "결제 및 환불",
+      "데이터 삭제"
+    ],
+    "home": "유라이키 홈페이지",
+    "start": "이번엔 몇 층까지 갈까요?",
+    "skip": "본문으로 이동",
+    "storeName": "공사장 탈출 게임, 다리, 폭탄, 장애물을 피해서 위로",
+    "storeLabel": "Google Play 등록명"
+  },
+  "en": {
+    "native": "English",
+    "name": "Hammer Go!",
+    "title": "Hammer Go! | Smash blocks and climb the tower on Android",
+    "desc": "Hammer Go! is an Android platformer from Yuraiki. Jump between shifting platforms, smash a path through bricks and beat your best floor. Watch a run and meet the crew.",
+    "lang": "Choose a language",
+    "nav": [
+      "How to play",
+      "Characters",
+      "FAQ"
+    ],
+    "tag": "Tower climbing action",
+    "hero": [
+      "Smash a path.",
+      "Jump higher!"
+    ],
+    "intro": "A new route up the construction site on every run. Leap to the next platform or swing your hammer to make a shortcut.",
+    "cta": "Get it on Google Play",
+    "secondary": "Watch video",
+    "info": "Android · Intended for ages 14+ · Contains ads",
+    "alt": "Hammer in a yellow hard hat smashing through bricks on a construction site",
+    "how": "Three tips for your first climb",
+    "lead": "Hammer Go! is an Android platformer by Yuraiki. See how many floors you can climb and how many points you can earn along the way.",
+    "steps": [
+      [
+        "Plan your landing",
+        "Look for the edge of the next platform before jumping. Leave extra room for a slide on ice."
+      ],
+      [
+        "Make your own gap",
+        "Get close and swing to break the bricks in your way. If the path above is clear, jump straight through."
+      ],
+      [
+        "Save the golden hammer",
+        "When the gauge fills, you choose when to activate it. Save that burst of power for a wall of blocks."
+      ]
+    ],
+    "screen": "In-game footage of a worker smashing bricks and jumping between platforms",
+    "caption": "Gameplay · Korean interface",
+    "cast": "Why are they climbing?",
+    "stories": [
+      [
+        "Hammer",
+        "First day on the job, one huge tower to climb. Good thing this rookie can swing a hammer."
+      ],
+      [
+        "Bingsu",
+        "A chest full of fish is hanging from a crane. A few slippery landings won’t stop this penguin."
+      ],
+      [
+        "Nyanchi",
+        "A shining butterfly leads this curious cat onto a steel beam. Will one more jump do it?"
+      ]
+    ],
+    "custom": "Collect coins as you climb to unlock characters and equipment. Mix and match outfits, hammers and accessories for your next run.",
+    "faq": "Frequently asked questions",
+    "qa": [
+      [
+        "Where can I download Hammer Go! for Android?",
+        "Look for the Android game published by Yuraiki. The title on Google Play can differ from the name under the app icon."
+      ],
+      [
+        "Can I play offline?",
+        "You can play the main climb offline. Ads and ad rewards require an internet connection."
+      ],
+      [
+        "Will my progress move to a new phone?",
+        "You play without an account. Progress, items and settings are saved on your device. Clearing app data or changing phones can erase them."
+      ],
+      [
+        "Can I change the controls or sound?",
+        "Open the game settings to adjust the controls. You can switch music and sound effects on or off separately."
+      ],
+      [
+        "What kinds of ads are in the game?",
+        "The game includes banner and full-screen ads. You can also choose to watch a rewarded ad."
+      ]
+    ],
+    "support": "Support and game policies",
+    "policies": [
+      "Privacy policy",
+      "Game terms",
+      "Payments and refunds",
+      "Delete data"
+    ],
+    "home": "Yuraiki home",
+    "start": "How high can you climb?",
+    "skip": "Skip to content",
+    "storeName": "Block Smash: Tower Climb",
+    "storeLabel": "Listed on Google Play as"
+  },
+  "ja": {
+    "native": "日本語",
+    "name": "ハンマーGO！",
+    "title": "ハンマーGO！ | 壁を壊して工事現場を登るアクション",
+    "desc": "ハンマーGO！は、毎回変わる足場を飛び移り、ハンマーで道を切り開くAndroidアクションゲームです。攻略のコツやキャラクターの物語をチェックして、Google Playで始めよう。",
+    "lang": "言語を選択",
+    "nav": [
+      "遊び方",
+      "キャラクター",
+      "よくある質問"
+    ],
+    "tag": "工事現場を登るアクション",
+    "hero": [
+      "壁は壊せ！",
+      "足場へジャンプ！"
+    ],
+    "intro": "上への道は毎回変わります。次の足場に飛び移るか、壁を壊して近道を作るか、決めるのはあなたです。",
+    "cta": "Google Playでインストール",
+    "secondary": "プレイ動画",
+    "info": "Android · 14歳以上対象 · 広告あり",
+    "alt": "ヘルメットをかぶったハンマーが工事現場のレンガにハンマーを振り下ろす場面",
+    "how": "初めて登るときの3つのコツ",
+    "lead": "ハンマーGO！はYuraikiが制作したAndroidゲームです。足場を伝って工事現場を登り、到達階数とスコアの自己ベストを更新しましょう。",
+    "steps": [
+      [
+        "着地点を先に確認",
+        "ジャンプする前に、上の足場の端を確認しましょう。滑りやすい氷の上では、足場の端から少し余裕を持って着地しましょう。"
+      ],
+      [
+        "道をふさぐブロックだけ壊す",
+        "レンガが道をふさいでいたら、近づいてハンマーを振りましょう。上が空いていれば、そのままジャンプできます。"
+      ],
+      [
+        "黄金のハンマーはここぞというときに",
+        "ゲージが満タンになったら、好きなタイミングで黄金のハンマーを発動できます。ブロックが密集した場所で一気に道を切り開きましょう。"
+      ]
+    ],
+    "screen": "工事現場でレンガを壊し、上の足場へジャンプする実際のプレイ映像",
+    "caption": "実際のプレイ映像 · 韓国語",
+    "cast": "みんなはなぜ登るの？",
+    "stories": [
+      [
+        "ハンマー",
+        "初出勤の日、新人ハンマーの目の前には巨大な工事現場が。頼りは渾身の一撃！"
+      ],
+      [
+        "ビンス",
+        "クレーンの上に、魚の宝箱が見えます。ペンギンのビンスは、滑ってもまた飛び上がります。"
+      ],
+      [
+        "ニャンチ",
+        "キラキラ光る蝶を追って、鉄骨の上まで登った猫。今度のジャンプで捕まえられるかな？"
+      ]
+    ],
+    "custom": "登りながら集めたコインでキャラクターや装備を解放し、衣装やハンマー、アクセサリーを自由に組み合わせましょう。",
+    "faq": "よくある質問",
+    "qa": [
+      [
+        "ハンマーGO！はどこで入手できますか？",
+        "Yuraikiが配信するAndroidゲームで、Google Playからインストールできます。このページのインストールボタンからゲームのページを直接開けます。"
+      ],
+      [
+        "オフラインでも遊べますか？",
+        "通常のプレイはオフラインでも楽しめます。広告の読み込みや広告報酬の受け取りにはインターネット接続が必要です。"
+      ],
+      [
+        "機種変更すると記録も引き継げますか？",
+        "ログイン不要で遊べます。記録やアイテム、設定は端末に保存されます。アプリのデータを消去した場合や機種変更した場合は、記録が失われることがあります。"
+      ],
+      [
+        "操作方法やサウンドを変更できますか？",
+        "ゲームの設定から操作方法を変更できます。BGMと効果音は個別にオン・オフを切り替えられます。"
+      ],
+      [
+        "どんな広告が表示されますか？",
+        "バナー広告、全画面広告、リワード広告が表示されます。リワード広告を見るかどうかは自分で選べます。"
+      ]
+    ],
+    "support": "お問い合わせとポリシー",
+    "policies": [
+      "プライバシーポリシー（英語）",
+      "ゲーム利用規約（英語）",
+      "お支払いと返金（英語）",
+      "データの削除（英語）"
+    ],
+    "home": "Yuraiki公式サイト",
+    "start": "今度は何階まで登れる？",
+    "skip": "本文へ移動",
+    "storeName": "ハンマーGO！- こわせ！のぼれ！",
+    "storeLabel": "Google Play での表示名"
+  },
+  "zh-Hans": {
+    "native": "简体中文",
+    "name": "锤子 GO!",
+    "title": "锤子 GO! | 挥锤开路的工地攀登游戏",
+    "desc": "锤子 GO! 是一款 Android 动作游戏。跳上随机出现的平台，挥锤砸开挡路的砖块。看看攀登技巧和角色故事，再前往 Google Play 开玩。",
+    "lang": "选择语言",
+    "nav": [
+      "玩法",
+      "角色",
+      "常见问题"
+    ],
+    "tag": "工地攀登动作游戏",
+    "hero": [
+      "遇墙就砸！",
+      "有路就跳！"
+    ],
+    "intro": "每次往上爬，路线都不同。是跳上下一处平台，还是挥锤砸墙抄近路？由你决定。",
+    "cta": "在 Google Play 安装",
+    "secondary": "观看实机演示",
+    "info": "Android · 适合 14 岁及以上玩家 · 含广告",
+    "alt": "戴着安全帽的锤子在工地挥锤砸砖",
+    "how": "第一次攀登要记住的三件事",
+    "lead": "锤子 GO! 是 Yuraiki 开发的 Android 攀登游戏。踩着平台一路爬上工地，挑战自己的最高楼层和最高分。",
+    "steps": [
+      [
+        "先看准落脚点",
+        "起跳前，先看看上方平台的边缘。冰面容易打滑，落脚时离边缘远一点。"
+      ],
+      [
+        "只砸挡路的砖块",
+        "遇到砖块挡路，就靠近再挥锤。如果上方有路，直接跳就行。"
+      ],
+      [
+        "把黄金锤留到关键时刻",
+        "能量条蓄满后，你可以随时启用黄金锤。遇到砖块密集的路段，用它一口气打开通路。"
+      ]
+    ],
+    "screen": "在工地砸开砖块并跳到上方平台的实机画面",
+    "caption": "实机画面 · 韩语",
+    "cast": "他们为什么往上爬？",
+    "stories": [
+      [
+        "锤子",
+        "上班第一天，新人锤子眼前就是一座大工地。他的底气全在这一锤！"
+      ],
+      [
+        "冰酥",
+        "起重机上有个装着鱼的宝箱。企鹅冰酥就算滑倒，也会再跳上去。"
+      ],
+      [
+        "喵锤",
+        "小猫追着一只闪闪发光的蝴蝶，爬上了钢梁。这一跳能抓住它吗？"
+      ]
+    ],
+    "custom": "用攀登途中收集的金币解锁角色和装备，自由搭配服装、锤子和饰品。",
+    "faq": "常见问题",
+    "qa": [
+      [
+        "在哪里可以下载《锤子 GO!》？",
+        "这款 Android 游戏由 Yuraiki 在 Google Play 发布。点击本页的安装按钮，就能直达游戏页面。"
+      ],
+      [
+        "没有网络也能玩吗？",
+        "基本攀登玩法可以离线体验。加载广告或领取广告奖励需要联网。"
+      ],
+      [
+        "换手机后能转移记录吗？",
+        "游戏无需登录，记录、道具和设置均保存在当前设备上。清除应用数据或更换设备可能导致记录丢失。"
+      ],
+      [
+        "能更改操作方式和声音设置吗？",
+        "你可以在游戏设置中调整操作方式，也可以分别开启或关闭背景音乐和音效。"
+      ],
+      [
+        "游戏里有哪些广告？",
+        "游戏含有横幅广告、全屏插屏广告和激励广告。你可以自行决定是否观看激励广告。"
+      ]
+    ],
+    "support": "游戏支持与政策",
+    "policies": [
+      "隐私政策（英文）",
+      "游戏使用条款（英文）",
+      "付款与退款（英文）",
+      "删除数据（英文）"
+    ],
+    "home": "Yuraiki 官网",
+    "start": "这次能爬到第几层？",
+    "skip": "跳至正文",
+    "storeName": "Block Smash: Tower Climb",
+    "storeLabel": "Google Play 上的名称"
+  },
+  "zh-Hant": {
+    "native": "繁體中文",
+    "name": "錘子 GO!",
+    "title": "錘子 GO! | 揮錘開路的工地攀登遊戲",
+    "desc": "錘子 GO! 是一款 Android 動作遊戲。跳上隨機出現的平台，揮錘敲開擋路的磚塊。看看攀登技巧和角色故事，再到 Google Play 開玩。",
+    "lang": "選擇語言",
+    "nav": [
+      "遊戲玩法",
+      "角色",
+      "常見問題"
+    ],
+    "tag": "工地攀登動作遊戲",
+    "hero": [
+      "遇牆就敲！",
+      "有路就跳！"
+    ],
+    "intro": "每次往上爬，路線都不同。要跳上下一個平台，還是敲破牆壁抄近路？由你決定。",
+    "cta": "在 Google Play 安裝",
+    "secondary": "觀看遊戲畫面",
+    "info": "Android · 適合 14 歲以上玩家 · 含廣告",
+    "alt": "戴著安全帽的錘子在工地揮錘敲磚",
+    "how": "第一次攀登的三個訣竅",
+    "lead": "錘子 GO! 是 Yuraiki 開發的 Android 攀登遊戲。踩著平台往工地上方爬，挑戰自己的最高樓層和最高分。",
+    "steps": [
+      [
+        "先看準落腳點",
+        "起跳前，先確認上方平台的邊緣。冰面容易打滑，落地時離邊緣遠一點。"
+      ],
+      [
+        "只敲擋路的磚塊",
+        "遇到磚塊擋路，靠近後再揮錘。如果上方有路，直接跳就可以了。"
+      ],
+      [
+        "把黃金錘留到關鍵時刻",
+        "能量條集滿後，你可以自行選擇何時啟動黃金錘。遇到磚塊密集的路段，就用它一口氣開出一條路。"
+      ]
+    ],
+    "screen": "在工地敲開磚塊並跳到上方平台的實際遊戲畫面",
+    "caption": "實際遊戲畫面 · 韓文",
+    "cast": "他們為什麼往上爬？",
+    "stories": [
+      [
+        "錘子",
+        "上班第一天，新人錘子眼前就是一座大工地。他靠的就是使出全力的一錘！"
+      ],
+      [
+        "冰酥",
+        "吊車上有個裝著魚的寶箱。企鵝冰酥就算滑倒，還是會再跳上去。"
+      ],
+      [
+        "喵錘",
+        "小貓追著一隻閃閃發光的蝴蝶，爬上了鋼梁。這一跳能抓到牠嗎？"
+      ]
+    ],
+    "custom": "用攀登途中收集的金幣解鎖角色和裝備，自由搭配服裝、錘子和飾品。",
+    "faq": "常見問題",
+    "qa": [
+      [
+        "在哪裡可以下載《錘子 GO!》？",
+        "這款 Android 遊戲由 Yuraiki 在 Google Play 發行。點選本頁的安裝按鈕，就能直接前往遊戲頁面。"
+      ],
+      [
+        "沒有網路也能玩嗎？",
+        "基本攀登玩法可以離線遊玩。載入廣告或領取廣告獎勵時，需要連上網路。"
+      ],
+      [
+        "換手機後能轉移紀錄嗎？",
+        "遊戲無須登入，紀錄、道具和設定都儲存在目前的裝置上。清除應用程式資料或更換裝置，都可能讓紀錄遺失。"
+      ],
+      [
+        "可以更改操作方式和聲音設定嗎？",
+        "你可以在遊戲設定中調整操作方式，也能分別開啟或關閉背景音樂和音效。"
+      ],
+      [
+        "遊戲裡有哪些廣告？",
+        "遊戲含有橫幅廣告、全螢幕插頁廣告和獎勵廣告。你可以自行決定是否觀看獎勵廣告。"
+      ]
+    ],
+    "support": "遊戲支援與政策",
+    "policies": [
+      "隱私權政策（英文）",
+      "遊戲使用條款（英文）",
+      "付款與退款（英文）",
+      "刪除資料（英文）"
+    ],
+    "home": "Yuraiki 官網",
+    "start": "這次能爬到第幾層？",
+    "skip": "跳至主要內容",
+    "storeName": "Block Smash: Tower Climb",
+    "storeLabel": "Google Play 商店名稱"
+  },
+  "de": {
+    "native": "Deutsch",
+    "name": "Hammer Go!",
+    "title": "Hammer Go! | Kletter-Action auf der Baustelle",
+    "desc": "Spring in Hammer Go! über zufällig angeordnete Plattformen und hau dir mit dem Hammer den Weg frei. Entdecke Tipps und Figuren und hol dir das Android-Spiel bei Google Play.",
+    "lang": "Sprache wählen",
+    "nav": [
+      "So spielst du",
+      "Figuren",
+      "Häufige Fragen"
+    ],
+    "tag": "Kletter-Action auf der Baustelle",
+    "hero": [
+      "Hau den Weg frei",
+      "und spring höher!"
+    ],
+    "intro": "Der Weg nach oben ist jedes Mal anders. Springst du auf die nächste Plattform oder haust du dir mit dem Hammer eine Abkürzung frei?",
+    "cta": "Bei Google Play installieren",
+    "secondary": "Zum Video",
+    "info": "Android · Für Spieler ab 14 Jahren · Enthält Werbung",
+    "alt": "Hammer trägt einen Schutzhelm und schlägt auf der Baustelle auf Mauersteine ein",
+    "how": "Drei Tipps für deinen ersten Aufstieg",
+    "lead": "Hammer Go! ist ein Kletterspiel für Android von Yuraiki. Spring von Plattform zu Plattform und versuch, deinen Etagen- und Punkterekord zu knacken.",
+    "steps": [
+      [
+        "Schau, wo du landest",
+        "Achte vor dem Sprung auf die Kante der Plattform über dir. Lass dir auf glattem Eis bei der Landung etwas mehr Platz."
+      ],
+      [
+        "Hau Blöcke aus dem Weg",
+        "Wenn dir Mauersteine den Weg versperren, geh nah ran und schwing den Hammer. Ist der Weg nach oben frei, spring einfach weiter."
+      ],
+      [
+        "Heb dir den goldenen Hammer auf",
+        "Sobald die Anzeige voll ist, kannst du den goldenen Hammer selbst aktivieren. Setz ihn ein, wenn dir besonders viele Blöcke im Weg stehen."
+      ]
+    ],
+    "screen": "Spielszene auf der Baustelle mit zerbrochenen Mauersteinen und einem Sprung zur nächsten Plattform",
+    "caption": "Spielaufnahme · Koreanisch",
+    "cast": "Was treibt sie nach oben?",
+    "stories": [
+      [
+        "Hammer",
+        "An seinem ersten Arbeitstag steht der Neuling vor einer riesigen Baustelle. Er vertraut auf einen kräftigen Hammerschlag!"
+      ],
+      [
+        "Bingsu",
+        "Oben auf dem Kran steht eine Schatzkiste voller Fische. Pinguin Bingsu springt einfach weiter, auch wenn er mal ausrutscht."
+      ],
+      [
+        "Nyanchi",
+        "Die Katze ist einem schillernden Schmetterling bis auf die Stahlträger gefolgt. Kann sie ihn mit dem nächsten Sprung fangen?"
+      ]
+    ],
+    "custom": "Sammle beim Klettern Münzen, schalte Figuren und Ausrüstung frei und kombiniere Outfits, Hämmer und Accessoires.",
+    "faq": "Häufige Fragen",
+    "qa": [
+      [
+        "Wo kann ich Hammer Go! herunterladen?",
+        "Das Android-Spiel von Yuraiki findest du bei Google Play. Über die Schaltfläche auf dieser Seite kommst du direkt zum Spiel."
+      ],
+      [
+        "Kann ich ohne Internet spielen?",
+        "Das normale Klettern funktioniert auch offline. Zum Laden von Werbung und für Werbebelohnungen brauchst du eine Internetverbindung."
+      ],
+      [
+        "Kann ich meinen Spielstand auf ein anderes Gerät übertragen?",
+        "Du spielst ohne Anmeldung. Rekorde, Gegenstände und Einstellungen werden auf deinem Gerät gespeichert. Wenn du die App-Daten löschst oder das Gerät wechselst, kannst du deinen Spielstand verlieren."
+      ],
+      [
+        "Kann ich Steuerung und Ton ändern?",
+        "In den Spieleinstellungen kannst du die Steuerung anpassen. Hintergrundmusik und Soundeffekte lassen sich unabhängig voneinander ein- und ausschalten."
+      ],
+      [
+        "Welche Werbung gibt es?",
+        "Es gibt Bannerwerbung, Vollbildwerbung und Werbung mit Belohnung. Du entscheidest selbst, ob du Werbung für eine Belohnung anschaust."
+      ]
+    ],
+    "support": "Support und Richtlinien",
+    "policies": [
+      "Datenschutzerklärung (EN)",
+      "Nutzungsbedingungen (EN)",
+      "Zahlungen und Erstattungen (EN)",
+      "Datenlöschung (EN)"
+    ],
+    "home": "Yuraiki-Startseite",
+    "start": "Wie viele Stockwerke schaffst du diesmal?",
+    "skip": "Zum Inhalt springen",
+    "storeName": "Block Smash: Tower Climb",
+    "storeLabel": "Name bei Google Play"
+  },
+  "es": {
+    "native": "Español",
+    "name": "Hammer Go!",
+    "title": "Hammer Go! | Escala una obra a golpe de martillo",
+    "desc": "Salta entre plataformas aleatorias y ábrete paso a martillazos en Hammer Go!, un juego de acción para Android. Descubre consejos para tu primera subida, conoce a los personajes y empieza a jugar en Google Play.",
+    "lang": "Elegir idioma",
+    "nav": [
+      "Cómo jugar",
+      "Personajes",
+      "Preguntas frecuentes"
+    ],
+    "tag": "Acción en la obra",
+    "hero": [
+      "¡Rompe el muro",
+      "y salta más alto!"
+    ],
+    "intro": "La ruta cambia en cada subida. ¿Saltas a la siguiente plataforma o derribas un muro de un martillazo para tomar un atajo?",
+    "cta": "Instalar desde Google Play",
+    "secondary": "Ver el juego",
+    "info": "Android · Recomendado a partir de 14 años · Incluye anuncios",
+    "alt": "Hammer, con casco de obra, golpea un muro de ladrillo con su martillo",
+    "how": "Tres consejos para tu primera subida",
+    "lead": "Hammer Go! es un juego de escalada para Android creado por Yuraiki. Sube por las plataformas de la obra y trata de superar tu récord de planta y de puntuación.",
+    "steps": [
+      [
+        "Fíjate en dónde vas a caer",
+        "Antes de saltar, mira dónde termina la plataforma de arriba. Si hay hielo, deja más margen al caer porque puedes resbalar."
+      ],
+      [
+        "Rompe los bloques que estorban",
+        "Si un muro te corta el paso, acércate y dale con el martillo. Si tienes vía libre por arriba, salta."
+      ],
+      [
+        "Reserva el martillo de oro",
+        "Cuando se llene la barra, puedes activar el martillo de oro. Guárdalo para abrirte paso de golpe en un tramo lleno de bloques."
+      ]
+    ],
+    "screen": "Partida real en la que se rompen ladrillos y se salta a una plataforma superior de la obra",
+    "caption": "Partida real · En coreano",
+    "cast": "¿Por qué sube cada uno?",
+    "stories": [
+      [
+        "Hammer",
+        "En su primer día de trabajo, este novato se encuentra ante una obra gigantesca. ¡Confía en la fuerza de su martillo!"
+      ],
+      [
+        "Bingsu",
+        "Desde abajo se ve un cofre lleno de peces sobre la grúa. El pingüino Bingsu vuelve a saltar cada vez que resbala."
+      ],
+      [
+        "Nyanchi",
+        "Este gato ha trepado hasta las vigas siguiendo a una mariposa brillante. ¿La atrapará con el próximo salto?"
+      ]
+    ],
+    "custom": "Usa las monedas que recojas al subir para desbloquear personajes y equipo. Combina trajes, martillos y accesorios.",
+    "faq": "Preguntas frecuentes",
+    "qa": [
+      [
+        "¿Dónde puedo descargar Hammer Go! para Android?",
+        "Puedes instalar el juego para Android que publica Yuraiki en Google Play. El botón de instalación de esta página te lleva directamente a su ficha."
+      ],
+      [
+        "¿Puedo jugar sin conexión?",
+        "Puedes jugar al modo básico de escalada sin conexión. Necesitas internet para cargar anuncios o recibir sus recompensas."
+      ],
+      [
+        "¿Se transfieren mis récords al cambiar de dispositivo?",
+        "Juegas sin iniciar sesión. Tus récords, objetos y ajustes se guardan en el dispositivo. Puedes perder los récords si borras los datos de la aplicación o cambias de dispositivo."
+      ],
+      [
+        "¿Puedo cambiar los controles y el sonido?",
+        "Puedes ajustar los controles desde el menú de configuración. La música de fondo y los efectos de sonido se pueden activar o desactivar por separado."
+      ],
+      [
+        "¿Qué anuncios aparecen?",
+        "Hay anuncios de banner, a pantalla completa y con recompensa. Tú decides si quieres ver los anuncios con recompensa."
+      ]
+    ],
+    "support": "Ayuda y políticas del juego",
+    "policies": [
+      "Política de privacidad (EN)",
+      "Condiciones de uso del juego (EN)",
+      "Pagos y reembolsos (EN)",
+      "Eliminación de datos (EN)"
+    ],
+    "home": "Sitio de Yuraiki",
+    "start": "¿Hasta qué planta llegarás esta vez?",
+    "skip": "Ir al contenido principal",
+    "storeName": "Block Smash: Tower Climb",
+    "storeLabel": "Nombre en Google Play"
+  },
+  "fr": {
+    "native": "Français",
+    "name": "Hammer Go!",
+    "title": "Hammer Go! | Grimpez sur le chantier à coups de marteau",
+    "desc": "Sautez de plateforme en plateforme et ouvrez-vous un passage à coups de marteau. Découvrez les conseils pour votre première ascension, rencontrez les personnages et lancez ce jeu d’action pour Android sur Google Play.",
+    "lang": "Choisir la langue",
+    "nav": [
+      "Comment jouer",
+      "Personnages",
+      "Questions fréquentes"
+    ],
+    "tag": "Ascension sur le chantier",
+    "hero": [
+      "Brisez les murs,",
+      "sautez plus haut !"
+    ],
+    "intro": "Le chemin change à chaque ascension. Allez-vous sauter sur la plateforme suivante ou abattre un mur au marteau pour prendre un raccourci ?",
+    "cta": "Installer via Google Play",
+    "secondary": "Voir le jeu",
+    "info": "Android · Conseillé dès 14 ans · Contient des publicités",
+    "alt": "Marteau, casque de chantier sur la tête, frappe un mur de briques avec son marteau",
+    "how": "Trois conseils pour vos débuts",
+    "lead": "Hammer Go! est un jeu d’ascension pour Android créé par Yuraiki. Grimpez de plateforme en plateforme pour dépasser votre étage record et battre votre meilleur score.",
+    "steps": [
+      [
+        "Repérez où atterrir",
+        "Avant de sauter, regardez où s’arrête la plateforme du dessus. Prévoyez plus de marge pour atterrir sur la glace, ça glisse !"
+      ],
+      [
+        "Brisez les blocs qui vous gênent",
+        "Si un mur vous barre la route, approchez-vous et frappez-le au marteau. Si la voie est libre au-dessus, sautez."
+      ],
+      [
+        "Gardez le marteau d’or en réserve",
+        "Une fois la jauge pleine, vous pouvez activer le marteau d’or. Gardez-le pour ouvrir un passage d’un seul coup quand les blocs s’accumulent."
+      ]
+    ],
+    "screen": "Vidéo du jeu montrant des briques brisées et un saut vers une plateforme plus haute sur le chantier",
+    "caption": "Extrait du jeu · En coréen",
+    "cast": "Pourquoi grimpent-ils ?",
+    "stories": [
+      [
+        "Marteau",
+        "Pour son premier jour de travail, la nouvelle recrue découvre un chantier gigantesque. Son atout ? Un sacré coup de marteau !"
+      ],
+      [
+        "Bingsu",
+        "Un coffre plein de poissons se trouve tout en haut de la grue. Chaque fois qu’il glisse, Bingsu le manchot bondit de nouveau."
+      ],
+      [
+        "Nyanchi",
+        "Ce chat a grimpé jusqu’aux poutres en suivant un papillon scintillant. L’attrapera-t-il au prochain saut ?"
+      ]
+    ],
+    "custom": "Utilisez les pièces ramassées en grimpant pour débloquer des personnages et de l’équipement. Combinez tenues, marteaux et accessoires.",
+    "faq": "Questions fréquentes",
+    "qa": [
+      [
+        "Où télécharger Hammer Go! sur Android ?",
+        "Ce jeu pour Android est publié par Yuraiki sur Google Play. Le bouton d’installation de cette page vous mène directement à sa fiche."
+      ],
+      [
+        "Puis-je jouer hors ligne ?",
+        "Le mode d’ascension de base est disponible hors ligne. Une connexion Internet est nécessaire pour charger les publicités ou recevoir leurs récompenses."
+      ],
+      [
+        "Mes records sont-ils transférés si je change d’appareil ?",
+        "Vous jouez sans vous connecter. Vos records, objets et réglages sont enregistrés sur l’appareil. Vous risquez de perdre vos records si vous effacez les données de l’application ou changez d’appareil."
+      ],
+      [
+        "Puis-je modifier les commandes et le son ?",
+        "Les commandes se règlent dans les paramètres du jeu. Vous pouvez activer ou désactiver la musique et les effets sonores séparément."
+      ],
+      [
+        "Quels types de publicités sont affichés ?",
+        "Le jeu contient des bannières, des publicités plein écran et des publicités à récompense. Vous choisissez de regarder ou non les publicités à récompense."
+      ]
+    ],
+    "support": "Aide et informations légales",
+    "policies": [
+      "Politique de confidentialité (EN)",
+      "Conditions d’utilisation du jeu (EN)",
+      "Paiements et remboursements (EN)",
+      "Suppression des données (EN)"
+    ],
+    "home": "Site de Yuraiki",
+    "start": "Jusqu’à quel étage irez-vous ?",
+    "skip": "Aller au contenu principal",
+    "storeName": "Block Smash: Tower Climb",
+    "storeLabel": "Nom sur Google Play"
+  },
+  "it": {
+    "native": "Italiano",
+    "name": "Hammer Go!",
+    "title": "Hammer Go! | Scala il cantiere a colpi di martello",
+    "desc": "Salta tra piattaforme casuali e fatti strada a martellate in Hammer Go!, un gioco d’azione per Android. Scopri i consigli per la prima scalata, conosci i personaggi e comincia a giocare su Google Play.",
+    "lang": "Scegli la lingua",
+    "nav": [
+      "Come si gioca",
+      "Personaggi",
+      "Domande frequenti"
+    ],
+    "tag": "Azione in cantiere",
+    "hero": [
+      "Abbatti i muri,",
+      "salta più in alto!"
+    ],
+    "intro": "La via cambia a ogni scalata. Salti sulla prossima piattaforma o abbatti un muro a martellate per prendere una scorciatoia?",
+    "cta": "Installa da Google Play",
+    "secondary": "Vedi il video",
+    "info": "Android · Consigliato dai 14 anni · Contiene pubblicità",
+    "alt": "Martello, con il casco da cantiere, colpisce un muro di mattoni",
+    "how": "Tre consigli per la prima scalata",
+    "lead": "Hammer Go! è un gioco di scalata per Android creato da Yuraiki. Sali di piattaforma in piattaforma e prova a raggiungere un piano più alto e a battere il tuo miglior punteggio.",
+    "steps": [
+      [
+        "Guarda dove atterri",
+        "Prima di saltare, controlla dove finisce la piattaforma sopra di te. Sul ghiaccio si scivola, quindi tieni più margine per l’atterraggio."
+      ],
+      [
+        "Rompi i blocchi che ti ostacolano",
+        "Se un muro ti blocca la strada, avvicinati e colpiscilo con il martello. Se sopra di te c’è spazio, salta."
+      ],
+      [
+        "Tieni da parte il martello d’oro",
+        "Quando la barra è piena, puoi attivare il martello d’oro. Usalo per aprirti un varco in un colpo solo dove si accumulano i blocchi."
+      ]
+    ],
+    "screen": "Ripresa di una partita in cui si rompono mattoni e si salta su una piattaforma più in alto nel cantiere",
+    "caption": "Ripresa di gioco · In coreano",
+    "cast": "Perché si arrampicano?",
+    "stories": [
+      [
+        "Martello",
+        "Al suo primo giorno di lavoro, il nuovo arrivato si ritrova davanti a un cantiere gigantesco. Punta tutto su un bel colpo di martello!"
+      ],
+      [
+        "Bingsu",
+        "In cima alla gru si vede un forziere pieno di pesci. Ogni volta che scivola, il pinguino Bingsu riparte con un salto."
+      ],
+      [
+        "Nyanchi",
+        "Questo gatto ha seguito una farfalla scintillante fin sulle travi d’acciaio. Riuscirà a prenderla al prossimo salto?"
+      ]
+    ],
+    "custom": "Usa le monete raccolte durante la scalata per sbloccare personaggi ed equipaggiamento. Abbina abiti, martelli e accessori.",
+    "faq": "Domande frequenti",
+    "qa": [
+      [
+        "Dove posso scaricare Hammer Go! per Android?",
+        "Puoi installare il gioco per Android pubblicato da Yuraiki su Google Play. Il pulsante di installazione su questa pagina porta direttamente alla scheda del gioco."
+      ],
+      [
+        "Posso giocare senza connessione?",
+        "Puoi giocare alla modalità di scalata base anche offline. Serve una connessione a internet per caricare gli annunci o ricevere le relative ricompense."
+      ],
+      [
+        "I miei record vengono trasferiti se cambio dispositivo?",
+        "Puoi giocare senza accedere a un account. Record, oggetti e impostazioni vengono salvati sul dispositivo. Se cancelli i dati dell’app o cambi dispositivo, potresti perdere i record."
+      ],
+      [
+        "Posso cambiare i comandi e l’audio?",
+        "Puoi regolare i comandi nelle impostazioni di gioco. Puoi attivare o disattivare separatamente la musica di sottofondo e gli effetti sonori."
+      ],
+      [
+        "Che tipi di pubblicità ci sono?",
+        "Ci sono banner, annunci a schermo intero e annunci con ricompensa. Puoi scegliere se guardare gli annunci con ricompensa."
+      ]
+    ],
+    "support": "Assistenza e condizioni",
+    "policies": [
+      "Informativa sulla privacy (EN)",
+      "Condizioni d’uso del gioco (EN)",
+      "Pagamenti e rimborsi (EN)",
+      "Eliminazione dei dati (EN)"
+    ],
+    "home": "Sito di Yuraiki",
+    "start": "A che piano arriverai stavolta?",
+    "skip": "Vai al contenuto principale",
+    "storeName": "Block Smash: Tower Climb",
+    "storeLabel": "Nome su Google Play"
+  }
+}

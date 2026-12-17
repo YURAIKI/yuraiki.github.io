@@ -63,7 +63,10 @@ This website is a product/policy template, not legal advice. The final policies 
 The public website source is maintained in `yuraiki/yuraiki.github.io`. GitHub Pages
 serves the site at `https://yuraiki.kr/`; keep the existing `CNAME`.
 
-- Edit localized KiddyMind copy in `_kiddymind/copy.json`, not the generated HTML.
+- Edit localized text in `_kiddymind/copy.json` or `_hammer/copy.json`. Both
+  generators use `_shared/sitemap.mjs` to keep both products in the sitemap.
+- For Hammer Go!, update `storeName` in each language when a Google Play title
+  changes. Keep the installed app name and the Play package identifier stable.
 - `_kiddymind/metadata.mjs` links the company, website, app, localized pages, and
   visible questions with stable identifiers. All locales use one app URL.
 - FAQ structured data mirrors the visible questions and answers exactly. It does
@@ -74,12 +77,15 @@ Before committing a content or metadata change, run:
 
 ```sh
 node _kiddymind/build.mjs
+node _hammer/build.mjs
 node _kiddymind/build.mjs --check
+node _hammer/build.mjs --check
 python3 _kiddymind/check_site.py
 ```
 
-The checks validate all 11 localized pages, 66 visible FAQ answers, canonical and
+The checks validate all 20 localized pages, 111 visible FAQ answers, canonical and
 language links, local targets, app identity, homepage metadata, and sitemap.
-The same read-only checks run on pushes to `main` and on pull requests.
+The KiddyMind generator check and shared Python validator also run on pushes to
+`main` and on pull requests.
 GitHub Pages retains its existing deployment configuration; after a push, confirm
 the published page content matches the commit before reporting deployment complete.
