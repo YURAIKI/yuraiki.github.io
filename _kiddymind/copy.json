@@ -1,0 +1,926 @@
+{
+  "ko": {
+    "title": "키디마인드 | 3~8세 어린이 색칠놀이와 팝업 동화 앱",
+    "h": [
+      "내가 칠한 공룡이",
+      "동화 속으로!"
+    ],
+    "lead": "키디마인드(KiddyMind)는 3~8세 어린이를 위한 안드로이드 색칠놀이 앱이에요. 아이가 브라키오를 보라색으로 칠하면 팝업 동화에도 보라색 브라키오가 등장해요.",
+    "demo": "공룡의 색을 골라 보세요",
+    "alt": "펼친 팝업북 위에 서 있는 아기 공룡과 점박이 알",
+    "play": "Google Play에서 보기",
+    "cost": "무료 설치 · 인앱 구매 제공",
+    "how": "색칠한 그림이 동화가 되기까지",
+    "steps": [
+      [
+        "브라키오를 찾아요",
+        "공룡 세상에서 책 표시가 있는 브라키오사우루스를 골라요. 목이 긴 공룡이에요."
+      ],
+      [
+        "좋아하는 색을 입혀요",
+        "한 번 톡 눌러 채우거나 붓으로 쓱쓱 칠해요. 등의 무늬와 몸통에 서로 다른 색을 써 볼까요?"
+      ],
+      [
+        "동화책을 펼쳐요",
+        "색칠 화면에서 동화를 열면 내가 칠한 브라키오를 만나요. 알 속의 아기 공룡이 깨어나도록 도와주세요."
+      ]
+    ],
+    "faqTitle": "부모님이 자주 묻는 질문",
+    "faq": [
+      [
+        "세 살 아이도 선 밖으로 나가지 않게 칠할 수 있나요?",
+        "네. 3~5세는 톡 누르면 한 칸이 채워지는 ‘톡 채우기’, 5~8세는 손을 댄 칸 안에서만 칠해지는 ‘붓 색칠’을 추천해요. 이미 칠한 도안에서 색칠 방법 변경을 확인하면 그 도안의 색과 스티커가 초기화돼요."
+      ],
+      [
+        "모든 그림이 동화에 나오나요?",
+        "책 표시가 있는 도안만 동화로 이어져요. 다른 그림도 완성하면 내 컬렉션에서 다시 볼 수 있어요."
+      ],
+      [
+        "무료로 볼 수 있는 동화는 무엇인가요?",
+        "《브라키오와 세상에서 가장 작은 친구》와 《붕붕 꼬마 자동차의 첫 배달》은 별 없이 열 수 있어요. 일부 도안과 동화는 별이 필요해요."
+      ],
+      [
+        "우리 집 강아지 사진도 색칠할 수 있나요?",
+        "네. ‘내 사진으로 색칠하기’에서 기기에 저장된 사진을 골라 도안을 만들 수 있어요. 사진으로 만든 도안에는 동화가 연결되지 않아요."
+      ],
+      [
+        "동화 속 미니게임은 어떻게 다시 하나요?",
+        "동화를 한 번 열면 연결된 미니게임이 홈의 미니게임 목록에 열려요. 동화 안에서는 연령 설정에 따라 놀이가 달라져요. 예를 들어 코끼리의 물길을 손으로 따라 그리거나 블록으로 이어 볼 수 있어요."
+      ],
+      [
+        "한국어와 영어로 동화를 들을 수 있나요?",
+        "브라키오와 아기 코끼리 동화는 한국어와 영어로 들을 수 있어요. 언어 설정과 동화의 음성 옵션을 확인해 주세요. 녹음이 없는 대사는 글로 읽을 수 있어요."
+      ]
+    ],
+    "language": "언어",
+    "more": "동화에서 만나는 미니게임",
+    "privacy": "개인정보처리방침",
+    "guide": "부모님 가이드",
+    "contact": "문의",
+    "games": [
+      [
+        "물길 연결하기",
+        "아기 코끼리의 무지개 물놀이"
+      ],
+      [
+        "길 찾기",
+        "아기 고래의 첫 번째 친구"
+      ],
+      [
+        "선물 상자 채우기",
+        "붕붕 꼬마 자동차의 첫 배달"
+      ]
+    ],
+    "native": "한국어",
+    "age": "3~8세",
+    "colors": [
+      "민트",
+      "파랑",
+      "보라",
+      "분홍",
+      "주황"
+    ],
+    "mini": "미니게임",
+    "caption": "브라키오와 세상에서 가장 작은 친구"
+  },
+  "en": {
+    "title": "KiddyMind | Kids’ coloring app & pop-up stories for ages 3–8",
+    "h": [
+      "Color a dinosaur.",
+      "Meet it in a book."
+    ],
+    "lead": "KiddyMind is an Android coloring app for kids ages 3–8. If your child paints Brachio purple, a purple dinosaur pops up in their interactive story.",
+    "demo": "Pick a color for the dinosaur",
+    "alt": "A baby dinosaur and a spotted egg on an open pop-up book",
+    "play": "View on Google Play",
+    "cost": "Free to install · In-app purchases",
+    "how": "From coloring page to story",
+    "steps": [
+      [
+        "Find Brachio",
+        "Look for the long-necked Brachiosaurus with a book badge in the dinosaur collection."
+      ],
+      [
+        "Choose your colors",
+        "Tap to fill a shape or paint with a brush. What color will you pick for the spikes on Brachio’s back?"
+      ],
+      [
+        "Open the book",
+        "Start the story from your drawing. Follow your very own Brachio and help a baby dinosaur hatch."
+      ]
+    ],
+    "faqTitle": "Questions from parents",
+    "faq": [
+      [
+        "Can my child color inside the lines?",
+        "Yes. Try tap to fill for ages 3–5 or brush mode for ages 5–8. Each brush stroke stays inside the shape where it starts. Confirming a mode change on a colored page clears the colors and stickers on that page."
+      ],
+      [
+        "Does every coloring page have a story?",
+        "Look for the book badge to find pages with stories. You can also save other finished drawings to your collection."
+      ],
+      [
+        "Which stories are free?",
+        "You can open “Brachio and the Smallest Friend” and “Vroom’s First Delivery” without stars. Some other stories and coloring pages require stars."
+      ],
+      [
+        "Can we turn a family photo into a coloring page?",
+        "Yes. Choose a photo on your device to make a coloring page. Photo pages don’t have a linked story."
+      ],
+      [
+        "Can we play the mini-games again?",
+        "Open a story once to unlock its games in the Mini Games menu on the home screen. Inside a story, activities vary by age setting. In the elephant story, kids can trace a waterway or connect it with puzzle pieces."
+      ],
+      [
+        "Can we listen in English or Korean?",
+        "The Brachio and baby elephant stories have English and Korean narration. Select a supported language and turn on voice playback in the story. Lines without a recording are shown as text."
+      ]
+    ],
+    "language": "Language",
+    "more": "Mini-games from the stories",
+    "privacy": "Privacy",
+    "guide": "Parent guide",
+    "contact": "Contact",
+    "games": [
+      [
+        "Waterway puzzle",
+        "Baby Elephant’s Rainbow Splash"
+      ],
+      [
+        "Find the way",
+        "Baby Whale’s First Friend"
+      ],
+      [
+        "Pack the gifts",
+        "Vroom's First Delivery"
+      ]
+    ],
+    "native": "English",
+    "age": "Ages 3–8",
+    "colors": [
+      "Mint",
+      "Blue",
+      "Purple",
+      "Pink",
+      "Orange"
+    ],
+    "mini": "Mini Games",
+    "caption": "Brachio and the Smallest Friend"
+  },
+  "ja": {
+    "title": "KiddyMind – 3〜8歳のぬりえとポップアップ絵本",
+    "h": [
+      "恐竜に色をぬろう。",
+      "絵本で会おう。"
+    ],
+    "lead": "KiddyMindは3〜8歳向けのAndroidぬりえアプリです。自分で色をぬった恐竜が、その色のまま飛び出す絵本の主人公になります。",
+    "demo": "恐竜の色を選ぼう",
+    "alt": "開いたポップアップ絵本の上で、赤ちゃん恐竜が模様のある卵のそばにいます",
+    "play": "Google Play で見る",
+    "cost": "インストール無料・アプリ内購入あり",
+    "how": "ぬりえから物語へ",
+    "steps": [
+      [
+        "絵を選ぼう",
+        "物語のマークを探しましょう。まずは首の長い恐竜がおすすめです。"
+      ],
+      [
+        "好きな色でぬろう",
+        "タップして塗りつぶすか、線の内側をブラシでぬります。緑の恐竜に紫の模様をつけてみましょう。"
+      ],
+      [
+        "絵本を開こう",
+        "ぬりえ画面から絵本を開いて、赤ちゃん恐竜が卵から出てくるのを手伝いましょう。"
+      ]
+    ],
+    "faqTitle": "保護者の方からよくあるご質問",
+    "faq": [
+      [
+        "どのぬりえモードがおすすめですか？",
+        "3〜5歳はタップ塗り、5〜8歳はブラシから始めましょう。ブラシは描き始めた領域の中だけにぬれます。ぬった絵のモードを変えると、確認後にその絵がリセットされます。"
+      ],
+      [
+        "どの絵にも物語がありますか？",
+        "物語のマークがある絵だけが絵本に開きます。ほかの絵はコレクションに保存できます。"
+      ],
+      [
+        "無料で何が遊べますか？",
+        "ブラキオサウルスと小さな車の物語は星なしで開けます。一部の物語やぬりえには星が必要です。"
+      ],
+      [
+        "自分の写真にも色をぬれますか？",
+        "はい。端末の写真を選んでぬりえにできます。写真のぬりえから物語は開けません。"
+      ],
+      [
+        "どんなミニゲームがありますか？",
+        "カードの絵合わせ、迷路なぞり、水路つなぎなどがあります。物語と年齢設定によって遊べる内容が変わります。"
+      ],
+      [
+        "読み聞かせはどの言語に対応していますか？",
+        "ブラキオとゾウの赤ちゃんのお話では、韓国語と英語の音声を選べます。音声のないセリフは文字で表示されます。"
+      ]
+    ],
+    "language": "言語",
+    "more": "絵本で遊べるミニゲーム",
+    "privacy": "プライバシー",
+    "guide": "保護者ガイド",
+    "contact": "お問い合わせ",
+    "games": [
+      [
+        "水路パズル",
+        "赤ちゃんゾウの虹の水遊び"
+      ],
+      [
+        "迷路",
+        "赤ちゃんクジラのはじめての友だち"
+      ],
+      [
+        "プレゼントをつめよう",
+        "ブーブーのはじめてのお届け"
+      ]
+    ],
+    "native": "日本語",
+    "age": "3〜8歳",
+    "colors": [
+      "ミント",
+      "青",
+      "紫",
+      "ピンク",
+      "オレンジ"
+    ],
+    "mini": "ミニゲーム",
+    "caption": "ブラキオと世界でいちばん小さな友だち"
+  },
+  "zh-Hans": {
+    "title": "KiddyMind – 3至8岁儿童涂色与立体故事书",
+    "h": [
+      "给恐龙涂上颜色。",
+      "在故事书里见到它。"
+    ],
+    "lead": "KiddyMind 是一款面向3至8岁儿童的 Android 涂色应用。孩子自己选的颜色会出现在互动立体故事书的角色身上。",
+    "demo": "给恐龙选个颜色",
+    "alt": "打开的立体故事书上，一只小恐龙站在有斑点的蛋旁边",
+    "play": "在 Google Play 上查看",
+    "cost": "免费下载·含应用内购买",
+    "how": "从涂色页走进故事",
+    "steps": [
+      [
+        "选一页",
+        "找找故事标记。先试试长颈恐龙吧。"
+      ],
+      [
+        "自由涂色",
+        "点击填色，或用画笔在轮廓内涂画。试着给绿色恐龙画上紫色斑点。"
+      ],
+      [
+        "打开故事书",
+        "从涂好的画打开故事。一起边玩边帮小恐龙破壳。"
+      ]
+    ],
+    "faqTitle": "家长常见问题",
+    "faq": [
+      [
+        "应该试哪种涂色模式？",
+        "3至5岁可先试点击填色，5至8岁可先试画笔。画笔只能在起笔的区域内涂画。已上色的页面切换模式时，确认后会重置该页。"
+      ],
+      [
+        "每幅画都有故事吗？",
+        "只有带故事标记的页面才能打开故事书。其他画作可以保存到收藏中。"
+      ],
+      [
+        "哪些内容可以免费玩？",
+        "腕龙和小汽车的故事无需星星即可打开。部分其他故事和页面需要星星。"
+      ],
+      [
+        "可以给自己的照片涂色吗？",
+        "可以。选择设备上的照片即可制作涂色页。照片涂色页不会打开故事。"
+      ],
+      [
+        "有哪些小游戏？",
+        "可以试试卡片配对、描画迷宫或连接水道。活动会随故事和年龄设置而变化。"
+      ],
+      [
+        "故事有哪些朗读语言？",
+        "腕龙和小象的故事提供韩语和英语朗读。没有录音的台词会以文字显示。"
+      ]
+    ],
+    "language": "语言",
+    "more": "故事里的小游戏",
+    "privacy": "隐私",
+    "guide": "家长指南",
+    "contact": "联系我们",
+    "games": [
+      [
+        "水路拼图",
+        "小象的彩虹戏水"
+      ],
+      [
+        "走迷宫",
+        "小鲸鱼的第一个朋友"
+      ],
+      [
+        "装满礼物盒",
+        "嘟嘟小汽车的第一次送货"
+      ]
+    ],
+    "native": "简体中文",
+    "age": "3–8岁",
+    "colors": [
+      "薄荷绿",
+      "蓝色",
+      "紫色",
+      "粉色",
+      "橙色"
+    ],
+    "mini": "小游戏",
+    "caption": "腕龙和世界上最小的朋友"
+  },
+  "zh-Hant": {
+    "title": "KiddyMind – 3至8歲兒童塗色與立體故事書",
+    "h": [
+      "幫恐龍塗上顏色。",
+      "在故事書裡遇見牠。"
+    ],
+    "lead": "KiddyMind 是為3至8歲孩子設計的 Android 塗色 App。孩子自己選的顏色會出現在互動立體故事書的角色身上。",
+    "demo": "幫恐龍選個顏色",
+    "alt": "打開的立體故事書上，小恐龍站在有斑點的蛋旁邊",
+    "play": "在 Google Play 上查看",
+    "cost": "免費安裝・提供應用程式內購買",
+    "how": "從塗色頁走進故事",
+    "steps": [
+      [
+        "選一頁",
+        "找找故事標記。先試試長脖子的恐龍吧。"
+      ],
+      [
+        "自由塗色",
+        "點一下填色，或用畫筆在輪廓內塗畫。試著幫綠色恐龍畫上紫色斑點。"
+      ],
+      [
+        "打開故事書",
+        "從塗好的畫打開故事。一起邊玩邊幫小恐龍破殼。"
+      ]
+    ],
+    "faqTitle": "家長常見問題",
+    "faq": [
+      [
+        "該試哪種塗色模式？",
+        "3至5歲可以先試點按填色，5至8歲可以先試畫筆。畫筆只能在起筆的區域內塗畫。已上色的頁面切換模式時，確認後會重設該頁。"
+      ],
+      [
+        "每幅畫都有故事嗎？",
+        "只有有故事標記的頁面能開啟故事書。其他畫作可以儲存到收藏中。"
+      ],
+      [
+        "哪些內容可以免費玩？",
+        "腕龍和小汽車的故事不需星星就能開啟。部分其他故事和頁面需要星星。"
+      ],
+      [
+        "可以幫自己的照片塗色嗎？",
+        "可以。選擇裝置上的照片就能製作塗色頁。照片塗色頁無法開啟故事。"
+      ],
+      [
+        "有哪些小遊戲？",
+        "可以試試卡片配對、描畫迷宮或連接水道。活動會依故事和年齡設定而有所不同。"
+      ],
+      [
+        "故事支援哪些朗讀語言？",
+        "腕龍和小象的故事提供韓語和英語朗讀。沒有錄音的台詞會以文字顯示。"
+      ]
+    ],
+    "language": "語言",
+    "more": "故事裡的小遊戲",
+    "privacy": "隱私權",
+    "guide": "家長指南",
+    "contact": "聯絡我們",
+    "games": [
+      [
+        "水路拼圖",
+        "小象的彩虹戲水"
+      ],
+      [
+        "走迷宮",
+        "小鯨魚的第一個朋友"
+      ],
+      [
+        "裝滿禮物盒",
+        "嘟嘟小汽車的第一次送貨"
+      ]
+    ],
+    "native": "繁體中文",
+    "age": "3–8歲",
+    "colors": [
+      "薄荷綠",
+      "藍色",
+      "紫色",
+      "粉紅色",
+      "橘色"
+    ],
+    "mini": "小遊戲",
+    "caption": "腕龍和世界上最小的朋友"
+  },
+  "de": {
+    "title": "KiddyMind – Ausmalen und Pop-up-Geschichten für Kinder von 3 bis 8",
+    "h": [
+      "Mal einen Dino aus.",
+      "Triff ihn im Buch."
+    ],
+    "lead": "KiddyMind ist eine Ausmal-App für Android für Kinder von 3 bis 8 Jahren. In den interaktiven Pop-up-Geschichten tragen die Figuren die Farben, die dein Kind ihnen gegeben hat.",
+    "demo": "Wähle eine Farbe für den Dino",
+    "alt": "Ein Dino-Baby neben einem gepunkteten Ei auf einem aufgeschlagenen Pop-up-Buch",
+    "play": "Auf Google Play ansehen",
+    "cost": "Kostenlos installierbar · In-App-Käufe",
+    "how": "Vom Ausmalbild zur Geschichte",
+    "steps": [
+      [
+        "Wähle ein Ausmalbild",
+        "Achte auf das Geschichtensymbol. Probier zuerst den Dino mit dem langen Hals aus."
+      ],
+      [
+        "Mal es in deinen Farben aus",
+        "Tippe, um eine Fläche zu füllen, oder male mit dem Pinsel innerhalb der Linien. Wie wäre es mit lila Punkten auf einem grünen Dino?"
+      ],
+      [
+        "Schlag das Buch auf",
+        "Öffne die Geschichte von deinem Ausmalbild aus. Spielt zusammen und helft dem kleinen Dino beim Schlüpfen."
+      ]
+    ],
+    "faqTitle": "Fragen von Eltern",
+    "faq": [
+      [
+        "Welchen Ausmalmodus sollten wir ausprobieren?",
+        "Für 3- bis 5-Jährige eignet sich das Ausfüllen per Fingertipp. Für 5- bis 8-Jährige ist der Pinsel ein guter Einstieg. Jeder Pinselstrich bleibt in der Fläche, in der er beginnt. Wenn ihr auf einer bereits ausgemalten Seite den Modus wechselt, wird die Seite nach eurer Bestätigung zurückgesetzt."
+      ],
+      [
+        "Gibt es zu jedem Bild eine Geschichte?",
+        "Nur Seiten mit dem Geschichtensymbol öffnen ein Buch. Andere Bilder könnt ihr in eurer Sammlung speichern."
+      ],
+      [
+        "Was können wir kostenlos spielen?",
+        "Die Geschichten vom Brachiosaurus und vom kleinen Auto lassen sich ohne Sterne öffnen. Für manche anderen Geschichten und Ausmalbilder braucht ihr Sterne."
+      ],
+      [
+        "Können wir eigene Fotos ausmalen?",
+        "Ja. Wählt ein Foto auf dem Gerät aus, um daraus ein Ausmalbild zu machen. Aus einem Foto-Ausmalbild lässt sich keine Geschichte öffnen."
+      ],
+      [
+        "Welche Minispiele gibt es?",
+        "Findet passende Kartenpaare, zeichnet den Weg durchs Labyrinth nach oder verbindet einen Wasserlauf. Welches Spiel angeboten wird, hängt von der Geschichte und der Alterseinstellung ab."
+      ],
+      [
+        "In welchen Sprachen gibt es eine Vorlesefunktion?",
+        "Die Geschichten mit Brachio und dem kleinen Elefanten gibt es mit koreanischer und englischer Sprachausgabe. Zeilen ohne Aufnahme erscheinen als Text."
+      ]
+    ],
+    "language": "Sprache",
+    "more": "Minispiele aus den Geschichten",
+    "privacy": "Datenschutz",
+    "guide": "Ratgeber für Eltern",
+    "contact": "Kontakt",
+    "games": [
+      [
+        "Wasserweg-Puzzle",
+        "Babyelefant und der Regenbogenspaß"
+      ],
+      [
+        "Labyrinth",
+        "Babywals erster Freund"
+      ],
+      [
+        "Geschenke einpacken",
+        "Brumms erste Lieferung"
+      ]
+    ],
+    "native": "Deutsch",
+    "age": "3–8 Jahre",
+    "colors": [
+      "Mintgrün",
+      "Blau",
+      "Violett",
+      "Rosa",
+      "Orange"
+    ],
+    "mini": "Minispiele",
+    "caption": "Brachio und der kleinste Freund"
+  },
+  "es": {
+    "title": "KiddyMind – Dibujos para colorear y cuentos pop-up de 3 a 8 años",
+    "h": [
+      "Colorea un dino.",
+      "Encuéntralo en un cuento."
+    ],
+    "lead": "KiddyMind es una app para colorear en Android para niños de 3 a 8 años. Los personajes de los cuentos pop-up interactivos llevan los colores que les haya dado tu peque.",
+    "demo": "Elige un color para el dino",
+    "alt": "Un bebé dinosaurio junto a un huevo con manchas sobre un libro pop-up abierto",
+    "play": "Ver en Google Play",
+    "cost": "Instalación gratuita · Compras en la aplicación",
+    "how": "Del dibujo al cuento",
+    "steps": [
+      [
+        "Elige un dibujo",
+        "Busca el icono de cuento. Prueba primero con el dinosaurio de cuello largo."
+      ],
+      [
+        "Píntalo a tu gusto",
+        "Toca una zona para rellenarla o pinta con el pincel sin salirte de las líneas. ¿Qué tal unas manchas moradas en un dino verde?"
+      ],
+      [
+        "Abre el libro",
+        "Abre el cuento desde tu dibujo. Jueguen juntos para ayudar al dinosaurio a salir del cascarón."
+      ]
+    ],
+    "faqTitle": "Preguntas de las familias",
+    "faq": [
+      [
+        "¿Qué modo de colorear podemos probar?",
+        "Para niños de 3 a 5 años, empiecen por rellenar con un toque. Para los de 5 a 8 años, prueben con el pincel. Cada pincelada se queda dentro de la zona donde empezó. Si cambian de modo en una página ya coloreada, esta se restablecerá cuando confirmen el cambio."
+      ],
+      [
+        "¿Todos los dibujos tienen un cuento?",
+        "Solo las páginas con el icono de cuento abren un libro. Los demás dibujos se pueden guardar en su colección."
+      ],
+      [
+        "¿A qué podemos jugar gratis?",
+        "Los cuentos del braquiosaurio y del cochecito se abren sin estrellas. Para algunos otros cuentos y dibujos, hacen falta estrellas."
+      ],
+      [
+        "¿Podemos colorear nuestras propias fotos?",
+        "Sí. Elijan una foto del dispositivo para convertirla en un dibujo para colorear. Los dibujos creados a partir de fotos no abren cuentos."
+      ],
+      [
+        "¿Qué minijuegos hay?",
+        "Prueben a encontrar parejas de cartas, trazar un camino en un laberinto o conectar tramos de un canal. La actividad depende del cuento y de la edad seleccionada."
+      ],
+      [
+        "¿En qué idiomas se pueden escuchar los cuentos?",
+        "Los cuentos de Braquio y del elefantito tienen narración en coreano e inglés. Los diálogos sin grabación se muestran en pantalla."
+      ]
+    ],
+    "language": "Idioma",
+    "more": "Minijuegos de los cuentos",
+    "privacy": "Privacidad",
+    "guide": "Guía para familias",
+    "contact": "Contacto",
+    "games": [
+      [
+        "Puzle de agua",
+        "El chapuzón arcoíris del elefantito"
+      ],
+      [
+        "Laberinto",
+        "El primer amigo de Bebé Ballena"
+      ],
+      [
+        "Coloca los regalos",
+        "La primera entrega de Brum"
+      ]
+    ],
+    "native": "Español",
+    "age": "3–8 años",
+    "colors": [
+      "Menta",
+      "Azul",
+      "Morado",
+      "Rosa",
+      "Naranja"
+    ],
+    "mini": "Minijuegos",
+    "caption": "Braquio y el amigo más pequeño"
+  },
+  "fr": {
+    "title": "KiddyMind – Coloriage et histoires pop-up pour les 3 à 8 ans",
+    "h": [
+      "Colorie un dino.",
+      "Retrouve-le dans un livre."
+    ],
+    "lead": "KiddyMind est une appli de coloriage Android pour les enfants de 3 à 8 ans. Les personnages des histoires pop-up interactives prennent les couleurs choisies par votre enfant.",
+    "demo": "Choisis une couleur pour le dino",
+    "alt": "Un bébé dinosaure à côté d’un œuf tacheté sur un livre pop-up ouvert",
+    "play": "Voir sur Google Play",
+    "cost": "Installation gratuite · Achats intégrés",
+    "how": "Du coloriage à l’histoire",
+    "steps": [
+      [
+        "Choisis un dessin",
+        "Repère le symbole qui indique une histoire. Essaie d’abord le dinosaure au long cou."
+      ],
+      [
+        "Colorie à ta façon",
+        "Touche une zone pour la remplir ou peins au pinceau sans dépasser. Et si tu mettais des taches violettes sur un dino vert ?"
+      ],
+      [
+        "Ouvre le livre",
+        "Ouvre l’histoire depuis ton dessin. Jouez ensemble pour aider le petit dinosaure à sortir de son œuf."
+      ]
+    ],
+    "faqTitle": "Les questions des parents",
+    "faq": [
+      [
+        "Quel mode de coloriage essayer ?",
+        "Pour les 3 à 5 ans, commencez par le remplissage au toucher. Pour les 5 à 8 ans, essayez le pinceau. Un trait de pinceau reste dans la zone où il a commencé. Si vous changez de mode sur une page déjà coloriée, elle est réinitialisée après votre confirmation."
+      ],
+      [
+        "Y a-t-il une histoire pour chaque dessin ?",
+        "Seules les pages qui portent le symbole d’une histoire ouvrent un livre. Vous pouvez enregistrer les autres dessins dans votre collection."
+      ],
+      [
+        "À quoi peut-on jouer gratuitement ?",
+        "Les histoires du brachiosaure et de la petite voiture s’ouvrent sans étoiles. Certaines autres histoires et pages nécessitent des étoiles."
+      ],
+      [
+        "Peut-on colorier nos propres photos ?",
+        "Oui. Choisissez une photo sur votre appareil pour la transformer en page de coloriage. Un coloriage créé à partir d’une photo n’ouvre pas d’histoire."
+      ],
+      [
+        "Quels mini-jeux sont proposés ?",
+        "Retrouvez les paires de cartes, tracez un chemin dans un labyrinthe ou reliez les parties d’un cours d’eau. L’activité dépend de l’histoire et de la tranche d’âge sélectionnée."
+      ],
+      [
+        "Dans quelles langues peut-on écouter les histoires ?",
+        "Les histoires de Brachio et du petit éléphant sont racontées en coréen et en anglais. Les répliques sans enregistrement s’affichent à l’écran."
+      ]
+    ],
+    "language": "Langue",
+    "more": "Les mini-jeux des histoires",
+    "privacy": "Confidentialité",
+    "guide": "Guide des parents",
+    "contact": "Contact",
+    "games": [
+      [
+        "Puzzle du ruisseau",
+        "Le bain arc-en-ciel du petit éléphant"
+      ],
+      [
+        "Labyrinthe",
+        "Le premier ami de Bébé Baleine"
+      ],
+      [
+        "Range les cadeaux",
+        "La première livraison de Vroum"
+      ]
+    ],
+    "native": "Français",
+    "age": "3–8 ans",
+    "colors": [
+      "Menthe",
+      "Bleu",
+      "Violet",
+      "Rose",
+      "Orange"
+    ],
+    "mini": "Mini-jeux",
+    "caption": "Brachio et le plus petit ami"
+  },
+  "it": {
+    "title": "KiddyMind – Disegni da colorare e storie pop-up dai 3 agli 8 anni",
+    "h": [
+      "Colora un dinosauro.",
+      "Incontralo in un libro."
+    ],
+    "lead": "KiddyMind è un’app Android per colorare, pensata per bambini dai 3 agli 8 anni. I colori scelti dal tuo bambino si ritrovano nei personaggi delle storie pop-up interattive.",
+    "demo": "Scegli un colore per il dinosauro",
+    "alt": "Un cucciolo di dinosauro accanto a un uovo maculato su un libro pop-up aperto",
+    "play": "Vedi su Google Play",
+    "cost": "Installazione gratuita · Acquisti in-app",
+    "how": "Dal disegno alla storia",
+    "steps": [
+      [
+        "Scegli un disegno",
+        "Cerca il simbolo della storia. Per iniziare, prova il dinosauro dal collo lungo."
+      ],
+      [
+        "Coloralo come vuoi",
+        "Tocca una zona per riempirla oppure usa il pennello senza uscire dai contorni. Che ne dici di un dinosauro verde a macchie viola?"
+      ],
+      [
+        "Apri il libro",
+        "Apri la storia dal tuo disegno. Giocate insieme per aiutare il piccolo dinosauro a uscire dall’uovo."
+      ]
+    ],
+    "faqTitle": "Le domande dei genitori",
+    "faq": [
+      [
+        "Quale modalità di colorazione possiamo provare?",
+        "Dai 3 ai 5 anni, iniziate con il riempimento al tocco. Dai 5 agli 8 anni, provate il pennello. Ogni pennellata resta nella zona in cui è iniziata. Se cambiate modalità su una pagina già colorata, la pagina tornerà com’era all’inizio dopo la vostra conferma."
+      ],
+      [
+        "Ogni disegno ha una storia?",
+        "Solo le pagine con il simbolo della storia aprono un libro. Potete salvare gli altri disegni nella vostra raccolta."
+      ],
+      [
+        "A cosa possiamo giocare gratis?",
+        "Le storie del brachiosauro e della macchinina si aprono senza stelle. Per alcune altre storie e pagine servono le stelle."
+      ],
+      [
+        "Possiamo colorare le nostre foto?",
+        "Sì. Scegliete una foto sul dispositivo per trasformarla in un disegno da colorare. Dai disegni ricavati dalle foto non si aprono storie."
+      ],
+      [
+        "Quali minigiochi ci sono?",
+        "Provate a trovare le coppie di carte, tracciare un percorso in un labirinto o collegare i tratti di un canale. L’attività dipende dalla storia e dall’età selezionata."
+      ],
+      [
+        "In quali lingue si possono ascoltare le storie?",
+        "Le storie di Brachio e dell’elefantino sono narrate in coreano e in inglese. Le battute senza registrazione si leggono sullo schermo."
+      ]
+    ],
+    "language": "Lingua",
+    "more": "I minigiochi delle storie",
+    "privacy": "Privacy",
+    "guide": "Guida per i genitori",
+    "contact": "Contatti",
+    "games": [
+      [
+        "Puzzle del ruscello",
+        "Il bagnetto arcobaleno dell’elefantino"
+      ],
+      [
+        "Labirinto",
+        "Il primo amico di Balena Piccina"
+      ],
+      [
+        "Sistema i regali",
+        "La prima consegna di Brum"
+      ]
+    ],
+    "native": "Italiano",
+    "age": "3–8 anni",
+    "colors": [
+      "Menta",
+      "Blu",
+      "Viola",
+      "Rosa",
+      "Arancione"
+    ],
+    "mini": "Minigiochi",
+    "caption": "Brachio e il più piccolo amico"
+  },
+  "pt": {
+    "title": "KiddyMind – Colorir e histórias pop-up para crianças de 3 a 8 anos",
+    "h": [
+      "Pinte um dino.",
+      "Veja seu dino no livro."
+    ],
+    "lead": "KiddyMind é um app de colorir para Android feito para crianças de 3 a 8 anos. As cores que a criança escolhe aparecem nos personagens das histórias pop-up interativas.",
+    "demo": "Escolha uma cor para o dino",
+    "alt": "Um filhote de dinossauro ao lado de um ovo com pintinhas sobre um livro pop-up aberto",
+    "play": "Ver no Google Play",
+    "cost": "Instalação gratuita · Compras no app",
+    "how": "Do desenho à história",
+    "steps": [
+      [
+        "Escolha um desenho",
+        "Procure o ícone de história. Para começar, experimente o dinossauro de pescoço comprido."
+      ],
+      [
+        "Pinte do seu jeito",
+        "Toque para preencher uma área ou use o pincel sem sair do contorno. Que tal pintar manchas roxas num dino verde?"
+      ],
+      [
+        "Abra o livro",
+        "Abra a história a partir do seu desenho. Brinquem juntos para ajudar o dinossaurinho a sair do ovo."
+      ]
+    ],
+    "faqTitle": "Dúvidas das famílias",
+    "faq": [
+      [
+        "Qual modo de colorir podemos testar?",
+        "Dos 3 aos 5 anos, comecem preenchendo com um toque. Dos 5 aos 8, experimentem o pincel. Cada pincelada fica dentro da área onde começou. Se vocês trocarem de modo em uma página já colorida, ela volta ao estado inicial depois que confirmarem a troca."
+      ],
+      [
+        "Todo desenho tem uma história?",
+        "Só as páginas com o ícone de história abrem um livro. Os outros desenhos podem ser salvos na coleção."
+      ],
+      [
+        "O que dá para jogar de graça?",
+        "As histórias do braquiossauro e do carrinho abrem sem estrelas. Algumas outras histórias e páginas precisam de estrelas."
+      ],
+      [
+        "Podemos colorir nossas próprias fotos?",
+        "Sim. Escolham uma foto do dispositivo para transformá-la em uma página para colorir. Uma página criada a partir de uma foto não abre uma história."
+      ],
+      [
+        "Quais minijogos estão incluídos?",
+        "Experimentem encontrar pares de cartas, traçar um caminho pelo labirinto ou conectar os trechos de um canal. A atividade depende da história e da idade selecionada."
+      ],
+      [
+        "Em quais idiomas podemos ouvir as histórias?",
+        "As histórias do Braquio e do elefantinho têm narração em coreano e inglês. As falas sem gravação aparecem em texto."
+      ]
+    ],
+    "language": "Idioma",
+    "more": "Minijogos das histórias",
+    "privacy": "Privacidade",
+    "guide": "Guia para famílias",
+    "contact": "Contato",
+    "games": [
+      [
+        "Puzzle do riacho",
+        "O banho arco-íris do elefantinho"
+      ],
+      [
+        "Labirinto",
+        "O primeiro amigo da Baleia Bebê"
+      ],
+      [
+        "Arruma os presentes",
+        "A primeira entrega do Vrum"
+      ]
+    ],
+    "native": "Português",
+    "age": "3–8 anos",
+    "colors": [
+      "Menta",
+      "Azul",
+      "Roxo",
+      "Rosa",
+      "Laranja"
+    ],
+    "mini": "Minijogos",
+    "caption": "Braquio e o menor amigo do mundo"
+  },
+  "ru": {
+    "title": "KiddyMind – Раскраски и объёмные истории для детей от 3 до 8 лет",
+    "h": [
+      "Раскрась динозавра.",
+      "Встреть его в книжке."
+    ],
+    "lead": "KiddyMind — раскраски для детей от 3 до 8 лет на Android. В интерактивных книжках с объёмными иллюстрациями герои появляются именно в тех цветах, которые выбрал ваш ребёнок.",
+    "demo": "Выбери цвет для динозавра",
+    "alt": "Детёныш динозавра рядом с пятнистым яйцом на развороте книжки с объёмными иллюстрациями",
+    "play": "Открыть в Google Play",
+    "cost": "Бесплатная установка · Покупки в приложении",
+    "how": "От раскраски к истории",
+    "steps": [
+      [
+        "Выбери картинку",
+        "Ищи значок истории. Начни с динозавра с длинной шеей."
+      ],
+      [
+        "Раскрась по-своему",
+        "Коснись участка, чтобы залить его цветом, или раскрась кистью внутри контура. Как насчёт зелёного динозавра в фиолетовых пятнышках?"
+      ],
+      [
+        "Открой книжку",
+        "Открой историю прямо из своей раскраски. Поиграйте вместе и помогите динозаврику вылупиться."
+      ]
+    ],
+    "faqTitle": "Вопросы родителей",
+    "faq": [
+      [
+        "С какого режима раскрашивания начать?",
+        "Детям от 3 до 5 лет подойдёт заливка касанием, а детям от 5 до 8 лет можно предложить кисть. Мазок не выходит за пределы участка, на котором начался. Если поменять режим на уже раскрашенной странице, она вернётся к исходному виду после подтверждения."
+      ],
+      [
+        "У каждой картинки есть история?",
+        "Книжку открывают только страницы со значком истории. Остальные рисунки можно сохранить в свою коллекцию."
+      ],
+      [
+        "Во что можно поиграть бесплатно?",
+        "Истории про брахиозавра и маленькую машинку открываются без звёзд. Для некоторых других историй и страниц нужны звёзды."
+      ],
+      [
+        "Можно ли раскрашивать свои фотографии?",
+        "Да. Выберите фото на устройстве и превратите его в раскраску. Из раскраски, созданной из фотографии, нельзя открыть историю."
+      ],
+      [
+        "Какие мини-игры есть в приложении?",
+        "Попробуйте найти пары карточек, провести линию по лабиринту или соединить участки водного канала. Задание зависит от истории и выбранного возраста."
+      ],
+      [
+        "На каких языках можно слушать сказки?",
+        "В сказках про Брахио и слонёнка есть озвучка на корейском и английском языках. Если записи нет, реплику можно прочитать на экране."
+      ]
+    ],
+    "language": "Язык",
+    "more": "Мини-игры из сказок",
+    "privacy": "Конфиденциальность",
+    "guide": "Руководство для родителей",
+    "contact": "Контакты",
+    "games": [
+      [
+        "Водный пазл",
+        "Радужное купание слонёнка"
+      ],
+      [
+        "Лабиринт",
+        "Первый друг маленького кита"
+      ],
+      [
+        "Уложи подарки",
+        "Первая доставка Вжика"
+      ]
+    ],
+    "native": "Русский",
+    "age": "3–8 лет",
+    "colors": [
+      "Мятный",
+      "Синий",
+      "Фиолетовый",
+      "Розовый",
+      "Оранжевый"
+    ],
+    "mini": "Мини-игры",
+    "caption": "Брахио и самый маленький друг"
+  }
+}
