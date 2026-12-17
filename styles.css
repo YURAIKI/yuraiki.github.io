@@ -9,3 +9,4 @@
 @media(min-width:1050px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .preview-vidlens{background:#eee7ff}.scanner-card{background:linear-gradient(150deg,#fff,#e7f2ff)}
+@media(max-width:850px){.site-header .nav{height:auto;min-height:76px;flex-wrap:wrap;padding-block:12px;gap:12px}.site-header .nav nav{display:flex;order:3;flex-basis:100%;flex-wrap:wrap;gap:10px 20px}.site-header nav a{padding-block:6px}.site-header .lang-btn{margin-left:auto}}

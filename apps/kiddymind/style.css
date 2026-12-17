@@ -151,3 +151,4 @@ footer a:first-child { margin-right: auto; font-weight: bold }
   .palette { border-radius: 24px; padding: 8px 20px; font-size: .87rem }
 }
 @media (prefers-reduced-motion: reduce) { .play { transition: none } }
+@media(max-width:840px){header{flex-wrap:wrap}header nav{display:flex;order:3;flex-basis:100%;flex-wrap:wrap;justify-content:center;gap:8px 18px}header nav a{padding-block:8px}}

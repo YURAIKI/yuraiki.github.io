@@ -1,0 +1,35 @@
+.app-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  padding: 12px max(20px, calc((100% - 1200px) / 2));
+  border-bottom: 1px solid #dce2e8;
+  background: #f8fafc;
+  color: #243346;
+  font: 600 14px/1.5 system-ui, sans-serif;
+}
+
+.app-navigation a {
+  display: inline-block;
+  padding: 7px 0;
+  color: #243346;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.app-navigation a:first-child {
+  margin-right: auto;
+  font-weight: 800;
+}
+
+.app-navigation a:focus-visible {
+  outline: 3px solid #6c63ff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .app-navigation a:first-child {
+    flex-basis: 100%;
+  }
+}
