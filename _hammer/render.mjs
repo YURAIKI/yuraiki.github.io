@@ -68,7 +68,7 @@ export function render({site, routes, copy, tag}) {
           <div><h3>${esc(title)}</h3><p>${esc(body)}</p></div>
         </li>`);
   const crew=t.stories.map(([name,body],i)=>`<li>
-        <img loading="lazy" src="${art}${['worker','penguin','cat'][i]}.webp" alt="" width="${i===1?536:534}" height="${i===2?354:352}">
+        <img loading="lazy" src="${art}${['worker','office','penguin','cat'][i]}.webp" alt="" width="${[534,535,536,534][i]}" height="${[352,354,352,354][i]}">
         <h3>${esc(name)}</h3><p>${esc(body)}</p>
       </li>`);
   const questions=t.qa.map(([q,a],i)=>`<details id="answer-${i+1}"${i===0?' open':''}>
