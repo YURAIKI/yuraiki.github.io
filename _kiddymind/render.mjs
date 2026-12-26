@@ -1,3 +1,4 @@
+import {appNavigation, navigationStyle} from '../_shared/navigation.mjs';
 import {graph, faqAnchors} from './metadata.mjs';
 
 const play = 'https://play.google.com/store/apps/details?id=com.yuraiki.drawing';
@@ -82,8 +83,10 @@ export function render({site, routes, copy, tag}) {
   <link rel="icon" href="${art}icon.webp">
   <link rel="stylesheet" href="${base}style.css">
   <script type="application/ld+json">${graph(site,tag,t,url,publicArt)}</script>
+  ${navigationStyle(tag)}
 </head>
 <body id="app">
+${appNavigation(tag)}
 <header class="wrap">
   <a class="brand" href="#app"><img width="48" height="48" src="${art}icon.webp" alt="">Kiddy<span>Mind</span></a>
   <nav><a href="#guide">${esc(t.how)}</a><a href="#play">${esc(t.mini)}</a><a href="#faq">${esc(t.faqTitle)}</a></nav>
@@ -95,7 +98,7 @@ export function render({site, routes, copy, tag}) {
 <main>
   <section class="intro wrap">
     <div class="pitch">
-      <span class="tag"><i aria-hidden="true">✦</i> Android &nbsp;·&nbsp; ${esc(t.age)}</span>
+      <span class="tag"><i aria-hidden="true">✦</i> Android 11+ &nbsp;·&nbsp; ${esc(t.age)}</span>
       <h1>${esc(t.h[0])} <em>${esc(t.h[1])}</em></h1>
       <p>${esc(t.lead)}</p>
       <div class="download">${action}<small>${esc(t.cost)}</small></div>

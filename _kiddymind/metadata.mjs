@@ -37,7 +37,8 @@ export function graph(site, tag, text, url, art) {
       {
         '@type': 'MobileApplication', '@id': appId, name: 'KiddyMind',
         alternateName: ['키디마인드', 'Kiddy Mind'],
-        applicationCategory: 'GameApplication', operatingSystem: 'Android',
+        applicationCategory: 'GameApplication', operatingSystem: 'Android 11+',
+        featureList: [...text.steps, ...text.games].map(([name]) => name),
         description: text.lead, url: product, installUrl: play, sameAs: play,
         publisher: {'@id': company['@id']}, image: art + 'cover.jpg',
         screenshot: ['page', 'paint', 'story'].map(name => art + name + '.webp'),

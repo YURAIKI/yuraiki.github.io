@@ -1,3 +1,4 @@
+import {appNavigation, navigationStyle} from '../_shared/navigation.mjs';
 const playURL = 'https://play.google.com/store/apps/details?id=com.yuraiki.hammer';
 const storeLanguages = {'zh-Hans':'zh_CN', 'zh-Hant':'zh_TW'};
 const locale = {ko:'ko_KR',en:'en_US',ja:'ja_JP','zh-Hans':'zh_CN','zh-Hant':'zh_TW',de:'de_DE',es:'es_ES',fr:'fr_FR',it:'it_IT'};
@@ -106,8 +107,10 @@ export function render({site, routes, copy, tag}) {
   <link rel="stylesheet" href="${base}style.css">
   <link rel="preload" as="font" href="${base}fonts/${tag==='ko'?'blackhansans':'anton'}.woff2" type="font/woff2" crossorigin>
   <script type="application/ld+json">${identity(t,tag,site,url,fullArt,cover)}</script>
+  ${navigationStyle(tag)}
 </head>
 <body id="app">
+${appNavigation(tag)}
 <a class="skip" href="#main">${esc(t.skip)}</a>
 <header class="wrap">
   <a href="#app" class="brand"><img src="${art}icon.webp" width="48" height="48" alt="">${esc(t.name)}</a>

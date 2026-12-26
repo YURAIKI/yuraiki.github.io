@@ -1,0 +1,72 @@
+*{box-sizing:border-box}
+body{--ink:#1c2141;--accent:#5223ce;--tint:#f3f0ff;--line:#dcddea;margin:0;background:#fff;color:var(--ink);font:17px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.finder{--ink:#102942;--accent:#04665f;--tint:#e6f8f4;--line:#cedfdf}
+a{color:var(--accent);text-underline-offset:4px;font-weight:700}
+.wrap{width:min(1140px,90%);margin-inline:auto}
+header,header a,footer,.actions,.sample label,.signal p{display:flex;align-items:center;gap:14px}
+header,footer,.sample label,.signal p{justify-content:space-between}
+header{padding:24px 0}
+header a:first-child{font-size:23px;letter-spacing:-.9px;color:var(--ink);text-decoration:none}
+header img{border-radius:12px}
+.hero,#faq{display:grid;align-items:center;grid-template-columns:1.17fr 1fr;gap:7%;padding-block:52px 86px}
+h1,h2,h3,p,figure,ol{margin:0}
+h1,h2,h3,summary{line-height:1.25;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(42px,4.4vw,65px);margin:20px 0 24px}
+h2{font-size:clamp(30px,3.1vw,44px)}
+h3{font-size:23px;margin:16px 0 12px}
+p,figcaption{color:#485169}
+.hero>div>p:first-of-type{font-size:19px;max-width:50ch}
+small,.cost,figcaption{font-size:14px}
+small{font-weight:800;color:var(--accent);letter-spacing:.07em}
+.actions,footer{flex-wrap:wrap}
+.actions{margin:30px 0 12px;gap:16px 24px;font-size:16px}
+.button{background:var(--accent);color:white;border-radius:14px;padding:15px 21px;text-decoration:none}
+figure{background:var(--tint);padding:36px 8% 24px;border-radius:36px;position:relative}
+.sample{position:relative;background:#fff;border-radius:20px;box-shadow:0 15px 32px #14104012;padding:24px}
+.sample input{position:absolute;opacity:0;width:1px;height:1px}
+.sample label{cursor:pointer;min-height:48px;color:var(--accent);margin-top:10px}
+.sample label span{display:grid;place-items:center;border-radius:50%;background:var(--tint);width:44px;height:44px;font-size:24px}
+.sample input:focus-visible~label,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.sample input:not(:checked)~.example+.example,.sample input:checked+.example,.sample input:checked~label .one,.sample input:not(:checked)~label .two{display:none}
+.example{min-height:248px}
+.example strong{display:block;font-size:clamp(21px,2vw,29px);letter-spacing:-.04em;line-height:1.3;margin:10px 0}
+.query{background:var(--tint);border-radius:10px;padding:5px 14px;color:var(--accent);font-weight:700}
+.query span{font-size:21px}
+.paper{padding:18px 4px 0}
+.paper i{display:block;background:#edf0f6;width:96%;height:7px;border-radius:6px;margin-block:12px}
+.paper i:last-child{width:60%}
+mark{background:#ffe488;color:inherit}
+.signal{padding-top:6px}
+.wave{height:96px;display:flex;align-items:center;gap:2%;margin:20px 0;background:linear-gradient(transparent 49%,#dde8e9 49% 51%,transparent 51%)}
+.wave i{flex:1;background:#0a8d80;border-radius:12px}
+.signal b{color:var(--accent);font-size:22px}
+figcaption{text-align:center;margin-top:20px;line-height:1.5}
+#guide{padding:74px 0;background:var(--tint)}
+ol{margin:40px 0 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;list-style:none;padding:0}
+li{border-top:2px solid var(--accent);padding-top:14px}
+.note{padding:20px 24px;background:#fff;border-radius:16px;color:var(--ink)}
+#faq{align-items:start;grid-template-columns:1fr 2fr;padding-top:86px}
+#faq h2{margin-bottom:16px}
+details{border-top:1px solid var(--line);scroll-margin-top:24px}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:720;font-size:20px;padding:24px 0;line-height:1.5}
+details p{padding-bottom:26px}
+footer{padding-block:32px;border-top:1px solid var(--line);font-size:15px}
+footer a:first-child{margin-right:auto;color:var(--ink)}
+@media(max-width:840px){
+  .hero,#faq,ol{grid-template-columns:1fr;gap:34px}
+  .hero,#guide,#faq{padding-block:42px}
+  figure{width:min(100%,510px);justify-self:center}
+  header a:first-child{font-size:19px;gap:9px}
+  header img{width:38px;height:38px}
+  .sample{padding:18px}
+  .hero>div>p:first-of-type{font-size:17px}
+  h1{font-size:clamp(34px,8vw,51px)}
+  footer{justify-content:flex-start}
+  footer a:first-child{flex-basis:100%}
+}
+@media(max-width:410px){
+  figure{padding:20px 14px}
+  .example{min-height:265px}
+  .signal b{font-size:18px}
+}

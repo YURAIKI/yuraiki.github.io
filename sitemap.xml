@@ -2,6 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yuraiki.kr/</loc></url>
   <url><loc>https://yuraiki.kr/parent-guide.html</loc></url>
+  <url><loc>https://yuraiki.kr/contact.html</loc></url>
+  <url><loc>https://yuraiki.kr/privacy.html</loc></url>
+  <url><loc>https://yuraiki.kr/child-safety.html</loc></url>
+  <url><loc>https://yuraiki.kr/terms.html</loc></url>
+  <url><loc>https://yuraiki.kr/refund.html</loc></url>
+  <url><loc>https://yuraiki.kr/data-deletion.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/en/</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/ko/privacy.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/ko/terms.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/ko/refund.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/ko/data-deletion.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/en/privacy.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/en/terms.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/en/refund.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/vidlens/en/data-deletion.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/smart-glasses-scanner/</loc></url>
+  <url><loc>https://yuraiki.kr/apps/smart-glasses-scanner/en/</loc></url>
+  <url><loc>https://yuraiki.kr/apps/smart-glasses-scanner/privacy.html</loc></url>
+  <url><loc>https://yuraiki.kr/apps/smart-glasses-scanner/terms.html</loc></url>
   <url><loc>https://yuraiki.kr/apps/kiddymind/</loc></url>
   <url><loc>https://yuraiki.kr/apps/kiddymind/en/</loc></url>
   <url><loc>https://yuraiki.kr/apps/kiddymind/ja/</loc></url>

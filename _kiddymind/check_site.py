@@ -13,6 +13,13 @@ ANCHORS = ["modes", "pages", "free", "photos", "games", "audio"]
 HAMMER = json.loads((ROOT / "_hammer/copy.json").read_text(encoding="utf-8"))
 HAMMER_ROUTES = {tag: "games/smash-your-way-up/" + ("" if tag == "ko" else tag.lower() + "/") for tag in HAMMER}
 HAMMER_ANCHORS = [f"answer-{i}" for i in range(1, 6)]
+GUIDES = {"vidlens": ("vidlens", 7), "smart-glasses-scanner": ("scanbluetooth", 6)}
+POLICIES = ["parent-guide.html", "contact.html", "privacy.html", "terms.html", "refund.html",
+            "child-safety.html", "data-deletion.html", "apps/smart-glasses-scanner/privacy.html",
+            "apps/smart-glasses-scanner/terms.html"] + [
+    f"apps/vidlens/{tag}/{name}.html" for tag in ("ko", "en")
+    for name in ("privacy", "terms", "refund", "data-deletion")
+]
 
 
 class Page(HTMLParser):
@@ -68,7 +75,7 @@ class Page(HTMLParser):
         if tag == "script" and attrs.get("type") == "application/ld+json":
             self._json = True
             self._buffer = ""
-        if tag == "details" and attrs.get("id") in ANCHORS + HAMMER_ANCHORS:
+        if tag == "details" and attrs.get("id"):
             self._detail = attrs["id"]
             self.faq[self._detail] = {"question": "", "answer": ""}
         if self._detail and tag in ("summary", "p"):
@@ -187,21 +194,70 @@ def validate_hammer(tag, path):
     return len(questions)
 
 
+def validate_guide(key, tag, path):
+    """Require app links, localized metadata and exact FAQ parity for the utility apps."""
+    package, expected_count = GUIDES[key]
+    page = Page(ROOT / path / "index.html")
+    url = SITE + "/" + path
+    base = SITE + "/apps/" + key + "/"
+    assert page.lang == tag and page.h1 == 1 and page.title, path
+    assert page.canonical == page.meta["og:url"] == [url], path
+    assert page.meta["og:title"] == [page.title], path
+    assert page.meta["description"] == page.meta["og:description"], path
+    assert page.meta["description"][0] in page.text, path
+    assert page.alternates == {"ko": base, "en": base + "en/", "x-default": base + "en/"}, path
+    nodes = page.nodes()
+    app = nodes[base + "#app"]
+    store = "https://play.google.com/store/apps/details?id=com.yuraiki." + package
+    assert app["installUrl"] == app["sameAs"] == store, path
+    assert app["url"] == base and app["image"] == page.meta["og:image"][0], path
+    assert nodes[url + "#page"]["mainEntity"] == {"@id": base + "#app"}, path
+    assert any(link.startswith(store + "&") for link in page.links), path
+    questions = nodes[url + "#faq"]["mainEntity"]
+    assert len(questions) == len(page.faq) == expected_count, path
+    for anchor, item in zip(page.faq, questions):
+        assert item["url"] == url + "#" + anchor, path
+        assert page.faq[anchor] == {"question": item["name"], "answer": item["acceptedAnswer"]["text"]}, path
+    validate_local_links(page)
+    return len(questions)
+
+
 def main():
     """Fail the publication check if content, links, or discovery metadata are inconsistent."""
     count = sum(validate_product(tag, route) for tag, route in ROUTES.items())
     count += sum(validate_hammer(tag, route) for tag, route in HAMMER_ROUTES.items())
+    guides = []
+    for key in GUIDES:
+        for tag in ("ko", "en"):
+            path = f"apps/{key}/" + ("" if tag == "ko" else "en/")
+            count += validate_guide(key, tag, path)
+            guides.append(path)
     home = Page(ROOT / "index.html")
     assert home.canonical == [SITE + "/"] and home.h1 == 1
     assert home.meta["og:title"] == [home.title]
     assert home.meta["og:description"] == home.meta["description"]
     assert home.meta["og:url"] == home.canonical
     assert home.nodes()[SITE + "/#company"]["url"] == SITE + "/"
+    items = home.nodes()[SITE + "/#app"]["itemListElement"]
+    assert len(items) == 4
+    for record, route in zip(items, [ROUTES["ko"], HAMMER_ROUTES["ko"], guides[0], guides[2]]):
+        app = record["item"]
+        assert app["url"] == SITE + "/" + route and route in home.links, route
+        assert any(href.startswith(app["installUrl"] + "&") for href in home.links), route
     validate_local_links(home)
+    for path in POLICIES:
+        policy = Page(ROOT / path)
+        assert policy.canonical == [SITE + "/" + path] and policy.meta["description"][0], path
+        assert policy.h1 == 1, path
+        if path.startswith("apps/vidlens/"):
+            base = SITE + "/apps/vidlens/"
+            assert all(policy.alternates[lang] == base + lang + "/" + policy.path.name
+                       for lang in ("ko", "en")), path
+        validate_local_links(policy)
     sitemap = ET.parse(ROOT / "sitemap.xml")
     urls = [node.text for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-    routes = [*ROUTES.values(), *HAMMER_ROUTES.values()]
-    expected = {SITE + "/", SITE + "/parent-guide.html", *[SITE + "/" + value for value in routes]}
+    routes = [*ROUTES.values(), *HAMMER_ROUTES.values(), *guides]
+    expected = {SITE + "/", *[SITE + "/" + value for value in routes + POLICIES]}
     assert set(urls) == expected and len(urls) == len(expected)
     assert f"Sitemap: {SITE}/sitemap.xml" in (ROOT / "robots.txt").read_text(encoding="utf-8")
     print(f"PASS: homepage, {len(routes)} localized pages, {count} visible FAQ answers, language links, local assets and sitemap.")

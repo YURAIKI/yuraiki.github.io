@@ -53,18 +53,18 @@ This website is a product/policy template, not legal advice. The final policies 
 
 ## Smart Glasses Bluetooth Signal Finder
 
-- App name: 스마트 글래스.몰카 신호 찾기
+- App name: 스마트 안경 탐지기, 블루투스 신호검색 (Smart Glasses & Bluetooth Finder)
 - Policies: apps/smart-glasses-scanner/privacy.html and terms.html (Korean).
-- Policy source: C:/AndroidProject/scanbluetooth/privacy-site/dist/, copied on 2026-11-18.
-- Keep disclosures aligned with Bluetooth scanning, in-memory results, AdMob/UMP and the fixed ad-free period.
+- Check scanner features in the Android project before publishing policy changes.
+- Keep disclosures aligned with transient scans, saved devices, magnetic readings and AdMob/UMP.
 
 ## Search metadata and publication checks
 
 The public website source is maintained in `yuraiki/yuraiki.github.io`. GitHub Pages
 serves the site at `https://yuraiki.kr/`; keep the existing `CNAME`.
 
-- Edit localized text in `_kiddymind/copy.json` or `_hammer/copy.json`. Both
-  generators use `_shared/sitemap.mjs` to keep both products in the sitemap.
+- Edit localized text in `_kiddymind/copy.json` or `_hammer/copy.json`. Edit the Korean and English utility guides in `_guides/copy.mjs`. All
+  generators use `_shared/sitemap.mjs` to keep all products in the sitemap.
 - For Hammer Go!, update `storeName` in each language when a Google Play title
   changes. Keep the installed app name and the Play package identifier stable.
 - `_kiddymind/metadata.mjs` links the company, website, app, localized pages, and
@@ -78,12 +78,14 @@ Before committing a content or metadata change, run:
 ```sh
 node _kiddymind/build.mjs
 node _hammer/build.mjs
+node _guides/build.mjs
 node _kiddymind/build.mjs --check
 node _hammer/build.mjs --check
+node _guides/build.mjs --check
 python3 _kiddymind/check_site.py
 ```
 
-The checks validate all 20 localized pages, 111 visible FAQ answers, canonical and
+The checks validate all 24 localized pages, 137 visible FAQ answers, canonical and
 language links, local targets, app identity, homepage metadata, and sitemap.
 The KiddyMind generator check and shared Python validator also run on pushes to
 `main` and on pull requests.

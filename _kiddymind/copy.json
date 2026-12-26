@@ -5,7 +5,7 @@
       "내가 칠한 공룡이",
       "동화 속으로!"
     ],
-    "lead": "키디마인드(KiddyMind)는 3~8세 어린이를 위한 안드로이드 색칠놀이 앱이에요. 아이가 브라키오를 보라색으로 칠하면 팝업 동화에도 보라색 브라키오가 등장해요.",
+    "lead": "키디마인드(KiddyMind)는 3~8세 어린이가 색칠놀이와 퍼즐, 팝업 동화를 즐기는 안드로이드 앱이에요. 브라키오를 보라색으로 칠하면 동화에서도 보라색 브라키오를 만나요.",
     "demo": "공룡의 색을 골라 보세요",
     "alt": "펼친 팝업북 위에 서 있는 아기 공룡과 점박이 알",
     "play": "Google Play에서 보기",
@@ -37,19 +37,19 @@
       ],
       [
         "무료로 볼 수 있는 동화는 무엇인가요?",
-        "《브라키오와 세상에서 가장 작은 친구》와 《붕붕 꼬마 자동차의 첫 배달》은 별 없이 열 수 있어요. 일부 도안과 동화는 별이 필요해요."
+        "《브라키오와 세상에서 가장 작은 친구》와 《붕붕 꼬마 자동차의 첫 배달》은 별 없이 읽을 수 있어요. 나머지 동화는 한 편에 별 20개로 열 수 있어요."
       ],
       [
         "우리 집 강아지 사진도 색칠할 수 있나요?",
-        "네. ‘내 사진으로 색칠하기’에서 기기에 저장된 사진을 골라 도안을 만들 수 있어요. 사진으로 만든 도안에는 동화가 연결되지 않아요."
+        "네. ‘내 사진으로 색칠하기’에서 기기에 저장된 사진을 골라 도안을 만들 수 있어요. 사진으로 만든 도안에는 동화가 연결되지 않아요. 처음에는 사진 5장을 가져올 수 있고, 상점에서 별 50개로 5회를 더 충전할 수 있어요."
       ],
       [
-        "동화 속 미니게임은 어떻게 다시 하나요?",
-        "동화를 한 번 열면 연결된 미니게임이 홈의 미니게임 목록에 열려요. 동화 안에서는 연령 설정에 따라 놀이가 달라져요. 예를 들어 코끼리의 물길을 손으로 따라 그리거나 블록으로 이어 볼 수 있어요."
+        "동화에는 어떤 미니게임이 있나요?",
+        "아기 코끼리 동화에서는 나이 설정에 따라 손가락으로 물길을 그리거나 블록을 이어 물길을 만들어요."
       ],
       [
-        "한국어와 영어로 동화를 들을 수 있나요?",
-        "브라키오와 아기 코끼리 동화는 한국어와 영어로 들을 수 있어요. 언어 설정과 동화의 음성 옵션을 확인해 주세요. 녹음이 없는 대사는 글로 읽을 수 있어요."
+        "동화의 글과 음성은 어떻게 설정하나요?",
+        "앱 언어와 별도로 동화 글을 11가지 언어 중에서 고를 수 있어요. 글 언어와 자동 읽기 설정은 다음에도 유지돼요. 동화 언어를 한국어로 설정하고 음성을 켜면 녹음된 대사를 들을 수 있어요."
       ]
     ],
     "language": "언어",
@@ -89,7 +89,7 @@
       "Color a dinosaur.",
       "Meet it in a book."
     ],
-    "lead": "KiddyMind is an Android coloring app for kids ages 3–8. If your child paints Brachio purple, a purple dinosaur pops up in their interactive story.",
+    "lead": "KiddyMind is an Android coloring app with jigsaw puzzles and pop-up stories for kids ages 3–8. Paint Brachio purple and a purple dinosaur pops up in the story.",
     "demo": "Pick a color for the dinosaur",
     "alt": "A baby dinosaur and a spotted egg on an open pop-up book",
     "play": "View on Google Play",
@@ -121,19 +121,19 @@
       ],
       [
         "Which stories are free?",
-        "You can open “Brachio and the Smallest Friend” and “Vroom’s First Delivery” without stars. Some other stories and coloring pages require stars."
+        "“Brachio and the Smallest Friend” and “Vroom's First Delivery” are free to read. Other stories cost 20 stars each."
       ],
       [
         "Can we turn a family photo into a coloring page?",
-        "Yes. Choose a photo on your device to make a coloring page. Photo pages don’t have a linked story."
+        "Yes. Choose a photo on your device to make a coloring page. Photo pages don’t have a linked story. You start with 5 photo imports. Another 5 cost 50 stars in the shop."
       ],
       [
-        "Can we play the mini-games again?",
-        "Open a story once to unlock its games in the Mini Games menu on the home screen. Inside a story, activities vary by age setting. In the elephant story, kids can trace a waterway or connect it with puzzle pieces."
+        "What mini-games can kids play in the stories?",
+        "In the baby elephant story, kids trace a waterway with a finger or connect blocks to build one, depending on the age setting."
       ],
       [
-        "Can we listen in English or Korean?",
-        "The Brachio and baby elephant stories have English and Korean narration. Select a supported language and turn on voice playback in the story. Lines without a recording are shown as text."
+        "How do story language and narration work?",
+        "Choose from 11 languages for the story text independently of the app language. KiddyMind remembers your text language and auto-read setting. Choose Korean as the story language and enable voice playback to hear recorded lines."
       ]
     ],
     "language": "Language",
@@ -173,7 +173,7 @@
       "恐竜に色をぬろう。",
       "絵本で会おう。"
     ],
-    "lead": "KiddyMindは3〜8歳向けのAndroidぬりえアプリです。自分で色をぬった恐竜が、その色のまま飛び出す絵本の主人公になります。",
+    "lead": "KiddyMindは3〜8歳向けのぬりえとジグソーパズル、飛び出す絵本を楽しめるAndroidアプリです。自分で色をぬった恐竜が、その色のまま飛び出す絵本の主人公になります。",
     "demo": "恐竜の色を選ぼう",
     "alt": "開いたポップアップ絵本の上で、赤ちゃん恐竜が模様のある卵のそばにいます",
     "play": "Google Play で見る",
@@ -205,19 +205,19 @@
       ],
       [
         "無料で何が遊べますか？",
-        "ブラキオサウルスと小さな車の物語は星なしで開けます。一部の物語やぬりえには星が必要です。"
+        "「ブラキオと世界でいちばん小さな友だち」と「ブーブーのはじめてのお届け」は星なしで読めます。ほかのお話は1話につき星20個で開けます。"
       ],
       [
         "自分の写真にも色をぬれますか？",
-        "はい。端末の写真を選んでぬりえにできます。写真のぬりえから物語は開けません。"
+        "はい。端末の写真を選んでぬりえにできます。写真のぬりえから物語は開けません。最初は写真を5枚取り込めます。ショップで星50個を使うと、さらに5枚取り込めます。"
       ],
       [
         "どんなミニゲームがありますか？",
-        "物語を一度開くと、関連するミニゲームがホーム画面の「ミニゲーム」一覧で遊べるようになります。カードの絵合わせ、迷路なぞり、水路つなぎなどがあります。物語と年齢設定によって遊べる内容が変わります。"
+        "赤ちゃんゾウのお話では、年齢設定に応じて指で水路を描いたり、ブロックをつないで水路を作ったりします。"
       ],
       [
-        "読み聞かせはどの言語に対応していますか？",
-        "ブラキオとゾウの赤ちゃんのお話では、韓国語と英語の音声を選べます。音声のないセリフは文字で表示されます。"
+        "絵本の言語と音声はどう設定しますか？",
+        "アプリの表示言語とは別に、絵本の本文を11言語から選べます。本文の言語と自動読み進めの設定は保存されます。音声をオンにすると、録音のあるセリフを韓国語で聞けます。"
       ]
     ],
     "language": "言語",
@@ -257,7 +257,7 @@
       "给恐龙涂上颜色。",
       "在故事书里见到它。"
     ],
-    "lead": "KiddyMind 是一款面向3至8岁儿童的 Android 涂色应用。孩子自己选的颜色会出现在互动立体故事书的角色身上。",
+    "lead": "KiddyMind 是一款适合3至8岁儿童的 Android 应用，提供涂色、拼图和立体故事书。孩子自己选的颜色会出现在互动立体故事书的角色身上。",
     "demo": "给恐龙选个颜色",
     "alt": "打开的立体故事书上，一只小恐龙站在有斑点的蛋旁边",
     "play": "在 Google Play 上查看",
@@ -289,19 +289,19 @@
       ],
       [
         "哪些内容可以免费玩？",
-        "腕龙和小汽车的故事无需星星即可打开。部分其他故事和页面需要星星。"
+        "《腕龙和世界上最小的朋友》和《嘟嘟小汽车的第一次送货》无需星星就能阅读。其他故事每篇需用20颗星星解锁。"
       ],
       [
         "可以给自己的照片涂色吗？",
-        "可以。选择设备上的照片即可制作涂色页。照片涂色页不会打开故事。"
+        "可以。选择设备上的照片即可制作涂色页。照片涂色页不会打开故事。最初可导入5张照片，在商店用50颗星星可再导入5张。"
       ],
       [
         "有哪些小游戏？",
-        "打开过一次故事后，相关的小游戏就会出现在主屏幕的“小游戏”列表中。可以试试卡片配对、描画迷宫或连接水道。活动会随故事和年龄设置而变化。"
+        "在小象的故事里，孩子会根据年龄设置，用手指画出水道或用积木拼出水道。"
       ],
       [
-        "故事有哪些朗读语言？",
-        "腕龙和小象的故事提供韩语和英语朗读。没有录音的台词会以文字显示。"
+        "如何设置故事文字和语音？",
+        "故事文字可独立于应用界面选择，共有11种语言。应用会记住文字语言和自动阅读设置。开启语音后，有录音的台词会用韩语播放。"
       ]
     ],
     "language": "语言",
@@ -341,7 +341,7 @@
       "幫恐龍塗上顏色。",
       "在故事書裡遇見牠。"
     ],
-    "lead": "KiddyMind 是為3至8歲孩子設計的 Android 塗色 App。孩子自己選的顏色會出現在互動立體故事書的角色身上。",
+    "lead": "KiddyMind 是為3至8歲孩子設計的 Android App，提供著色、拼圖和立體故事書。孩子自己選的顏色會出現在互動立體故事書的角色身上。",
     "demo": "幫恐龍選個顏色",
     "alt": "打開的立體故事書上，小恐龍站在有斑點的蛋旁邊",
     "play": "在 Google Play 上查看",
@@ -373,19 +373,19 @@
       ],
       [
         "哪些內容可以免費玩？",
-        "腕龍和小汽車的故事不需星星就能開啟。部分其他故事和頁面需要星星。"
+        "《腕龍和世界上最小的朋友》和《嘟嘟小汽車的第一次送貨》不用星星就能閱讀。其他故事每篇可用20顆星星解鎖。"
       ],
       [
         "可以幫自己的照片塗色嗎？",
-        "可以。選擇裝置上的照片就能製作塗色頁。照片塗色頁無法開啟故事。"
+        "可以。選擇裝置上的照片就能製作塗色頁。照片塗色頁無法開啟故事。一開始可匯入5張照片，在商店用50顆星星可再匯入5張。"
       ],
       [
         "有哪些小遊戲？",
-        "開啟過一次故事後，相關的小遊戲就會出現在主畫面的「小遊戲」清單中。可以試試卡片配對、描畫迷宮或連接水道。活動會依故事和年齡設定而有所不同。"
+        "在小象的故事裡，孩子會依年齡設定，用手指畫出水道或用積木拼出水道。"
       ],
       [
-        "故事支援哪些朗讀語言？",
-        "腕龍和小象的故事提供韓語和英語朗讀。沒有錄音的台詞會以文字顯示。"
+        "如何設定故事文字和語音？",
+        "故事文字可獨立於 App 介面選擇，共有11種語言。App 會記住文字語言和自動閱讀設定。開啟語音後，有錄音的台詞會以韓語播放。"
       ]
     ],
     "language": "語言",
@@ -425,7 +425,7 @@
       "Mal einen Dino aus.",
       "Triff ihn im Buch."
     ],
-    "lead": "KiddyMind ist eine Ausmal-App für Android für Kinder von 3 bis 8 Jahren. In den interaktiven Pop-up-Geschichten tragen die Figuren die Farben, die dein Kind ihnen gegeben hat.",
+    "lead": "Mit KiddyMind für Android entdecken Kinder von 3 bis 8 Jahren Ausmalbilder, Puzzles und Pop-up-Geschichten. In den interaktiven Pop-up-Geschichten tragen die Figuren die Farben, die dein Kind ihnen gegeben hat.",
     "demo": "Wähle eine Farbe für den Dino",
     "alt": "Ein Dino-Baby neben einem gepunkteten Ei auf einem aufgeschlagenen Pop-up-Buch",
     "play": "Auf Google Play ansehen",
@@ -457,19 +457,19 @@
       ],
       [
         "Was können wir kostenlos spielen?",
-        "Die Geschichten vom Brachiosaurus und vom kleinen Auto lassen sich ohne Sterne öffnen. Für manche anderen Geschichten und Ausmalbilder braucht ihr Sterne."
+        "„Brachio und der kleinste Freund“ und „Brumms erste Lieferung“ könnt ihr ohne Sterne lesen. Jede weitere Geschichte kostet 20 Sterne."
       ],
       [
         "Können wir eigene Fotos ausmalen?",
-        "Ja. Wählt ein Foto auf dem Gerät aus, um daraus ein Ausmalbild zu machen. Aus einem Foto-Ausmalbild lässt sich keine Geschichte öffnen."
+        "Ja. Wählt ein Foto auf dem Gerät aus, um daraus ein Ausmalbild zu machen. Aus einem Foto-Ausmalbild lässt sich keine Geschichte öffnen. Zu Beginn könnt ihr 5 Fotos importieren. Für 50 Sterne gibt es im Shop 5 weitere Importe."
       ],
       [
         "Welche Minispiele gibt es?",
-        "Sobald ihr eine Geschichte einmal geöffnet habt, stehen die zugehörigen Spiele in der Minispiele-Liste auf dem Startbildschirm zur Verfügung. Findet passende Kartenpaare, zeichnet den Weg durchs Labyrinth nach oder verbindet einen Wasserlauf. Welches Spiel angeboten wird, hängt von der Geschichte und der Alterseinstellung ab."
+        "Je nach Alterseinstellung zeichnet ihr beim kleinen Elefanten mit dem Finger einen Wasserweg oder setzt ihn aus Blöcken zusammen."
       ],
       [
-        "In welchen Sprachen gibt es eine Vorlesefunktion?",
-        "Die Geschichten mit Brachio und dem kleinen Elefanten gibt es mit koreanischer und englischer Sprachausgabe. Zeilen ohne Aufnahme erscheinen als Text."
+        "Wie stelle ich Textsprache und Ton ein?",
+        "Für den Text stehen unabhängig von der App-Sprache 11 Sprachen zur Wahl. Die App speichert die Textsprache und die Einstellung fürs automatische Weiterlesen. Bei eingeschaltetem Ton hört ihr die aufgenommenen Passagen auf Koreanisch."
       ]
     ],
     "language": "Sprache",
@@ -509,7 +509,7 @@
       "Colorea un dino.",
       "Encuéntralo en un cuento."
     ],
-    "lead": "KiddyMind es una app para colorear en Android para niños de 3 a 8 años. Los personajes de los cuentos pop-up interactivos llevan los colores que les haya dado tu peque.",
+    "lead": "KiddyMind es una app de Android con dibujos para colorear, rompecabezas y cuentos pop-up para niños de 3 a 8 años. Los personajes de los cuentos pop-up interactivos llevan los colores que les haya dado tu peque.",
     "demo": "Elige un color para el dino",
     "alt": "Un bebé dinosaurio junto a un huevo con manchas sobre un libro pop-up abierto",
     "play": "Ver en Google Play",
@@ -541,19 +541,19 @@
       ],
       [
         "¿A qué podemos jugar gratis?",
-        "Los cuentos del braquiosaurio y del cochecito se abren sin estrellas. Para algunos otros cuentos y dibujos, hacen falta estrellas."
+        "«Braquio y el amigo más pequeño» y «La primera entrega de Brum» se pueden leer sin estrellas. Cada cuento adicional se desbloquea con 20 estrellas."
       ],
       [
         "¿Podemos colorear nuestras propias fotos?",
-        "Sí. Elijan una foto del dispositivo para convertirla en un dibujo para colorear. Los dibujos creados a partir de fotos no abren cuentos."
+        "Sí. Elijan una foto del dispositivo para convertirla en un dibujo para colorear. Los dibujos creados a partir de fotos no abren cuentos. Al principio pueden importar 5 fotos. En la tienda, 50 estrellas permiten importar 5 más."
       ],
       [
         "¿Qué minijuegos hay?",
-        "Cuando abran un cuento por primera vez, sus juegos asociados estarán disponibles en la lista de Minijuegos de la pantalla de inicio. Prueben a encontrar parejas de cartas, trazar un camino en un laberinto o conectar tramos de un canal. La actividad depende del cuento y de la edad seleccionada."
+        "Según la edad seleccionada, en el cuento del elefantito los niños trazan un canal con el dedo o lo construyen con bloques."
       ],
       [
-        "¿En qué idiomas se pueden escuchar los cuentos?",
-        "Los cuentos de Braquio y del elefantito tienen narración en coreano e inglés. Los diálogos sin grabación se muestran en pantalla."
+        "¿Cómo se eligen el idioma del texto y la narración?",
+        "El texto de los cuentos está disponible en 11 idiomas, independientemente del idioma de la app. La app recuerda el idioma elegido y el ajuste de lectura automática. Al activar la voz, las partes grabadas se escuchan en coreano."
       ]
     ],
     "language": "Idioma",
@@ -593,7 +593,7 @@
       "Colorie un dino.",
       "Retrouve-le dans un livre."
     ],
-    "lead": "KiddyMind est une appli de coloriage Android pour les enfants de 3 à 8 ans. Les personnages des histoires pop-up interactives prennent les couleurs choisies par votre enfant.",
+    "lead": "KiddyMind propose aux enfants de 3 à 8 ans des coloriages, puzzles et histoires pop-up sur Android. Les personnages des histoires pop-up interactives prennent les couleurs choisies par votre enfant.",
     "demo": "Choisis une couleur pour le dino",
     "alt": "Un bébé dinosaure à côté d’un œuf tacheté sur un livre pop-up ouvert",
     "play": "Voir sur Google Play",
@@ -625,19 +625,19 @@
       ],
       [
         "À quoi peut-on jouer gratuitement ?",
-        "Les histoires du brachiosaure et de la petite voiture s’ouvrent sans étoiles. Certaines autres histoires et pages nécessitent des étoiles."
+        "« Brachio et le plus petit ami » et « La première livraison de Vroum » se lisent sans étoiles. Chaque autre histoire se débloque avec 20 étoiles."
       ],
       [
         "Peut-on colorier nos propres photos ?",
-        "Oui. Choisissez une photo sur votre appareil pour la transformer en page de coloriage. Un coloriage créé à partir d’une photo n’ouvre pas d’histoire."
+        "Oui. Choisissez une photo sur votre appareil pour la transformer en page de coloriage. Un coloriage créé à partir d’une photo n’ouvre pas d’histoire. Vous pouvez importer 5 photos au départ, puis 5 de plus pour 50 étoiles dans la boutique."
       ],
       [
         "Quels mini-jeux sont proposés ?",
-        "Dès que vous avez ouvert une histoire une première fois, ses jeux associés deviennent accessibles dans la liste des mini-jeux de l’écran d’accueil. Retrouvez les paires de cartes, tracez un chemin dans un labyrinthe ou reliez les parties d’un cours d’eau. L’activité dépend de l’histoire et de la tranche d’âge sélectionnée."
+        "Selon l’âge sélectionné, votre enfant trace un canal avec le doigt ou le construit avec des blocs dans l’histoire du petit éléphant."
       ],
       [
-        "Dans quelles langues peut-on écouter les histoires ?",
-        "Les histoires de Brachio et du petit éléphant sont racontées en coréen et en anglais. Les répliques sans enregistrement s’affichent à l’écran."
+        "Comment choisir la langue du texte et la narration ?",
+        "Le texte des histoires est disponible en 11 langues, indépendamment de la langue de l’appli. L’appli mémorise la langue du texte et le réglage de lecture automatique. Activez la voix pour écouter les passages enregistrés en coréen."
       ]
     ],
     "language": "Langue",
@@ -677,7 +677,7 @@
       "Colora un dinosauro.",
       "Incontralo in un libro."
     ],
-    "lead": "KiddyMind è un’app Android per colorare, pensata per bambini dai 3 agli 8 anni. I colori scelti dal tuo bambino si ritrovano nei personaggi delle storie pop-up interattive.",
+    "lead": "KiddyMind è un’app Android con disegni da colorare, puzzle e storie pop-up per bambini dai 3 agli 8 anni. I colori scelti dal tuo bambino si ritrovano nei personaggi delle storie pop-up interattive.",
     "demo": "Scegli un colore per il dinosauro",
     "alt": "Un cucciolo di dinosauro accanto a un uovo maculato su un libro pop-up aperto",
     "play": "Vedi su Google Play",
@@ -709,19 +709,19 @@
       ],
       [
         "A cosa possiamo giocare gratis?",
-        "Le storie del brachiosauro e della macchinina si aprono senza stelle. Per alcune altre storie e pagine servono le stelle."
+        "«Brachio e il più piccolo amico» e «La prima consegna di Brum» si leggono senza stelle. Ogni altra storia si sblocca con 20 stelle."
       ],
       [
         "Possiamo colorare le nostre foto?",
-        "Sì. Scegliete una foto sul dispositivo per trasformarla in un disegno da colorare. Dai disegni ricavati dalle foto non si aprono storie."
+        "Sì. Scegliete una foto sul dispositivo per trasformarla in un disegno da colorare. Dai disegni ricavati dalle foto non si aprono storie. All’inizio potete importare 5 foto. Nel negozio, con 50 stelle potete importarne altre 5."
       ],
       [
         "Quali minigiochi ci sono?",
-        "Dopo aver aperto una storia una prima volta, i giochi collegati diventano disponibili nell’elenco Minigiochi della schermata iniziale. Provate a trovare le coppie di carte, tracciare un percorso in un labirinto o collegare i tratti di un canale. L’attività dipende dalla storia e dall’età selezionata."
+        "Nella storia dell’elefantino, a seconda dell’età impostata, i bambini tracciano un canale con il dito o lo costruiscono con i blocchi."
       ],
       [
-        "In quali lingue si possono ascoltare le storie?",
-        "Le storie di Brachio e dell’elefantino sono narrate in coreano e in inglese. Le battute senza registrazione si leggono sullo schermo."
+        "Come si impostano la lingua del testo e la voce?",
+        "Il testo delle storie è disponibile in 11 lingue, indipendentemente dalla lingua dell’app. L’app ricorda la lingua del testo e l’impostazione della lettura automatica. Attivate la voce per ascoltare in coreano i passaggi registrati."
       ]
     ],
     "language": "Lingua",
@@ -761,7 +761,7 @@
       "Pinte um dino.",
       "Veja seu dino no livro."
     ],
-    "lead": "KiddyMind é um app de colorir para Android feito para crianças de 3 a 8 anos. As cores que a criança escolhe aparecem nos personagens das histórias pop-up interativas.",
+    "lead": "KiddyMind é um app Android com desenhos para colorir, quebra-cabeças e histórias pop-up para crianças de 3 a 8 anos. As cores que a criança escolhe aparecem nos personagens das histórias pop-up interativas.",
     "demo": "Escolha uma cor para o dino",
     "alt": "Um filhote de dinossauro ao lado de um ovo com pintinhas sobre um livro pop-up aberto",
     "play": "Ver no Google Play",
@@ -793,19 +793,19 @@
       ],
       [
         "O que dá para jogar de graça?",
-        "As histórias do braquiossauro e do carrinho abrem sem estrelas. Algumas outras histórias e páginas precisam de estrelas."
+        "“Braquio e o menor amigo do mundo” e “A primeira entrega do Vrum” podem ser lidas sem estrelas. Cada uma das outras histórias custa 20 estrelas para desbloquear."
       ],
       [
         "Podemos colorir nossas próprias fotos?",
-        "Sim. Escolham uma foto do dispositivo para transformá-la em uma página para colorir. Uma página criada a partir de uma foto não abre uma história."
+        "Sim. Escolham uma foto do dispositivo para transformá-la em uma página para colorir. Uma página criada a partir de uma foto não abre uma história. No início, vocês podem importar 5 fotos. Na loja, 50 estrelas dão direito a mais 5 importações."
       ],
       [
         "Quais minijogos estão incluídos?",
-        "Depois de abrir uma história pela primeira vez, os jogos ligados a ela ficam disponíveis na lista de Minijogos da tela inicial. Experimentem encontrar pares de cartas, traçar um caminho pelo labirinto ou conectar os trechos de um canal. A atividade depende da história e da idade selecionada."
+        "Na história do elefantinho, a criança desenha um canal com o dedo ou monta o caminho da água com blocos, dependendo da idade selecionada."
       ],
       [
-        "Em quais idiomas podemos ouvir as histórias?",
-        "As histórias do Braquio e do elefantinho têm narração em coreano e inglês. As falas sem gravação aparecem em texto."
+        "Como escolher o idioma do texto e a narração?",
+        "O texto das histórias está disponível em 11 idiomas, independentemente do idioma do app. O app salva o idioma do texto e a configuração de leitura automática. Ative a voz para ouvir os trechos gravados em coreano."
       ]
     ],
     "language": "Idioma",
@@ -845,7 +845,7 @@
       "Раскрась динозавра.",
       "Встреть его в книжке."
     ],
-    "lead": "KiddyMind — раскраски для детей от 3 до 8 лет на Android. В интерактивных книжках с объёмными иллюстрациями герои появляются именно в тех цветах, которые выбрал ваш ребёнок.",
+    "lead": "KiddyMind — раскраски, пазлы и объёмные сказки для детей от 3 до 8 лет на Android. В интерактивных книжках с объёмными иллюстрациями герои появляются именно в тех цветах, которые выбрал ваш ребёнок.",
     "demo": "Выбери цвет для динозавра",
     "alt": "Детёныш динозавра рядом с пятнистым яйцом на развороте книжки с объёмными иллюстрациями",
     "play": "Открыть в Google Play",
@@ -877,19 +877,19 @@
       ],
       [
         "Во что можно поиграть бесплатно?",
-        "Истории про брахиозавра и маленькую машинку открываются без звёзд. Для некоторых других историй и страниц нужны звёзды."
+        "«Брахио и самый маленький друг» и «Первая доставка Вжика» можно читать без звёзд. Каждая из остальных сказок открывается за 20 звёзд."
       ],
       [
         "Можно ли раскрашивать свои фотографии?",
-        "Да. Выберите фото на устройстве и превратите его в раскраску. Из раскраски, созданной из фотографии, нельзя открыть историю."
+        "Да. Выберите фото на устройстве и превратите его в раскраску. Из раскраски, созданной из фотографии, нельзя открыть историю. Сначала можно загрузить 5 фотографий. В магазине за 50 звёзд можно получить ещё 5 загрузок."
       ],
       [
         "Какие мини-игры есть в приложении?",
-        "После первого открытия истории связанные с ней игры становятся доступны в списке «Мини-игры» на главном экране. Попробуйте найти пары карточек, провести линию по лабиринту или соединить участки водного канала. Задание зависит от истории и выбранного возраста."
+        "В сказке про слонёнка дети рисуют русло пальцем или собирают его из блоков. Задание зависит от выбранного возраста."
       ],
       [
-        "На каких языках можно слушать сказки?",
-        "В сказках про Брахио и слонёнка есть озвучка на корейском и английском языках. Если записи нет, реплику можно прочитать на экране."
+        "Как выбрать язык текста и включить озвучку?",
+        "Для текста сказок можно выбрать один из 11 языков независимо от языка приложения. Приложение запоминает язык текста и настройку автоматического чтения. Включите озвучку, чтобы услышать записанные реплики на корейском языке."
       ]
     ],
     "language": "Язык",

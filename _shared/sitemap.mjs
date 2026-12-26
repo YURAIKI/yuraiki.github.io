@@ -2,7 +2,17 @@ import {readFileSync} from 'node:fs';
 
 /** Read locale keys from each product, so rebuilding either one preserves all public pages. */
 export function sitemap(site) {
-  const paths = ['', 'parent-guide.html'];
+  const paths = ['', 'parent-guide.html', 'contact.html', 'privacy.html', 'child-safety.html',
+    'terms.html', 'refund.html', 'data-deletion.html'];
+  for (const dir of ['vidlens', 'smart-glasses-scanner']) {
+    const base = 'apps/' + dir + '/';
+    paths.push(base, base + 'en/');
+    if (dir === 'vidlens') {
+      for (const tag of ['ko', 'en']) {
+        for (const page of ['privacy', 'terms', 'refund', 'data-deletion']) paths.push(base + tag + '/' + page + '.html');
+      }
+    } else paths.push(base + 'privacy.html', base + 'terms.html');
+  }
   for (const [data, base] of [['_kiddymind', 'apps/kiddymind/'], ['_hammer', 'games/smash-your-way-up/']]) {
     const locales = Object.keys(JSON.parse(readFileSync(new URL('../'+data+'/copy.json', import.meta.url), 'utf8')));
     for (const lang of locales) {

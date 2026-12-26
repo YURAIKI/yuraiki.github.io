@@ -29,7 +29,16 @@
 }
 
 @media (max-width: 600px) {
-  .app-navigation a:first-child {
-    flex-basis: 100%;
+  .app-navigation {
+    padding: 6px 4%;
+    gap: 0 12px;
+    justify-content: space-between;
+    font-size: 13px;
+    line-height: 1.45;
   }
+  .app-navigation a:first-child { flex-basis: 100%; }
+  .app-navigation a { padding-block: 8px; }
+}
+@media (max-width: 340px) {
+  .app-navigation { column-gap: 7px; font-size: 12px; }
 }
