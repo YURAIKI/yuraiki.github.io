@@ -22,3 +22,8 @@
 :root{--muted:#52606f;--accent:#5545d0}
 .company-hero h1{line-height:1.26}
 @media(max-width:850px){section[id],.policy-product,.product-card{scroll-margin-top:138px}}
+
+.feature-links{display:grid;justify-items:start;margin:20px 0 26px;gap:2px}
+.feature-links a{display:inline-flex;align-items:center;gap:10px;min-height:42px;color:#343e54;font-size:clamp(15px,1.4vw,18px);font-weight:650;word-break:keep-all;text-wrap:pretty}
+.feature-links a::after{content:"↗";color:#5646c6}
+.feature-links a:hover,.feature-links a:focus-visible{text-decoration:underline;text-underline-offset:5px}

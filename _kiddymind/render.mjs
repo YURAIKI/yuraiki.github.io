@@ -101,9 +101,17 @@ ${appNavigation(tag)}
       <span class="tag"><i aria-hidden="true">✦</i> Android 11+ &nbsp;·&nbsp; ${esc(t.age)}</span>
       <h1>${esc(t.h[0])} <em>${esc(t.h[1])}</em></h1>
       <p>${esc(t.lead)}</p>
+      <a class="shelf-link" href="#aesop">${esc(t.aesop[0])} ↓</a>
       <div class="download">${action}<small>${esc(t.cost)}</small></div>
     </div>
     ${sample(t,art)}
+  </section>
+  <section id="aesop" class="wrap">
+    <h2>${esc(t.aesop[0])}</h2>
+    <p>${esc(t.aesop[1])}</p>
+    <ul class="books">${t.books.slice(0,3).map((title,i)=>`<li><img src="${art}fable-${i+1}.webp" width="480" height="360" alt="" loading="lazy"><strong>${esc(title)}</strong></li>`).join('')}</ul>
+    <p>${esc(t.aesop[2])}</p>
+    <ul class="titles">${t.books.slice(3).map(title=>`<li>${esc(title)}</li>`).join('')}</ul>
   </section>
   <section id="guide" class="wrap">
     <h2>${esc(t.how)}</h2>

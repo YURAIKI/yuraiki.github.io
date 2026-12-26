@@ -1,11 +1,11 @@
 {
   "ko": {
-    "title": "키디마인드 | 3~8세 어린이 색칠놀이와 팝업 동화 앱",
+    "title": "키디마인드 · 이솝우화와 내 그림 동화, 3~8세 색칠놀이",
     "h": [
       "내가 칠한 공룡이",
       "동화 속으로!"
     ],
-    "lead": "키디마인드(KiddyMind)는 3~8세 어린이가 색칠놀이와 퍼즐, 팝업 동화를 즐기는 안드로이드 앱이에요. 브라키오를 보라색으로 칠하면 동화에서도 보라색 브라키오를 만나요.",
+    "lead": "키디마인드에서 직접 색칠한 공룡과 팝업 동화를 즐겨 보세요. 이솝우화 책장에서는 색칠하지 않아도 《토끼와 거북이》를 무료로 읽을 수 있어요.",
     "demo": "공룡의 색을 골라 보세요",
     "alt": "펼친 팝업북 위에 서 있는 아기 공룡과 점박이 알",
     "play": "Google Play에서 보기",
@@ -37,7 +37,7 @@
       ],
       [
         "무료로 볼 수 있는 동화는 무엇인가요?",
-        "《브라키오와 세상에서 가장 작은 친구》와 《붕붕 꼬마 자동차의 첫 배달》은 별 없이 읽을 수 있어요. 나머지 동화는 한 편에 별 20개로 열 수 있어요."
+        "이솝우화는 《토끼와 거북이》가 무료예요. 내 그림 동화는 브라키오와 꼬마 자동차의 첫 배달이 무료이고 다른 연결 동화는 한 편에 별 20개예요."
       ],
       [
         "우리 집 강아지 사진도 색칠할 수 있나요?",
@@ -45,11 +45,11 @@
       ],
       [
         "동화에는 어떤 미니게임이 있나요?",
-        "아기 코끼리 동화에서는 나이 설정에 따라 손가락으로 물길을 그리거나 블록을 이어 물길을 만들어요."
+        "퍼즐은 처음부터 할 수 있어요. 아기 코끼리 동화를 열면 바위 볼링과 물길 퍼즐이 열려요. 한 번 열린 게임은 미니게임 모음에서 다시 즐길 수 있어요."
       ],
       [
         "동화의 글과 음성은 어떻게 설정하나요?",
-        "앱 언어와 별도로 동화 글을 11가지 언어 중에서 고를 수 있어요. 글 언어와 자동 읽기 설정은 다음에도 유지돼요. 동화 언어를 한국어로 설정하고 음성을 켜면 녹음된 대사를 들을 수 있어요."
+        "앱 언어와 별도로 동화 글을 11개 언어 중에서 고를 수 있어요. 자동 읽기 설정도 저장돼요. 음성을 켜면 선택한 언어로 녹음된 대사가 있는 동화에서 목소리를 들을 수 있어요."
       ]
     ],
     "language": "언어",
@@ -81,15 +81,17 @@
       "주황"
     ],
     "mini": "미니게임",
-    "caption": "브라키오와 세상에서 가장 작은 친구"
+    "caption": "브라키오와 세상에서 가장 작은 친구",
+    "aesop": [ "이솝우화", "‘동화 보기’에서 ‘이솝우화 동화’를 누르고 《토끼와 거북이》를 골라 ‘읽기’를 눌러 보세요. 토끼가 낮잠을 자는 동안 거북이는 어디까지 갔을까요?", "책장에는 기본 제공 1편과 다운로드 동화 10편이 있어요. 다른 책을 열기 전에 필요한 별을 확인해 주세요. 앱 버전에 따라 보이는 책이 다를 수 있어요." ],
+    "books": [ "토끼와 거북이", "까마귀와 물병", "사자와 생쥐", "개미와 베짱이", "북풍과 해님", "강아지와 물속 그림자", "다리 위의 두 염소", "아버지와 아들들", "시골 쥐와 도시 쥐", "여우와 두루미", "여우와 포도" ]
   },
   "en": {
-    "title": "KiddyMind | Kids’ coloring app & pop-up stories for ages 3–8",
+    "title": "KiddyMind · Aesop’s Fables, coloring and pop-up stories for ages 3–8",
     "h": [
       "Color a dinosaur.",
       "Meet it in a book."
     ],
-    "lead": "KiddyMind is an Android coloring app with jigsaw puzzles and pop-up stories for kids ages 3–8. Paint Brachio purple and a purple dinosaur pops up in the story.",
+    "lead": "Color a dinosaur and meet it in a KiddyMind pop-up story. Kids can also open Aesop’s Fables and read The Hare and the Tortoise for free without coloring first.",
     "demo": "Pick a color for the dinosaur",
     "alt": "A baby dinosaur and a spotted egg on an open pop-up book",
     "play": "View on Google Play",
@@ -121,7 +123,7 @@
       ],
       [
         "Which stories are free?",
-        "“Brachio and the Smallest Friend” and “Vroom's First Delivery” are free to read. Other stories cost 20 stars each."
+        "The Hare and the Tortoise is free. Among the coloring stories, Brachio and Vroom’s first delivery are free. Other stories linked to coloring pages cost 20 stars each."
       ],
       [
         "Can we turn a family photo into a coloring page?",
@@ -129,11 +131,11 @@
       ],
       [
         "What mini-games can kids play in the stories?",
-        "In the baby elephant story, kids trace a waterway with a finger or connect blocks to build one, depending on the age setting."
+        "Jigsaw puzzles are available right away. Open the baby elephant story to unlock rock bowling and a water puzzle. Replay unlocked games in the mini-game library."
       ],
       [
         "How do story language and narration work?",
-        "Choose from 11 languages for the story text independently of the app language. KiddyMind remembers your text language and auto-read setting. Choose Korean as the story language and enable voice playback to hear recorded lines."
+        "Choose from 11 text languages independently of the app. Auto-read settings are saved. Turn on narration to hear recordings where available in your selected language."
       ]
     ],
     "language": "Language",
@@ -165,15 +167,17 @@
       "Orange"
     ],
     "mini": "Mini Games",
-    "caption": "Brachio and the Smallest Friend"
+    "caption": "Brachio and the Smallest Friend",
+    "aesop": [ "Aesop’s Fables", "Choose Read a Story, open Aesop’s Fables and tap Read under The Hare and the Tortoise. How far can the tortoise go while the hare naps?", "One fable is included and ten more are available to download. Check the star cost before choosing another book. The selection may vary by app version." ],
+    "books": [ "The Hare and the Tortoise", "The Crow and the Pitcher", "The Lion and the Mouse", "The Ants and the Grasshopper", "The North Wind and the Sun", "The Dog and His Reflection", "The Two Goats", "The Father and His Sons", "The Town Mouse and the Country Mouse", "The Fox and the Stork", "The Fox and the Grapes" ]
   },
   "ja": {
-    "title": "KiddyMind – 3〜8歳のぬりえとポップアップ絵本",
+    "title": "KiddyMind – イソップ寓話とぬりえ、飛び出す絵本",
     "h": [
       "恐竜に色をぬろう。",
       "絵本で会おう。"
     ],
-    "lead": "KiddyMindは3〜8歳向けのぬりえとジグソーパズル、飛び出す絵本を楽しめるAndroidアプリです。自分で色をぬった恐竜が、その色のまま飛び出す絵本の主人公になります。",
+    "lead": "KiddyMindは3〜8歳向けのぬりえと飛び出す絵本のアプリです。イソップ寓話の「ウサギとカメ」は、ぬりえをしなくても無料で読めます。",
     "demo": "恐竜の色を選ぼう",
     "alt": "開いたポップアップ絵本の上で、赤ちゃん恐竜が模様のある卵のそばにいます",
     "play": "Google Play で見る",
@@ -205,7 +209,7 @@
       ],
       [
         "無料で何が遊べますか？",
-        "「ブラキオと世界でいちばん小さな友だち」と「ブーブーのはじめてのお届け」は星なしで読めます。ほかのお話は1話につき星20個で開けます。"
+        "「ウサギとカメ」は無料です。ぬりえのお話はブラキオと初めての配達の2話が無料で、ほかは1話につき星20個です。"
       ],
       [
         "自分の写真にも色をぬれますか？",
@@ -213,11 +217,11 @@
       ],
       [
         "どんなミニゲームがありますか？",
-        "赤ちゃんゾウのお話では、年齢設定に応じて指で水路を描いたり、ブロックをつないで水路を作ったりします。"
+        "パズルは最初から遊べます。子ゾウのお話を開くと岩のボウリングと水路パズルが追加され、ミニゲーム一覧からまた遊べます。"
       ],
       [
         "絵本の言語と音声はどう設定しますか？",
-        "アプリの表示言語とは別に、絵本の本文を11言語から選べます。本文の言語と自動読み進めの設定は保存されます。音声をオンにすると、録音のあるセリフを韓国語で聞けます。"
+        "アプリとは別に絵本の言語を11言語から選べます。自動読みの設定は保存されます。音声をオンにすると、選んだ言語で録音のあるお話を聞けます。"
       ]
     ],
     "language": "言語",
@@ -249,15 +253,17 @@
       "オレンジ"
     ],
     "mini": "ミニゲーム",
-    "caption": "ブラキオと世界でいちばん小さな友だち"
+    "caption": "ブラキオと世界でいちばん小さな友だち",
+    "aesop": [ "イソップ寓話", "お話の一覧からイソップ寓話を開き、「ウサギとカメ」を選びましょう。ウサギがお昼寝している間に、カメはどこまで進むかな？", "最初の1話に加え、10話をダウンロードできます。必要な星は本ごとに確認してください。アプリのバージョンにより本の種類が異なる場合があります。" ],
+    "books": [ "ウサギとカメ", "カラスと水がめ", "ライオンとネズミ", "アリとキリギリス", "北風と太陽", "イヌと水に映ったかげ", "二ひきのヤギ", "お父さんと息子たち", "いなかのネズミと町のネズミ", "キツネとツル", "キツネとブドウ" ]
   },
   "zh-Hans": {
-    "title": "KiddyMind – 3至8岁儿童涂色与立体故事书",
+    "title": "KiddyMind – 伊索寓言、儿童涂色和立体故事书",
     "h": [
       "给恐龙涂上颜色。",
       "在故事书里见到它。"
     ],
-    "lead": "KiddyMind 是一款适合3至8岁儿童的 Android 应用，提供涂色、拼图和立体故事书。孩子自己选的颜色会出现在互动立体故事书的角色身上。",
+    "lead": "KiddyMind 让3至8岁的孩子在立体故事书中遇见自己涂色的恐龙。也可以直接打开伊索寓言，免费阅读《龟兔赛跑》。",
     "demo": "给恐龙选个颜色",
     "alt": "打开的立体故事书上，一只小恐龙站在有斑点的蛋旁边",
     "play": "在 Google Play 上查看",
@@ -289,7 +295,7 @@
       ],
       [
         "哪些内容可以免费玩？",
-        "《腕龙和世界上最小的朋友》和《嘟嘟小汽车的第一次送货》无需星星就能阅读。其他故事每篇需用20颗星星解锁。"
+        "《龟兔赛跑》免费。涂色故事中腕龙和小汽车首次送货的故事免费，其他涂色故事每篇需要20颗星星。"
       ],
       [
         "可以给自己的照片涂色吗？",
@@ -297,11 +303,11 @@
       ],
       [
         "有哪些小游戏？",
-        "在小象的故事里，孩子会根据年龄设置，用手指画出水道或用积木拼出水道。"
+        "一开始就能玩拼图。打开小象的故事后可以玩岩石保龄球和水路拼图，也可以从小游戏列表中再次游玩。"
       ],
       [
         "如何设置故事文字和语音？",
-        "故事文字可独立于应用界面选择，共有11种语言。应用会记住文字语言和自动阅读设置。开启语音后，有录音的台词会用韩语播放。"
+        "故事文字有11种语言可选，可以和应用语言不同。自动阅读设置会保留。开启语音后，可以收听所选语言有录音的故事。"
       ]
     ],
     "language": "语言",
@@ -333,15 +339,17 @@
       "橙色"
     ],
     "mini": "小游戏",
-    "caption": "腕龙和世界上最小的朋友"
+    "caption": "腕龙和世界上最小的朋友",
+    "aesop": [ "伊索寓言", "在故事列表里打开伊索寓言，选《龟兔赛跑》。兔子睡着的时候，乌龟走了多远呢？", "内含1篇寓言，另有10篇可供下载。请先查看每本书需要的星星数。书目可能因应用版本而异。" ],
+    "books": [ "龟兔赛跑", "乌鸦喝水", "狮子和老鼠", "蚂蚁和蚱蜢", "北风和太阳", "狗和倒影", "两只山羊", "父亲和儿子们", "乡下老鼠和城里老鼠", "狐狸和鹤", "狐狸和葡萄" ]
   },
   "zh-Hant": {
-    "title": "KiddyMind – 3至8歲兒童塗色與立體故事書",
+    "title": "KiddyMind – 伊索寓言、兒童著色與立體故事書",
     "h": [
       "幫恐龍塗上顏色。",
       "在故事書裡遇見牠。"
     ],
-    "lead": "KiddyMind 是為3至8歲孩子設計的 Android App，提供著色、拼圖和立體故事書。孩子自己選的顏色會出現在互動立體故事書的角色身上。",
+    "lead": "KiddyMind 讓3至8歲的孩子在立體故事書裡遇見自己著色的恐龍。也能直接開啟伊索寓言，免費閱讀《龜兔賽跑》。",
     "demo": "幫恐龍選個顏色",
     "alt": "打開的立體故事書上，小恐龍站在有斑點的蛋旁邊",
     "play": "在 Google Play 上查看",
@@ -373,7 +381,7 @@
       ],
       [
         "哪些內容可以免費玩？",
-        "《腕龍和世界上最小的朋友》和《嘟嘟小汽車的第一次送貨》不用星星就能閱讀。其他故事每篇可用20顆星星解鎖。"
+        "《龜兔賽跑》免費。著色故事中腕龍和小汽車首次送貨的故事免費，其他著色故事每篇需要20顆星星。"
       ],
       [
         "可以幫自己的照片塗色嗎？",
@@ -381,11 +389,11 @@
       ],
       [
         "有哪些小遊戲？",
-        "在小象的故事裡，孩子會依年齡設定，用手指畫出水道或用積木拼出水道。"
+        "一開始就能玩拼圖。開啟小象的故事後可以玩岩石保齡球和水路拼圖，也能從小遊戲清單再次遊玩。"
       ],
       [
         "如何設定故事文字和語音？",
-        "故事文字可獨立於 App 介面選擇，共有11種語言。App 會記住文字語言和自動閱讀設定。開啟語音後，有錄音的台詞會以韓語播放。"
+        "故事文字有11種語言可選，可與應用程式語言不同。自動閱讀設定會保留。開啟語音後，可收聽所選語言有錄音的故事。"
       ]
     ],
     "language": "語言",
@@ -417,15 +425,17 @@
       "橘色"
     ],
     "mini": "小遊戲",
-    "caption": "腕龍和世界上最小的朋友"
+    "caption": "腕龍和世界上最小的朋友",
+    "aesop": [ "伊索寓言", "在故事清單中開啟伊索寓言，選擇《龜兔賽跑》。兔子睡著的時候，烏龜跑了多遠呢？", "內含1篇寓言，另有10篇可下載。請先查看每本書需要的星星數。書目可能因應用程式版本而異。" ],
+    "books": [ "龜兔賽跑", "烏鴉喝水", "獅子與小老鼠", "螞蟻和蚱蜢", "北風與太陽", "小狗和倒影", "兩隻山羊", "爸爸和兒子們", "鄉下老鼠和城市老鼠", "狐狸與白鶴", "狐狸和葡萄" ]
   },
   "de": {
-    "title": "KiddyMind – Ausmalen und Pop-up-Geschichten für Kinder von 3 bis 8",
+    "title": "KiddyMind – Äsops Fabeln, Ausmalbilder und Pop-up-Bücher",
     "h": [
       "Mal einen Dino aus.",
       "Triff ihn im Buch."
     ],
-    "lead": "Mit KiddyMind für Android entdecken Kinder von 3 bis 8 Jahren Ausmalbilder, Puzzles und Pop-up-Geschichten. In den interaktiven Pop-up-Geschichten tragen die Figuren die Farben, die dein Kind ihnen gegeben hat.",
+    "lead": "In KiddyMind treffen Kinder von 3 bis 8 ihren selbst bemalten Dino im Pop-up-Buch. In Äsops Fabeln können sie auch ohne Ausmalen kostenlos „Der Hase und die Schildkröte“ lesen.",
     "demo": "Wähle eine Farbe für den Dino",
     "alt": "Ein Dino-Baby neben einem gepunkteten Ei auf einem aufgeschlagenen Pop-up-Buch",
     "play": "Auf Google Play ansehen",
@@ -457,7 +467,7 @@
       ],
       [
         "Was können wir kostenlos spielen?",
-        "„Brachio und der kleinste Freund“ und „Brumms erste Lieferung“ könnt ihr ohne Sterne lesen. Jede weitere Geschichte kostet 20 Sterne."
+        "Die Fabel vom Hasen und der Schildkröte ist kostenlos. Bei den Ausmalgeschichten sind Brachio und die erste Lieferung gratis. Weitere Ausmalgeschichten kosten je 20 Sterne."
       ],
       [
         "Können wir eigene Fotos ausmalen?",
@@ -465,11 +475,11 @@
       ],
       [
         "Welche Minispiele gibt es?",
-        "Je nach Alterseinstellung zeichnet ihr beim kleinen Elefanten mit dem Finger einen Wasserweg oder setzt ihn aus Blöcken zusammen."
+        "Puzzles sind sofort verfügbar. Öffnet die Geschichte vom kleinen Elefanten für Felsbowling und ein Wasserpuzzle. Freigeschaltete Spiele findet ihr in der Minispielsammlung."
       ],
       [
         "Wie stelle ich Textsprache und Ton ein?",
-        "Für den Text stehen unabhängig von der App-Sprache 11 Sprachen zur Wahl. Die App speichert die Textsprache und die Einstellung fürs automatische Weiterlesen. Bei eingeschaltetem Ton hört ihr die aufgenommenen Passagen auf Koreanisch."
+        "Ihr könnt den Text unabhängig von der App in 11 Sprachen lesen. Die Einstellung fürs automatische Lesen bleibt gespeichert. Bei eingeschaltetem Ton hört ihr verfügbare Aufnahmen in der gewählten Sprache."
       ]
     ],
     "language": "Sprache",
@@ -501,15 +511,17 @@
       "Orange"
     ],
     "mini": "Minispiele",
-    "caption": "Brachio und der kleinste Freund"
+    "caption": "Brachio und der kleinste Freund",
+    "aesop": [ "Äsops Fabeln", "Öffnet Äsops Fabeln in der Geschichtenliste. Wie weit kommt die Schildkröte, während der Hase schläft?", "Eine Fabel ist enthalten, zehn weitere gibt es zum Herunterladen. Prüft vorab, wie viele Sterne ihr braucht. Die Auswahl hängt von der App-Version ab." ],
+    "books": [ "Der Hase und die Schildkröte", "Die Krähe und der Krug", "Der Löwe und die Maus", "Die Ameisen und der Grashüpfer", "Der Nordwind und die Sonne", "Der Hund und sein Spiegelbild", "Die beiden Ziegen", "Das Bündel Zweige", "Die Stadtmaus und die Landmaus", "Der Fuchs und der Storch", "Der Fuchs und die Trauben" ]
   },
   "es": {
-    "title": "KiddyMind – Dibujos para colorear y cuentos pop-up de 3 a 8 años",
+    "title": "KiddyMind – Fábulas de Esopo, dibujos para colorear y cuentos pop-up",
     "h": [
       "Colorea un dino.",
       "Encuéntralo en un cuento."
     ],
-    "lead": "KiddyMind es una app de Android con dibujos para colorear, rompecabezas y cuentos pop-up para niños de 3 a 8 años. Los personajes de los cuentos pop-up interactivos llevan los colores que les haya dado tu peque.",
+    "lead": "Con KiddyMind, los niños de 3 a 8 años ven al dinosaurio que pintaron en un cuento pop-up. En Fábulas de Esopo pueden leer gratis La liebre y la tortuga sin colorear primero.",
     "demo": "Elige un color para el dino",
     "alt": "Un bebé dinosaurio junto a un huevo con manchas sobre un libro pop-up abierto",
     "play": "Ver en Google Play",
@@ -541,7 +553,7 @@
       ],
       [
         "¿A qué podemos jugar gratis?",
-        "«Braquio y el amigo más pequeño» y «La primera entrega de Brum» se pueden leer sin estrellas. Cada cuento adicional se desbloquea con 20 estrellas."
+        "La liebre y la tortuga es gratis. Entre los cuentos para colorear, el de Brachio y el de la primera entrega son gratuitos. Los demás de esa colección cuestan 20 estrellas cada uno."
       ],
       [
         "¿Podemos colorear nuestras propias fotos?",
@@ -549,11 +561,11 @@
       ],
       [
         "¿Qué minijuegos hay?",
-        "Según la edad seleccionada, en el cuento del elefantito los niños trazan un canal con el dedo o lo construyen con bloques."
+        "Los rompecabezas están disponibles desde el principio. Al abrir el cuento del elefantito se desbloquean los bolos con rocas y el puzle de agua. Se pueden repetir desde la colección de minijuegos."
       ],
       [
         "¿Cómo se eligen el idioma del texto y la narración?",
-        "El texto de los cuentos está disponible en 11 idiomas, independientemente del idioma de la app. La app recuerda el idioma elegido y el ajuste de lectura automática. Al activar la voz, las partes grabadas se escuchan en coreano."
+        "El texto se puede leer en 11 idiomas, independientemente del idioma de la app. Se guarda el ajuste de lectura automática. Al activar la voz se oyen las grabaciones disponibles en el idioma elegido."
       ]
     ],
     "language": "Idioma",
@@ -585,15 +597,17 @@
       "Naranja"
     ],
     "mini": "Minijuegos",
-    "caption": "Braquio y el amigo más pequeño"
+    "caption": "Braquio y el amigo más pequeño",
+    "aesop": [ "Fábulas de Esopo", "Abran las Fábulas de Esopo en la lista de cuentos. ¿Hasta dónde llegará la tortuga mientras la liebre duerme?", "Se incluye una fábula y hay diez más para descargar. Comprueben cuántas estrellas pide cada libro. La selección varía según la versión de la app." ],
+    "books": [ "La liebre y la tortuga", "El cuervo y la jarra", "El león y la ratoncita", "Las hormigas y el saltamontes", "El viento del norte y el sol", "El perro y su reflejo", "Las dos cabras", "El padre y sus hijos", "La ratoncita de campo y la ratoncita de ciudad", "El zorro y la cigüeña", "La zorra y las uvas" ]
   },
   "fr": {
-    "title": "KiddyMind – Coloriage et histoires pop-up pour les 3 à 8 ans",
+    "title": "KiddyMind – Fables d’Ésope, coloriages et histoires pop-up",
     "h": [
       "Colorie un dino.",
       "Retrouve-le dans un livre."
     ],
-    "lead": "KiddyMind propose aux enfants de 3 à 8 ans des coloriages, puzzles et histoires pop-up sur Android. Les personnages des histoires pop-up interactives prennent les couleurs choisies par votre enfant.",
+    "lead": "Avec KiddyMind, les enfants de 3 à 8 ans retrouvent leur dinosaure colorié dans un livre pop-up. Dans les Fables d’Ésope, Le Lièvre et la Tortue se lit gratuitement, sans coloriage préalable.",
     "demo": "Choisis une couleur pour le dino",
     "alt": "Un bébé dinosaure à côté d’un œuf tacheté sur un livre pop-up ouvert",
     "play": "Voir sur Google Play",
@@ -625,7 +639,7 @@
       ],
       [
         "À quoi peut-on jouer gratuitement ?",
-        "« Brachio et le plus petit ami » et « La première livraison de Vroum » se lisent sans étoiles. Chaque autre histoire se débloque avec 20 étoiles."
+        "Le Lièvre et la Tortue est gratuit. Parmi les histoires à colorier, celle de Brachio et celle de la première livraison sont gratuites. Les autres de cette collection coûtent 20 étoiles chacune."
       ],
       [
         "Peut-on colorier nos propres photos ?",
@@ -633,11 +647,11 @@
       ],
       [
         "Quels mini-jeux sont proposés ?",
-        "Selon l’âge sélectionné, votre enfant trace un canal avec le doigt ou le construit avec des blocs dans l’histoire du petit éléphant."
+        "Les puzzles sont disponibles dès le départ. Ouvrez l’histoire de l’éléphanteau pour débloquer le bowling avec des rochers et le jeu de l’eau. Retrouvez-les ensuite dans la collection de mini-jeux."
       ],
       [
         "Comment choisir la langue du texte et la narration ?",
-        "Le texte des histoires est disponible en 11 langues, indépendamment de la langue de l’appli. L’appli mémorise la langue du texte et le réglage de lecture automatique. Activez la voix pour écouter les passages enregistrés en coréen."
+        "Choisissez parmi 11 langues pour le texte, indépendamment de celle de l’application. Le réglage de lecture automatique est mémorisé. Activez la voix pour écouter les enregistrements disponibles dans la langue choisie."
       ]
     ],
     "language": "Langue",
@@ -669,15 +683,17 @@
       "Orange"
     ],
     "mini": "Mini-jeux",
-    "caption": "Brachio et le plus petit ami"
+    "caption": "Brachio et le plus petit ami",
+    "aesop": [ "Fables d’Ésope", "Ouvrez les Fables d’Ésope dans la liste des histoires. Jusqu’où ira la tortue pendant la sieste du lièvre ?", "Une fable est incluse et dix autres sont à télécharger. Vérifiez le nombre d’étoiles demandé pour chaque livre. Le choix varie selon la version de l’application." ],
+    "books": [ "Le Lièvre et la Tortue", "Le Corbeau et la Cruche", "Le Lion et la Souris", "Les Fourmis et la Sauterelle", "Le Vent du Nord et le Soleil", "Le Chien et son reflet", "Les Deux Chèvres", "Le Père et ses fils", "La Souris des villes et la Souris des champs", "Le Renard et la Cigogne", "Le Renard et les Raisins" ]
   },
   "it": {
-    "title": "KiddyMind – Disegni da colorare e storie pop-up dai 3 agli 8 anni",
+    "title": "KiddyMind – Favole di Esopo, disegni da colorare e storie pop-up",
     "h": [
       "Colora un dinosauro.",
       "Incontralo in un libro."
     ],
-    "lead": "KiddyMind è un’app Android con disegni da colorare, puzzle e storie pop-up per bambini dai 3 agli 8 anni. I colori scelti dal tuo bambino si ritrovano nei personaggi delle storie pop-up interattive.",
+    "lead": "Con KiddyMind i bambini dai 3 agli 8 anni ritrovano il dinosauro colorato in un libro pop-up. Nelle Favole di Esopo possono leggere gratis La lepre e la tartaruga senza prima colorare.",
     "demo": "Scegli un colore per il dinosauro",
     "alt": "Un cucciolo di dinosauro accanto a un uovo maculato su un libro pop-up aperto",
     "play": "Vedi su Google Play",
@@ -709,7 +725,7 @@
       ],
       [
         "A cosa possiamo giocare gratis?",
-        "«Brachio e il più piccolo amico» e «La prima consegna di Brum» si leggono senza stelle. Ogni altra storia si sblocca con 20 stelle."
+        "La lepre e la tartaruga è gratis. Tra le storie da colorare, quella di Brachio e quella della prima consegna sono gratuite. Le altre della stessa raccolta costano 20 stelle ciascuna."
       ],
       [
         "Possiamo colorare le nostre foto?",
@@ -717,11 +733,11 @@
       ],
       [
         "Quali minigiochi ci sono?",
-        "Nella storia dell’elefantino, a seconda dell’età impostata, i bambini tracciano un canale con il dito o lo costruiscono con i blocchi."
+        "I puzzle sono disponibili subito. Apri la storia dell’elefantino per sbloccare il bowling con i massi e il puzzle dell’acqua. Li ritroverai nella raccolta di minigiochi."
       ],
       [
         "Come si impostano la lingua del testo e la voce?",
-        "Il testo delle storie è disponibile in 11 lingue, indipendentemente dalla lingua dell’app. L’app ricorda la lingua del testo e l’impostazione della lettura automatica. Attivate la voce per ascoltare in coreano i passaggi registrati."
+        "Puoi scegliere tra 11 lingue per il testo, indipendentemente dalla lingua dell’app. L’impostazione di lettura automatica viene salvata. Attiva la voce per ascoltare le registrazioni disponibili nella lingua scelta."
       ]
     ],
     "language": "Lingua",
@@ -753,15 +769,17 @@
       "Arancione"
     ],
     "mini": "Minigiochi",
-    "caption": "Brachio e il più piccolo amico"
+    "caption": "Brachio e il più piccolo amico",
+    "aesop": [ "Favole di Esopo", "Apri le Favole di Esopo dall’elenco delle storie. Quanta strada farà la tartaruga mentre la lepre dorme?", "Una favola è inclusa e altre dieci si possono scaricare. Controlla quante stelle richiede ogni libro. La scelta varia in base alla versione dell’app." ],
+    "books": [ "La lepre e la tartaruga", "Il corvo e la brocca", "Il leone e la topolina", "Le formiche e la cavalletta", "Il vento del nord e il sole", "Il cane e il suo riflesso", "Le due capre", "Il padre e i suoi figli", "La topolina di città e la topolina di campagna", "La volpe e la cicogna", "La volpe e l’uva" ]
   },
   "pt": {
-    "title": "KiddyMind – Colorir e histórias pop-up para crianças de 3 a 8 anos",
+    "title": "KiddyMind – Fábulas de Esopo, desenhos para colorir e histórias pop-up",
     "h": [
       "Pinte um dino.",
       "Veja seu dino no livro."
     ],
-    "lead": "KiddyMind é um app Android com desenhos para colorir, quebra-cabeças e histórias pop-up para crianças de 3 a 8 anos. As cores que a criança escolhe aparecem nos personagens das histórias pop-up interativas.",
+    "lead": "No KiddyMind, crianças de 3 a 8 anos encontram o dinossauro que pintaram em um livro pop-up. Nas Fábulas de Esopo, podem ler A lebre e a tartaruga de graça sem precisar colorir.",
     "demo": "Escolha uma cor para o dino",
     "alt": "Um filhote de dinossauro ao lado de um ovo com pintinhas sobre um livro pop-up aberto",
     "play": "Ver no Google Play",
@@ -793,7 +811,7 @@
       ],
       [
         "O que dá para jogar de graça?",
-        "“Braquio e o menor amigo do mundo” e “A primeira entrega do Vrum” podem ser lidas sem estrelas. Cada uma das outras histórias custa 20 estrelas para desbloquear."
+        "A lebre e a tartaruga é grátis. Entre as histórias para colorir, a do Brachio e a da primeira entrega são gratuitas. As outras dessa coleção custam 20 estrelas cada."
       ],
       [
         "Podemos colorir nossas próprias fotos?",
@@ -801,11 +819,11 @@
       ],
       [
         "Quais minijogos estão incluídos?",
-        "Na história do elefantinho, a criança desenha um canal com o dedo ou monta o caminho da água com blocos, dependendo da idade selecionada."
+        "Os quebra-cabeças estão disponíveis desde o início. Abra a história do elefantinho para liberar o boliche com pedras e o quebra-cabeça de água. Você pode jogar de novo na biblioteca de minijogos."
       ],
       [
         "Como escolher o idioma do texto e a narração?",
-        "O texto das histórias está disponível em 11 idiomas, independentemente do idioma do app. O app salva o idioma do texto e a configuração de leitura automática. Ative a voz para ouvir os trechos gravados em coreano."
+        "Escolha entre 11 idiomas para o texto, independentemente do idioma do app. A preferência de leitura automática fica salva. Ative a voz para ouvir as gravações disponíveis no idioma escolhido."
       ]
     ],
     "language": "Idioma",
@@ -837,15 +855,17 @@
       "Laranja"
     ],
     "mini": "Minijogos",
-    "caption": "Braquio e o menor amigo do mundo"
+    "caption": "Braquio e o menor amigo do mundo",
+    "aesop": [ "Fábulas de Esopo", "Abra as Fábulas de Esopo na lista de histórias. Até onde a tartaruga vai chegar enquanto a lebre dorme?", "Uma fábula já vem no app e outras dez estão disponíveis para baixar. Confira quantas estrelas cada livro exige. A seleção pode variar conforme a versão do app." ],
+    "books": [ "A lebre e a tartaruga", "O corvo e o jarro", "O leão e a ratinha", "As formigas e o gafanhoto", "O vento norte e o sol", "O cão e o seu reflexo", "As duas cabras", "O pai e os filhos", "A ratinha do campo e a ratinha da cidade", "A raposa e a cegonha", "A raposa e as uvas" ]
   },
   "ru": {
-    "title": "KiddyMind – Раскраски и объёмные истории для детей от 3 до 8 лет",
+    "title": "KiddyMind – Басни Эзопа, раскраски и объёмные книги",
     "h": [
       "Раскрась динозавра.",
       "Встреть его в книжке."
     ],
-    "lead": "KiddyMind — раскраски, пазлы и объёмные сказки для детей от 3 до 8 лет на Android. В интерактивных книжках с объёмными иллюстрациями герои появляются именно в тех цветах, которые выбрал ваш ребёнок.",
+    "lead": "В KiddyMind дети от 3 до 8 лет встречают раскрашенного динозавра в объёмной книге. В разделе «Басни Эзопа» можно бесплатно прочитать басню «Заяц и черепаха» без раскрашивания.",
     "demo": "Выбери цвет для динозавра",
     "alt": "Детёныш динозавра рядом с пятнистым яйцом на развороте книжки с объёмными иллюстрациями",
     "play": "Открыть в Google Play",
@@ -877,7 +897,7 @@
       ],
       [
         "Во что можно поиграть бесплатно?",
-        "«Брахио и самый маленький друг» и «Первая доставка Вжика» можно читать без звёзд. Каждая из остальных сказок открывается за 20 звёзд."
+        "Басня «Заяц и черепаха» бесплатна. Среди историй к раскраскам бесплатны рассказы про Брахио и первую доставку. Другие истории этой серии стоят по 20 звёзд."
       ],
       [
         "Можно ли раскрашивать свои фотографии?",
@@ -885,11 +905,11 @@
       ],
       [
         "Какие мини-игры есть в приложении?",
-        "В сказке про слонёнка дети рисуют русло пальцем или собирают его из блоков. Задание зависит от выбранного возраста."
+        "Пазлы доступны сразу. Откройте историю слонёнка, чтобы разблокировать боулинг с камнями и головоломку с водой. Играть снова можно в разделе мини-игр."
       ],
       [
         "Как выбрать язык текста и включить озвучку?",
-        "Для текста сказок можно выбрать один из 11 языков независимо от языка приложения. Приложение запоминает язык текста и настройку автоматического чтения. Включите озвучку, чтобы услышать записанные реплики на корейском языке."
+        "Для текста можно выбрать один из 11 языков независимо от языка приложения. Настройка автоматического чтения сохраняется. Включите озвучку, чтобы слышать доступные записи на выбранном языке."
       ]
     ],
     "language": "Язык",
@@ -921,6 +941,8 @@
       "Оранжевый"
     ],
     "mini": "Мини-игры",
-    "caption": "Брахио и самый маленький друг"
+    "caption": "Брахио и самый маленький друг",
+    "aesop": [ "Басни Эзопа", "В списке историй откройте «Басни Эзопа». Далеко ли уйдёт черепаха, пока заяц спит?", "Одна басня уже в приложении, ещё десять можно скачать. Перед загрузкой проверьте, сколько нужно звёзд. Список зависит от версии приложения." ],
+    "books": [ "Заяц и черепаха", "Ворона и кувшин", "Лев и мышка", "Муравьи и кузнечик", "Северный ветер и солнце", "Пёс и его отражение", "Две козы", "Связка прутьев", "Городская и деревенская мыши", "Лиса и журавль", "Лиса и виноград" ]
   }
 }

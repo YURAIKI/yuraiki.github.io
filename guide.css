@@ -42,6 +42,10 @@ mark{background:#ffe488;color:inherit}
 .signal b{color:var(--accent);font-size:22px}
 figcaption{text-align:center;margin-top:20px;line-height:1.5}
 #guide{padding:74px 0;background:var(--tint)}
+.spotlight{display:grid;grid-template-columns:2fr 3fr;gap:7%;padding-block:clamp(32px,5vw,74px);border-top:1px solid var(--line)}
+.spotlight h2,.spotlight p+p{margin-top:14px}
+.spotlight p{max-width:65ch}
+@media(max-width:840px){.spotlight{grid-template-columns:1fr;gap:18px}}
 ol{margin:40px 0 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;list-style:none;padding:0}
 li{border-top:2px solid var(--accent);padding-top:14px}
 .note{padding:20px 24px;background:#fff;border-radius:16px;color:var(--ink)}

@@ -58,6 +58,16 @@ This website is a product/policy template, not legal advice. The final policies 
 - Check scanner features in the Android project before publishing policy changes.
 - Keep disclosures aligned with transient scans, saved devices, magnetic readings and AdMob/UMP.
 
+## App features
+
+- Verify KiddyMind against `C:/AndroidProject/drawing/DrawingAI`. The older top-level
+  checkout lacks the Aesop shelf. Check `AesopStoryCatalog.kt`, the public title
+  list and the localized resources together. The three fable images come from
+  `drawable-nodpi/story_shelf_01.webp` through `story_shelf_03.webp`.
+- Confirm VidLens text recognition and PDF export separately in `C:/AndroidProject/vidlens`.
+  Check sensor labels and capabilities in `C:/AndroidProject/scanbluetooth`.
+- Check the store rollout before claiming availability on all devices.
+
 ## Search metadata and publication checks
 
 The public website source is maintained in `yuraiki/yuraiki.github.io`. GitHub Pages
@@ -85,7 +95,7 @@ node _guides/build.mjs --check
 python3 _kiddymind/check_site.py
 ```
 
-The checks validate all 24 localized pages, 137 visible FAQ answers, canonical and
+The checks validate all 24 localized pages, 141 visible FAQ answers, canonical and
 language links, local targets, app identity, homepage metadata, and sitemap.
 The KiddyMind generator check and shared Python validator also run on pushes to
 `main` and on pull requests.

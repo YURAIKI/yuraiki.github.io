@@ -43,6 +43,8 @@ function render(key, product, tag) {
   const cta=store+'&hl='+tag+'&utm_source=yuraiki.kr&utm_medium=referral&utm_campaign='+key+'_'+tag;
   const name=pdf?'VidLens':ko?'블루투스 스캐너':'Bluetooth Finder';
   const faq=ko?'자주 묻는 질문':'Frequently asked questions';
+  const featureId=pdf?'searchable-pdf':'magnetic';
+  const [label,heading,first,second]=t.feature;
   const company={'@id':site+'/#company'};
   const data={'@context':'https://schema.org','@graph':[
     {...company,'@type':'Organization',name:'YURAIKI Co., Ltd.',url:site+'/',email:'support@yuraiki.kr'},
@@ -51,6 +53,7 @@ function render(key, product, tag) {
       publisher:company,isPartOf:{'@id':site+'/#website'},mainEntity:{'@id':appId},hasPart:{'@id':url+'#faq'}},
     {'@type':'MobileApplication','@id':appId,name:product.names[0],alternateName:product.names.slice(1),
       applicationCategory:product.category,operatingSystem:'Android 10+',url:canonical,description:t.lead,
+      featureList:[label,...t.steps.map(([title])=>title)],
       image:canonical+'icon.png',sameAs:store,installUrl:store,publisher:company,
       offers:{'@type':'Offer',price:0,priceCurrency:'KRW',url:store}},
     {'@type':'FAQPage','@id':url+'#faq',url:url+'#faq',name:faq,inLanguage:tag,isPartOf:{'@id':url+'#page'},
@@ -94,10 +97,15 @@ ${appNavigation(tag)}
     <div><small>ANDROID 10+ &nbsp; / &nbsp; ${pdf?'OCR + PDF':'BLUETOOTH + BLE'}</small>
       <h1>${t.heading.map(esc).join('<br>')}</h1><p>${esc(t.lead)}</p>
       <div class="actions"><a href="${esc(cta)}" class="button">${ko?'Google Play에서 보기':'Get it on Google Play'} ↗</a>
+        <a href="#${featureId}">${esc(label)} ↓</a>
         <a href="#guide">${esc(t.action)} ↓</a></div>
       <p class="cost">${ko?'무료 설치 · 광고 포함':'Free to install · Contains ads'}${pdf?(ko?' · 인앱 구매 제공':' · In-app purchases'):''}</p>
     </div>
     ${demo(t,pdf)}
+  </section>
+  <section class="spotlight wrap" id="${featureId}">
+    <div><small>${pdf?'OCR × PDFBox':'µT · 10 s'}</small><h2>${esc(heading)}</h2></div>
+    <div><p>${esc(first)}</p><p>${esc(second)}</p></div>
   </section>
   <section id="guide"><div class="wrap">
     <h2>${esc(t.section)}</h2>

@@ -13,7 +13,7 @@ ANCHORS = ["modes", "pages", "free", "photos", "games", "audio"]
 HAMMER = json.loads((ROOT / "_hammer/copy.json").read_text(encoding="utf-8"))
 HAMMER_ROUTES = {tag: "games/smash-your-way-up/" + ("" if tag == "ko" else tag.lower() + "/") for tag in HAMMER}
 HAMMER_ANCHORS = [f"answer-{i}" for i in range(1, 6)]
-GUIDES = {"vidlens": ("vidlens", 7), "smart-glasses-scanner": ("scanbluetooth", 6)}
+GUIDES = {"vidlens": ("vidlens", 8), "smart-glasses-scanner": ("scanbluetooth", 7)}
 POLICIES = ["parent-guide.html", "contact.html", "privacy.html", "terms.html", "refund.html",
             "child-safety.html", "data-deletion.html", "apps/smart-glasses-scanner/privacy.html",
             "apps/smart-glasses-scanner/terms.html"] + [
@@ -110,7 +110,7 @@ class Page(HTMLParser):
 
 
 def validate_local_links(page):
-    """Reject missing local assets, pages, and same-page fragment destinations."""
+    """Reject missing local assets, pages, and cross-page fragment destinations."""
     page_url = SITE + "/" + page.path.relative_to(ROOT).as_posix()
     for link in page.links:
         absolute = urlsplit(urljoin(page_url, link))
@@ -121,8 +121,9 @@ def validate_local_links(page):
         if target.is_dir():
             target /= "index.html"
         assert target.is_file(), f"Missing local target: {page.path}: {link}"
-        if target == page.path.resolve() and absolute.fragment:
-            assert unquote(absolute.fragment) in page.ids, f"Missing fragment: {page.path}: {link}"
+        if absolute.fragment and target.suffix == ".html":
+            ids = page.ids if target == page.path.resolve() else Page(target).ids
+            assert unquote(absolute.fragment) in ids, f"Missing fragment: {page.path}: {link}"
 
 
 def validate_product(tag, path):
@@ -143,6 +144,8 @@ def validate_product(tag, path):
     app_id = SITE + "/apps/kiddymind/#app"
     assert nodes[app_id]["url"] == SITE + "/apps/kiddymind/", tag
     assert nodes[app_id]["installUrl"] == "https://play.google.com/store/apps/details?id=com.yuraiki.drawing", tag
+    assert "aesop" in page.ids and text["aesop"][0] in nodes[app_id]["featureList"], tag
+    assert len(set(text["books"])) == 11 and all(book in page.text for book in text["books"]), tag
     web_page = nodes[url + "#page"]
     assert web_page["mainEntity"] == {"@id": app_id}, tag
     assert web_page["hasPart"] == {"@id": url + "#faq"}, tag
@@ -208,6 +211,10 @@ def validate_guide(key, tag, path):
     assert page.alternates == {"ko": base, "en": base + "en/", "x-default": base + "en/"}, path
     nodes = page.nodes()
     app = nodes[base + "#app"]
+    feature = "searchable-pdf" if key == "vidlens" else "magnetic"
+    assert feature in page.ids and "#" + feature in page.links, path
+    assert app["featureList"][0] + " ↓" in page.text, path
+    assert app["description"] == page.meta["description"][0], path
     store = "https://play.google.com/store/apps/details?id=com.yuraiki." + package
     assert app["installUrl"] == app["sameAs"] == store, path
     assert app["url"] == base and app["image"] == page.meta["og:image"][0], path
@@ -244,6 +251,12 @@ def main():
         app = record["item"]
         assert app["url"] == SITE + "/" + route and route in home.links, route
         assert any(href.startswith(app["installUrl"] + "&") for href in home.links), route
+    for route in ("kiddymind/#aesop", "vidlens/#searchable-pdf", "smart-glasses-scanner/#magnetic"):
+        assert "apps/" + route in home.links, route
+    for name in ("키디마인드", "VidLens", "블루투스 스캐너"):
+        assert home.text.count(name) >= 2, name
+    for name in ("이솝우화", "PDFBox", "자성 검색"):
+        assert name in home.meta["description"][0] and any(name in line for line in home.text), name
     validate_local_links(home)
     for path in POLICIES:
         policy = Page(ROOT / path)
