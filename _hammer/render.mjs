@@ -1,3 +1,4 @@
+import {shortcuts} from '../_guides/topics.mjs';
 import {appNavigation, navigationStyle} from '../_shared/navigation.mjs';
 const playURL = 'https://play.google.com/store/apps/details?id=com.yuraiki.hammer';
 const storeLanguages = {'zh-Hans':'zh_CN', 'zh-Hant':'zh_TW'};
@@ -140,6 +141,7 @@ ${appNavigation(tag)}
       </div>
     </div>
   </section>
+  ${shortcuts('games/smash-your-way-up/',tag,t.faq)}
   <section id="guide">
     <div class="wrap">
       <div class="walkthrough">

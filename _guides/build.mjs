@@ -1,5 +1,7 @@
 import {readFileSync, mkdirSync, writeFileSync} from 'node:fs';
 import {products} from './copy.mjs';
+import {shortcuts,topic,route} from './topics.mjs';
+import {cases} from './cases.mjs';
 import {appNavigation,navigationStyle} from '../_shared/navigation.mjs';
 import {sitemap} from '../_shared/sitemap.mjs';
 
@@ -87,6 +89,7 @@ function render(key, product, tag) {
   <link rel="stylesheet" href="${home}guide.css">
   ${navigationStyle(tag)}
   <script type="application/ld+json">${JSON.stringify(data).replaceAll('<','\\u003c')}</script>
+  <script defer src="/answers.js"></script>
 </head>
 <body class="${pdf?'pdf':'finder'}">
 ${appNavigation(tag)}
@@ -103,6 +106,7 @@ ${appNavigation(tag)}
     </div>
     ${demo(t,pdf)}
   </section>
+  ${shortcuts('apps/'+key+'/',tag,faq)}
   <section class="spotlight wrap" id="${featureId}">
     <div><small>${pdf?'OCR × PDFBox':'µT · 10 s'}</small><h2>${esc(heading)}</h2></div>
     <div><p>${esc(first)}</p><p>${esc(second)}</p></div>
@@ -134,5 +138,8 @@ function emit(path, content) {
 }
 for (const [key, product] of Object.entries(products)) {
   for (const tag of ['ko','en']) emit('apps/'+key+'/'+(tag==='ko'?'':'en/')+'index.html',render(key,product,tag));
+}
+for (const entry of cases) {
+  for (const lang of ['ko','en']) emit(route(entry,lang)+'index.html',topic(site,entry,lang));
 }
 emit('sitemap.xml',sitemap(site));

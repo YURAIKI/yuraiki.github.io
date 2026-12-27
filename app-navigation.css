@@ -42,3 +42,18 @@
 @media (max-width: 340px) {
   .app-navigation { column-gap: 7px; font-size: 12px; }
 }
+
+.topic-links.wrap {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px 24px;
+  padding:16px 0;
+  border-block:1px solid currentColor;
+  font:650 16px/1.6 system-ui,sans-serif;
+  overflow-wrap:anywhere;
+}
+.topic-links a { color:inherit; text-decoration:underline; text-underline-offset:4px }
+.topic-links a:last-child { margin-left:auto }
+#faq details:target { scroll-margin-top:24px; outline:2px solid currentColor; outline-offset:5px }

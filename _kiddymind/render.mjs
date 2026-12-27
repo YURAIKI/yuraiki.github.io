@@ -1,3 +1,4 @@
+import {shortcuts} from '../_guides/topics.mjs';
 import {appNavigation, navigationStyle} from '../_shared/navigation.mjs';
 import {graph, faqAnchors} from './metadata.mjs';
 
@@ -84,6 +85,7 @@ export function render({site, routes, copy, tag}) {
   <link rel="stylesheet" href="${base}style.css">
   <script type="application/ld+json">${graph(site,tag,t,url,publicArt)}</script>
   ${navigationStyle(tag)}
+  <script defer src="/answers.js"></script>
 </head>
 <body id="app">
 ${appNavigation(tag)}
@@ -106,6 +108,7 @@ ${appNavigation(tag)}
     </div>
     ${sample(t,art)}
   </section>
+  ${shortcuts('apps/kiddymind/',tag,t.faqTitle)}
   <section id="aesop" class="wrap">
     <h2>${esc(t.aesop[0])}</h2>
     <p>${esc(t.aesop[1])}</p>

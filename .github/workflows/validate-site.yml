@@ -13,6 +13,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Check generated pages
-        run: node _kiddymind/build.mjs --check
+        run: |
+          node _kiddymind/build.mjs --check
+          node _hammer/build.mjs --check
+          node _guides/build.mjs --check
       - name: Check search metadata and public links
         run: python3 _kiddymind/check_site.py

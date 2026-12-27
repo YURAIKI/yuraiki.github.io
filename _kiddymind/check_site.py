@@ -229,6 +229,31 @@ def validate_guide(key, tag, path):
     return len(questions)
 
 
+def validate_topics():
+    """Check reciprocal links, breadcrumb paths and visible answers for both languages."""
+    paths = []
+    for base, slug in (("apps/kiddymind/", "coloring-stories"), ("apps/vidlens/", "ocr-export"),
+                       ("apps/smart-glasses-scanner/", "earbud-signal"), ("games/smash-your-way-up/", "climbing-tips")):
+        locales = {lang: SITE + "/" + base + prefix + slug + "/" for lang, prefix in (("ko", ""), ("en", "en/"))}
+        for lang, url in locales.items():
+            path = urlsplit(url).path.lstrip("/")
+            paths.append(path)
+            page = Page(ROOT / path / "index.html")
+            parent = Page(page.path.parent.parent / "index.html")
+            assert slug + "/" in parent.links and page.lang == lang and page.h1 == 1, path
+            assert page.canonical == page.meta["og:url"] == [url] and page.meta["og:title"] == [page.title], path
+            assert page.alternates == {**locales, "x-default": locales["en"]}, path
+            node = page.nodes()[url + "#page"]
+            assert node["description"] in page.text and node["name"] in page.text, path
+            assert node["about"]["@id"] == SITE + "/" + base + "#app", path
+            trail = page.nodes()[node["breadcrumb"]["@id"]]["itemListElement"]
+            assert [item["item"] for item in trail] == [SITE + "/", parent.canonical[0], url], path
+            assert len([link for link in page.links if link.startswith("../#")]) == 3, path
+            page.links.extend(page.meta["og:image"])
+            validate_local_links(page)
+    return paths
+
+
 def main():
     """Fail the publication check if content, links, or discovery metadata are inconsistent."""
     count = sum(validate_product(tag, route) for tag, route in ROUTES.items())
@@ -269,7 +294,7 @@ def main():
         validate_local_links(policy)
     sitemap = ET.parse(ROOT / "sitemap.xml")
     urls = [node.text for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-    routes = [*ROUTES.values(), *HAMMER_ROUTES.values(), *guides]
+    routes = [*ROUTES.values(), *HAMMER_ROUTES.values(), *guides, *validate_topics()]
     expected = {SITE + "/", *[SITE + "/" + value for value in routes + POLICIES]}
     assert set(urls) == expected and len(urls) == len(expected)
     assert f"Sitemap: {SITE}/sitemap.xml" in (ROOT / "robots.txt").read_text(encoding="utf-8")
