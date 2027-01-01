@@ -1,3 +1,4 @@
+import {languages,slugs,pathFor} from '../_vidlens/locales.mjs';
 import {cases} from '../_guides/cases.mjs';
 import {route} from '../_guides/topics.mjs';
 import {readFileSync} from 'node:fs';
@@ -10,6 +11,10 @@ export function sitemap(site) {
     const base = 'apps/' + dir + '/';
     paths.push(base, base + 'en/');
     if (dir === 'vidlens') {
+      for (const tag of Object.keys(languages)) {
+        if (!['ko','en'].includes(tag)) paths.push(pathFor(tag));
+        for (const slug of slugs) paths.push(pathFor(tag,slug));
+      }
       for (const tag of ['ko', 'en']) {
         for (const page of ['privacy', 'terms', 'refund', 'data-deletion']) paths.push(base + tag + '/' + page + '.html');
       }

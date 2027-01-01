@@ -18,12 +18,12 @@ export const cases = [
     ko:['VidLens','영상 자막은 SRT로, 스캔 문서는 검색 가능한 PDF로 저장하는 방법',
       '영상에 보이는 자막과 등장 시간이 필요하면 SRT를, 원래 페이지 모양을 유지하면서 단어를 찾으려면 검색 가능한 PDF를 선택하세요.',
       ['video','동영상에 자막이 보일 때','자막 정보에서 글자가 나타나는 영역을 지정하세요. 자막이 두 줄까지 늘어나는 장면을 기준으로 잡으면 아래 줄이 잘리는 일을 줄일 수 있습니다. 분석 후 시간과 문구를 확인하고 SRT로 내보내세요. 소리만 있는 구간은 받아쓰지 않습니다.'],
-      ['search','스캔한 강의 자료에서 검색이 안 될 때','먼저 PDF를 바로 열어 제목의 한 단어를 찾아보세요. 글자가 이미지로만 들어 있다면 PDF 가져오기에서 글자 추출을 선택하세요. 인식된 숫자와 이름을 원본과 대조한 다음 검색 가능한 PDF로 저장해 같은 단어를 다시 찾아보세요.'],
+      ['search','스캔한 강의 자료에서 검색이 안 될 때','PDF 바로 보기에서 제목의 단어를 검색하세요. 프리미엄에서는 OCR 아이콘을 눌러 페이지별로 인식하고 검색 가능한 사본을 저장할 수 있습니다. 글자가 이미지로만 들어 있다면 PDF 가져오기에서 글자 추출을 선택하세요. 인식된 숫자와 이름을 원본과 대조한 다음 검색 가능한 PDF로 저장해 같은 단어를 다시 찾아보세요.'],
       ['export','글자를 다시 편집해야 할 때','강의 장면과 원문을 함께 편집하려면 Word(DOCX)를, 글자만 복사하려면 TXT를 선택하세요. 이미지 PDF에는 OCR 검색용 글자가 들어가지 않습니다. 저장 형식에 따라 광고나 프리미엄 이용 조건이 다릅니다.']],
     en:['VidLens','How to export video subtitles as SRT or scans as searchable PDFs',
       'Choose SRT for visible video captions with timing. Choose searchable PDF to find words while keeping the original page appearance.',
       ['video','When captions appear on screen','Choose subtitle extraction and select the caption area. Use a frame with two lines to leave room for the lower line. Check the text and timing before exporting as SRT. Speech without visible captions is not transcribed.'],
-      ['search','When a scanned handout has no search results','Open the PDF and search for a word from the title. If the pages are images, import the PDF for text extraction. Compare names and numbers with the original, save a searchable PDF and try the same word again.'],
+      ['search','When a scanned handout has no search results','Search for a word in the title. With Premium, tap OCR in the viewer, follow progress by page and save a searchable copy. If the pages are images, import the PDF for text extraction. Compare names and numbers with the original, save a searchable PDF and try the same word again.'],
       ['export','When you need editable text','Choose Word (DOCX) to edit lecture notes alongside scene images or TXT for plain text. An image-only PDF has no OCR search layer. Ad and Premium requirements vary by export format.']]
   },
   {

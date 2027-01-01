@@ -1,0 +1,138 @@
+{
+  "ko": [
+    [
+      "PDF 편집과 서명",
+      "신청서에 서명을 넣고 필요한 페이지만 골라 전송용 사본을 만드세요.",
+      [
+        "PDF 도구에서 서류를 병합하거나 페이지 범위로 분할하세요. 예를 들어 표지를 빼고 2~4쪽만 저장할 수 있습니다.",
+        "편집에서 페이지를 길게 눌러 옮기고, 가로로 찍힌 페이지는 회전하세요. 빈 페이지를 추가하거나 펜으로 메모할 수도 있습니다.",
+        "서명을 직접 그려 원하는 위치에 놓고 사본으로 저장하세요. 첨부 용량이 크면 PDF 압축 후 작은 글자가 읽히는지 확인하세요."
+      ],
+      "기존 전자서명도 유지되나요?",
+      "직접 그린 서명은 전자 인증서가 아닙니다. 저장한 사본에는 원본의 디지털 서명, 양식, 링크, 북마크 등이 유지되지 않으므로 원본을 보관하세요."
+    ],
+    [
+      "여러 장을 한 번에 문서 스캔하기",
+      "한 장씩 찍은 종이 문서를 순서대로 정리해 PDF 하나로 저장하세요.",
+      [
+        "문서 스캔을 열고 종이와 색이 다른 바닥에 문서를 펼치세요. 네 모서리가 모두 보이게 촬영하면 테두리를 찾아 원근을 보정합니다.",
+        "다음 장을 이어서 찍으세요. 글자가 가장자리에 가까우면 잘린 부분이 없는지 확인하고 모서리를 조절하세요.",
+        "촬영한 페이지 순서와 방향을 확인한 후 바로 저장하거나 편집을 열어 필기와 서명을 추가하세요."
+      ],
+      "스캔한 문서 끝이 잘리면 어떻게 하나요?",
+      "종이 가장자리와 화면 사이에 여백을 남기고 다시 찍으세요. 모서리에 그림자가 생기거나 종이와 배경색이 비슷하면 테두리를 잘못 찾을 수 있습니다."
+    ],
+    [
+      "사진에서 글자 추출하기",
+      "여러 장의 사진이나 스크린샷을 읽는 순서대로 정리하고 OCR로 텍스트를 추출하세요.",
+      [
+        "이미지 가져오기에서 사진을 여러 장 선택하세요. 다른 앱의 공유 메뉴에서도 VidLens로 사진을 보낼 수 있습니다.",
+        "사진을 길게 눌러 순서를 바꾼 다음 원문에 맞는 OCR 언어 팩을 확인하고 분석하세요.",
+        "결과를 눌러 해당 사진과 비교하세요. 이름과 숫자를 수정한 뒤 복사하거나 TXT로 저장하세요."
+      ],
+      "영수증 번호나 소수점이 다르게 읽혔다면요?",
+      "원본 사진을 확대해 숫자와 부호를 대조하세요. 작은 글자는 반사를 피하고 가까이에서 다시 촬영하면 인식에 도움이 됩니다."
+    ],
+    [
+      "영상 속 글자를 강의 노트로 정리하기",
+      "슬라이드의 문장을 검색해 해당 장면으로 이동하고 이미지와 텍스트를 함께 저장하세요.",
+      [
+        "동영상을 선택하고 강의 노트를 여세요. 슬라이드가 보이는 프레임에서 인식할 영역을 지정하세요.",
+        "분석이 끝나면 화면에 나온 단어를 찾아 시간을 누르세요. 이동한 장면과 인식된 글자를 비교하세요.",
+        "Word 내보내기에서 장면 이미지, 원문, 번역문, 시간을 선택하세요. 텍스트만 필요하면 TXT로 저장하세요."
+      ],
+      "스크롤되는 목록도 추출할 수 있나요?",
+      "목록 추출을 선택하면 반복되는 항목을 모아 다른 목록과 비교할 수 있습니다. 영상 분석은 화면에 보이는 글자를 읽으며 음성을 받아쓰지 않습니다."
+    ],
+    [
+      "영상 자막을 추출하고 SRT로 저장하기",
+      "영상에 보이는 자막을 번역해 원문과 함께 시간 정보가 담긴 자막 파일로 만드세요.",
+      [
+        "자막 추출에서 두 줄 자막이 보이는 장면을 찾고 두 줄이 모두 들어오게 영역을 지정하세요.",
+        "분석한 문장과 표시 시간을 확인하세요. 번역을 누르고 원하는 언어를 선택하면 필요한 언어 팩을 내려받습니다.",
+        "SRT를 선택하세요. 번역을 마쳤다면 원문, 번역문, 두 언어 함께 중에서 선택하고 내보내세요."
+      ],
+      "소리만 있는 영상도 자막이 만들어지나요?",
+      "화면에 표시된 자막만 OCR로 읽습니다. 음성만 있는 구간은 자동으로 받아쓰지 않습니다."
+    ],
+    [
+      "스캔한 PDF에서 단어 검색하기",
+      "프리미엄에서는 PDF 바로 보기에서 스캔 페이지를 OCR로 인식하고 검색 가능한 사본을 만들 수 있습니다.",
+      [
+        "PDF 바로 보기에서 문서 제목을 검색하세요. 기존 텍스트는 그대로 검색할 수 있습니다. 이미지로 된 페이지는 OCR 아이콘을 눌러 인식하세요.",
+        "페이지별 진행률을 확인한 뒤 검색어를 입력하세요. 검색창 옆 화살표를 누르면 일치하는 페이지로 이동합니다.",
+        "편집에서 OCR 원문을 확인하고 잘못 읽힌 글자를 고치세요. 사본을 저장하고 다시 열어 수정한 단어로 검색하세요."
+      ],
+      "편집할 때마다 다시 인식하나요?",
+      "기존 검색용 텍스트를 불러옵니다. 다시 인식하려는 경우에만 재인식을 누르세요. 검색용 텍스트를 수정해도 스캔 이미지에 보이는 글자는 바뀌지 않습니다."
+    ]
+  ],
+  "en": [
+    [
+      "Edit and sign a PDF",
+      "Combine forms, add a handwritten signature and send only the pages you need.",
+      [
+        "Merge files in PDF tools or split a page range. For example, select pages 2–4 to leave out a cover sheet.",
+        "Drag pages into order, rotate sideways scans and add a blank page for notes. Use the pen to mark a passage.",
+        "Draw and position your signature, then save a copy. If you compress the copy for email, check fine print before sharing."
+      ],
+      "Will an existing digital signature carry over?",
+      "A drawn signature is a visual mark. The edited copy does not retain digital signatures, form fields, links or bookmarks. Keep the original."
+    ],
+    [
+      "Scan multiple pages into one PDF",
+      "Capture a stack of paper with automatic edge detection and perspective correction.",
+      [
+        "Open the document scanner. Lay the sheet on a contrasting surface and leave space around all four corners.",
+        "Capture each page in turn. Check the suggested crop and adjust the corners if a margin note is missing.",
+        "Review the page order and orientation. Save the scan directly or open the editor to annotate and sign it."
+      ],
+      "Why did the scanner cut off a corner?",
+      "Shadows and a background that blends into the paper can hide edges. Move the sheet into even light and leave a border around it."
+    ],
+    [
+      "Extract text from photos with OCR",
+      "Turn several photos or screenshots into editable text in reading order.",
+      [
+        "Choose multiple images from the photo picker or share images to VidLens from another app.",
+        "Press and hold a photo to drag it into order. Check the OCR language pack and start analysis.",
+        "Tap a result to check its source. Correct names and numbers before copying the text or saving a TXT file."
+      ],
+      "How can I check a misread decimal point?",
+      "Zoom in on the original and compare the digits and punctuation. For faint print, retake the photo closer to the page without glare."
+    ],
+    [
+      "Turn video slides into lecture notes",
+      "Find words shown in a recording and jump back to the slide where they appeared.",
+      [
+        "Open the recording and choose lecture notes. Select the slide area on a frame with readable text.",
+        "After analysis, search for a term on the slide and tap the timestamp to review the original frame.",
+        "Export a Word document with scene images, text and timestamps, or use TXT when you only need the words."
+      ],
+      "Can I extract a scrolling list?",
+      "Choose list extraction to collect repeated entries and compare lists. Video OCR reads text visible on screen and cannot transcribe speech."
+    ],
+    [
+      "Extract and translate subtitles to SRT",
+      "Save visible captions with their timing in the original language, a translation or both.",
+      [
+        "Choose subtitle extraction and find a frame with two lines. Select a region tall enough to capture both.",
+        "Check wording and timing. Choose Translate and select a language to download any required language pack.",
+        "Export as SRT. After translation you can include the original text, the translation or both."
+      ],
+      "Can I make captions from audio alone?",
+      "Only words visible in the video are recognized. Spoken dialogue without on-screen captions will not appear in the SRT file."
+    ],
+    [
+      "Make a scanned PDF searchable",
+      "Use Premium OCR in the PDF viewer to find words on scanned pages and save a searchable copy.",
+      [
+        "Open the PDF and search for a word in its title. Existing text is searchable straight away. Tap the OCR icon for image-only pages.",
+        "Follow progress page by page. Search the recognized text and use the arrows to move between matching pages.",
+        "Open the editor to correct recognition errors. Save a copy and reopen it to check that the corrected word is searchable."
+      ],
+      "Does editing run OCR again?",
+      "The editor reuses existing text unless you request recognition again. Editing the search text leaves the appearance of the scanned page unchanged."
+    ]
+  ]
+}

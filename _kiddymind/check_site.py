@@ -109,6 +109,49 @@ class Page(HTMLParser):
         return {node["@id"]: node for graph in self.graphs for node in graph.get("@graph", [])}
 
 
+VIDLENS_LANGS = ("ko", "en", "de", "fr", "fr-CA", "es", "es-US", "es-419", "it")
+VIDLENS_TASKS = ("pdf-editor", "document-scanner", "image-to-text", "video-to-text", "subtitle-to-srt", "searchable-pdf")
+
+
+def vidlens_links(slug):
+    """Map each task to its own regional language cluster."""
+    urls = {tag: SITE + "/apps/vidlens/" + ("" if tag == "ko" else tag.lower() + "/") + slug for tag in VIDLENS_LANGS}
+    return {**urls, "x-default": urls["en"]}
+
+
+def validate_vidlens():
+    """Check localized task links, page identity, visible answers and referral targets."""
+    paths = []
+    extra_answers = 0
+    for tag in VIDLENS_LANGS:
+        parent = vidlens_links("")[tag]
+        for slug in [""] + [task + "/" for task in VIDLENS_TASKS]:
+            url = vidlens_links(slug)[tag]
+            path = url.removeprefix(SITE + "/")
+            page = Page(ROOT / path / "index.html")
+            assert page.lang == tag and page.h1 == 1 and page.title, path
+            assert page.canonical == page.meta["og:url"] == [url], path
+            assert page.alternates == vidlens_links(slug), path
+            assert page.meta["description"] == page.meta["og:description"], path
+            assert page.meta["description"][0] in page.text and page.meta["og:title"] == [page.title], path
+            assert any(link.startswith("https://play.google.com/store/apps/details?id=com.yuraiki.vidlens&") for link in page.links), path
+            assert "https://cloud.google.com/translate" in page.links, path
+            nodes = page.nodes()
+            assert nodes[url+"#trail"]["itemListElement"][-1]["item"] == url, path
+            answers = nodes[url+"#faq"]["mainEntity"]
+            assert len(answers) == len(page.faq) > 0, path
+            for question in answers:
+                anchor = urlsplit(question["url"]).fragment
+                assert page.faq[anchor] == {"question": question["name"], "answer": question["acceptedAnswer"]["text"]}, path
+            if not slug:
+                assert all(urlsplit(parent).path + task + "/" in page.links for task in VIDLENS_TASKS), path
+            if slug or tag not in ("ko", "en"):
+                validate_local_links(page)
+                paths.append(path)
+                extra_answers += len(answers)
+    return paths, extra_answers
+
+
 def validate_local_links(page):
     """Reject missing local assets, pages, and cross-page fragment destinations."""
     page_url = SITE + "/" + page.path.relative_to(ROOT).as_posix()
@@ -208,12 +251,18 @@ def validate_guide(key, tag, path):
     assert page.meta["og:title"] == [page.title], path
     assert page.meta["description"] == page.meta["og:description"], path
     assert page.meta["description"][0] in page.text, path
-    assert page.alternates == {"ko": base, "en": base + "en/", "x-default": base + "en/"}, path
+    if key == "vidlens":
+        assert page.alternates == vidlens_links(""), path
+    else:
+        assert page.alternates == {"ko": base, "en": base + "en/", "x-default": base + "en/"}, path
     nodes = page.nodes()
     app = nodes[base + "#app"]
     feature = "searchable-pdf" if key == "vidlens" else "magnetic"
-    assert feature in page.ids and "#" + feature in page.links, path
-    assert app["featureList"][0] + " ↓" in page.text, path
+    assert feature in page.ids and ("#tools" if key == "vidlens" else "#" + feature) in page.links, path
+    if key == "vidlens":
+        assert len(app["featureList"]) == 6 and all(name + " ↗" in page.text for name in app["featureList"]), path
+    else:
+        assert app["featureList"][0] + " ↓" in page.text, path
     assert app["description"] == page.meta["description"][0], path
     store = "https://play.google.com/store/apps/details?id=com.yuraiki." + package
     assert app["installUrl"] == app["sameAs"] == store, path
@@ -294,7 +343,9 @@ def main():
         validate_local_links(policy)
     sitemap = ET.parse(ROOT / "sitemap.xml")
     urls = [node.text for node in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-    routes = [*ROUTES.values(), *HAMMER_ROUTES.values(), *guides, *validate_topics()]
+    vidlens, additional = validate_vidlens()
+    count += additional
+    routes = [*ROUTES.values(), *HAMMER_ROUTES.values(), *guides, *validate_topics(), *vidlens]
     expected = {SITE + "/", *[SITE + "/" + value for value in routes + POLICIES]}
     assert set(urls) == expected and len(urls) == len(expected)
     assert f"Sitemap: {SITE}/sitemap.xml" in (ROOT / "robots.txt").read_text(encoding="utf-8")

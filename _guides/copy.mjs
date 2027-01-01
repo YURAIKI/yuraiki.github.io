@@ -4,9 +4,9 @@ export const products = {
     packageName: 'com.yuraiki.vidlens', category: 'ProductivityApplication',
     names: ['VidLens', '비드렌즈', '동영상, 이미지, PDF 에서 텍스트 추출', 'Image To Text, PDF To Text'],
     ko: {
-      title: "VidLens 비드렌즈 | OCR로 검색 가능한 PDF 만들기와 PDF 본문 검색",
-      heading: ['사진 속 글자까지', '검색되는 PDF로'],
-      lead: "VidLens는 기기에서 사진·스캔본·동영상의 글자를 읽는 Android OCR 앱입니다. PDFBox로 검색 가능한 PDF를 만들고, 리더에서 원하는 단어를 찾아보세요.",
+      title: "VidLens | PDF 편집·서명, 문서 스캔과 사진·영상 OCR",
+      heading: ['문서는 스캔하고', 'PDF는 바로 편집'],
+      lead: "VidLens는 문서를 스캔하고 PDF에 서명할 수 있는 Android 앱입니다. 사진과 영상 속 글자를 추출하고, 자막을 번역하거나 스캔한 PDF에서 원하는 단어를 찾으세요.",
       feature: [
         "검색 가능한 PDF",
         "스캔한 문서에서 단어를 찾으려면?",
@@ -19,7 +19,7 @@ export const products = {
         ['글자를 인식하고 확인하세요', '원문에 맞는 OCR 언어 팩을 선택하고 분석하세요. 결과를 누르면 해당 페이지를 볼 수 있습니다. 이름과 숫자는 원본과 비교해 주세요.'],
         ['검색 가능한 PDF로 저장하세요', '내보내기에서 검색 가능한 PDF를 선택하세요. A4 또는 원본 크기로 저장한 뒤 파일을 열어 단어를 검색해 보세요.']
       ],
-      note: '검색 가능한 PDF 저장은 처음 1회 무료이며 이후 프리미엄이 필요합니다. PDF 바로 보기와 본문 검색에는 프리미엄이 필요하지 않습니다.',
+      note: '기존 PDF 본문 검색은 무료이며 바로 보기의 OCR 변환은 프리미엄 전용입니다.',
       demo: ['강의 노트', '빛의 굴절', '빛이 물속으로 들어갈 때', '굴절', '다음 검색 결과', '물과 공기의 경계', '굴절로 달라지는 빛의 방향', '예시 문서에서 화살표로 검색 결과를 이동해 보세요.'],
       faq: [
         ["pdfbox", "PDFBox는 OCR에서 어떤 역할을 하나요?", "글자 인식은 기기에서 ML Kit가 수행합니다. PDFBox는 인식한 글자와 위치를 이용해 원본 이미지와 검색용 텍스트를 한 PDF에 저장합니다. A4와 원본 크기 중에서 선택할 수 있습니다."],
@@ -27,15 +27,15 @@ export const products = {
         ['search', 'PDF에서 단어를 검색했는데 왜 결과가 없나요?', '사진처럼 저장된 스캔본에는 검색할 글자가 없을 수 있습니다. PDF 가져오기 → 글자 추출로 인식한 뒤 검색 가능한 PDF로 저장하세요. 암호로 보호된 PDF는 지원하지 않습니다.'],
         ['results', '여러 페이지에서 같은 단어를 찾으려면 어떻게 하나요?', '검색창 옆의 위·아래 화살표로 검색어가 있는 이전·다음 페이지로 이동합니다. 같은 페이지의 검색어는 모두 강조됩니다. 화면 아래 이전·다음 버튼은 한 쪽씩 이동합니다.'],
         ['video', '동영상에서 자막이나 강의 노트를 만들 수 있나요?', '강의 노트, 자막 정보, 목록 추출 중 하나를 고르고 인식할 화면 영역을 정하세요. 영상에 보이는 글자를 읽어 번역할 수 있고 자막은 시간 정보가 있는 SRT로 저장할 수 있습니다. 음성 받아쓰기는 지원하지 않습니다.'],
-        ['export', '무료로 저장할 수 있는 파일은 무엇인가요?', 'TXT 저장은 무료입니다. 작업에 따라 JPG, 이미지 PDF, Word(DOCX), SRT 내보내기에 보상형 광고나 횟수 제한이 적용됩니다. 검색 가능한 PDF는 1회 무료이며 이후에는 프리미엄이 필요합니다.'],
+        ['export', '무료로 저장할 수 있는 파일은 무엇인가요?', 'TXT와 CSV는 무료입니다. JPEG는 광고 시청 후 저장할 수 있습니다. 분석 결과를 검색 가능한 PDF로 처음 내보낼 때는 무료입니다. PDF 바로 보기에서 OCR을 실행하려면 프리미엄이 필요합니다.'],
         ['premium', '프리미엄을 새로 구매하거나 복원하려면 어떻게 하나요?', '현재 신규 구매는 Google Play에서 한 번 결제하는 영구 이용권입니다. 광고 없이 정밀 분석과 모든 내보내기 형식을 사용할 수 있습니다. 기존 이용권이나 유효한 구독은 구매한 Google 계정으로 구매 복원을 누르세요.'],
         ['offline', '원본 파일을 서버에 올려야 하나요?', '회원가입 없이 기기에서 문자를 인식하고 번역합니다. 언어 모델을 처음 받거나 업데이트할 때는 인터넷이 필요할 수 있습니다. 최근 작업을 삭제해도 다운로드 폴더에 내보낸 파일은 남습니다.']
       ]
     },
     en: {
-      title: "VidLens | Create searchable PDFs with OCR and search on Android",
-      heading: ['Turn photos into', 'searchable PDFs'],
-      lead: "VidLens uses on-device OCR to read photos, scans and video frames. Create searchable PDFs with PDFBox and find highlighted words in the Android PDF reader.",
+      title: "VidLens | PDF editor, document scanner and photo & video OCR",
+      heading: ['Scan documents', 'and edit PDFs'],
+      lead: "Scan and sign documents on Android with VidLens. Extract text from photos and videos, translate visible subtitles and search scanned PDFs with on-device OCR.",
       feature: [
         "Searchable PDF",
         "How do I search a scanned receipt?",
@@ -48,7 +48,7 @@ export const products = {
         ['Check the recognized text', 'Select the OCR language pack for your document and run the analysis. Tap a result to see its page. Check names and numbers against the original.'],
         ['Save and search', 'Choose Searchable PDF when exporting. Save at A4 or original size, then open the file and search for a word.']
       ],
-      note: 'Your first searchable PDF export is free. Further exports in this format require Premium. Opening and searching PDFs is free.',
+      note: 'Searching existing PDF text is free. OCR in the viewer requires Premium.',
       demo: ['Lecture notes','Refraction of light','When light travels into water','Refraction','Next matching page','Water and air','Refraction changes the path of light','Use the arrows to try a search in this sample document.'],
       faq: [
         ["pdfbox", "Does PDFBox recognize the text?", "ML Kit recognizes characters on your device. PDFBox uses the text and its coordinates to write a searchable layer over the original image. Choose A4 or the original page size when exporting."],
@@ -56,7 +56,7 @@ export const products = {
         ['search','Why does my PDF search return no results?', 'Scanned pages may contain only images. Choose PDF, select Extract text, then export a searchable PDF. Password-protected PDFs are not supported.'],
         ['results','How can I find a word across several pages?', 'The arrows by the search box jump to the previous or next matching page. Every match on that page is highlighted. The bottom buttons move one page at a time.'],
         ['video','Can I make subtitles or notes from a video?', 'Choose lecture notes, subtitles or list extraction and select the area to read. You can translate visible text or export timed subtitles as SRT. VidLens reads the screen and does not transcribe audio.'],
-        ['export','Which exports are free?', 'TXT is free. Depending on the task, JPG, image PDF, Word (DOCX) and SRT exports may require rewarded ads or have usage limits. The first searchable PDF export is free, then Premium is required.'],
+        ['export','Which exports are free?', 'TXT and CSV are free. JPEG requires a rewarded ad on the free plan. Your first searchable PDF export from analysis is free. OCR inside the PDF viewer requires Premium.'],
         ['premium','How do I buy or restore Premium?', 'You can buy lifetime access with a single payment on Google Play. Premium removes ads and includes precise analysis and all export formats. To restore lifetime access or an active subscription, select Restore purchases with the original Google Account.'],
         ['offline','Do I have to upload my files?', 'Recognition and translation run on your device without an account. Downloading or updating language models may require internet access. Deleting recent work does not remove exported files from Downloads.']
       ]
